@@ -13,7 +13,7 @@
 
 ## Changes
 
-- `YesAlready/Features/SelectYesNo.cs`: `collectablePatterns` gains `收藏價值`. The AutoCollectable check finds the collectable confirmation by this noun, and upstream lists it only in English, Japanese, German and French, so on the Taiwan client the check never fires. The Taiwan client's `Addon` rows 1463 and 3815 read `確定要將下列道具收為收藏品嗎？<br>收藏價值：<num>` (3815 has ` : `), which matches the screenshot sample (`確定要將下列道具收為收藏品嗎？`, then `收藏價值：581` on the next line) in the `dalamud-regional-client-adaptation` skill. Like the Japanese, German and French nouns, the Chinese noun also appears in other dialogs such as the discard confirmation (`Addon` row 153).
+- `YesAlready/Features/SelectYesNo.cs`: `collectablePatterns` gains `收為收藏品`. The AutoCollectable check finds the collectable confirmation by a phrase, and upstream lists one only for English, Japanese, German and French, so on the Taiwan client the check never fires. The Taiwan client's `Addon` rows 1463 and 3815 read `確定要將下列道具收為收藏品嗎？<br>收藏價值：<num>` (3815 has ` : `), which matches the screenshot sample in the `dalamud-regional-client-adaptation` skill. `收為收藏品` occurs in no other `Addon` row of the Taiwan client (14,998 rows read from `exd/Addon_0_tc.exd`). The noun `收藏價值` was not used because it also occurs in other Yes/No confirmations, among them row 156 (`的收藏價值為，確定要降低品質變換成以下道具嗎？`, lowering an item's quality) and row 1450 (crafting a collectable), which the check would then confirm.
 - `YesAlready/Features/SelectYesNo.cs`: `lfgPatterns` gains `確定要加入.*的小隊嗎？`. PartyFinderJoinConfirm matches the join confirmation with one pattern per language, each the text of `Addon` row 120 (English `Join <name>'s party?`, Japanese `<name>のパーティに参加します。よろしいですか？`, per the xivapi/ffxiv-datamining CSVs). The Taiwan client's row 120 reads `確定要加入<string(lstr1)>的小隊嗎？`.
 
 Checked and left unchanged:
@@ -34,12 +34,12 @@ dotnet restore YesAlready/YesAlready.csproj --locked-mode "-p:DalamudLibPath=$DA
 dotnet build YesAlready/YesAlready.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
 ```
 
-Last verified build: 2026-11-27, commit `43aff9ec8ec5ed1fa3e61c5a1269585ba469a8f9`. The docs commit on top leaves the source identical to that commit.
+Last verified build: 2026-11-27, commit `4dd39481bef4fac7411566fd56414c162e4bfa66`. The docs commit on top leaves the source identical to that commit.
 
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 0.0.0.0.
 - Package: `YesAlready/bin/Release/YesAlready/latest.zip`.
-- `latest.zip` SHA-256: `430bfd2c699b05b316b582db70a4a2c5f38723029697f9c54588dd1b90542dd3`.
+- `latest.zip` SHA-256: `bffbd76a4aafc7daaa688256be6e368c47e4124c0a44b775c7f86c625660ae93`.
 
 The base's `YesAlready/YesAlready.csproj` sets `Version` 0.0.0.0. Upstream CI (`.github/workflows/publish.yml`) injects the release tag with `-p:AssemblyVersion=<tag>`, so a local build packages 0.0.0.0. The cycleapple fork ships 0.0.0.1.
 
