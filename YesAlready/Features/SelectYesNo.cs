@@ -113,7 +113,8 @@ internal class SelectYesno : TextMatchingFeature
         new Regex(@"Join .* party\?"),
         new Regex(@".*のパーティに参加します。よろしいですか？"),
         new Regex(@"Der Gruppe von .* beitreten\?"),
-        new Regex(@"Rejoindre l'équipe de .*\?")
+        new Regex(@"Rejoindre l'équipe de .*\?"),
+        new Regex(@"確定要加入.*的小隊嗎？")
         // if someone could add the chinese and korean translations that'd be nice
     ];
 
