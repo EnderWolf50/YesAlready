@@ -124,7 +124,7 @@ internal class SelectYesno : TextMatchingFeature
         "収集価値",
         "Sammlerwert",
         "Valeur de collection",
-        "收藏價值"
+        "收為收藏品"
         // if someone could add the chinese and korean translations that'd be nice
     ];
 }
