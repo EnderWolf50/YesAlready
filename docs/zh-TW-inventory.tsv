@@ -155,7 +155,7 @@ a886fecb06	YesAlready/UI/MainWindow.cs	98	internal-id	-	Server info bar
 1afb3607e9	YesAlready/UI/MainWindow.cs	103	preserve	-	DtrIgnore			
 4b59d30142	YesAlready/UI/MainWindow.cs	105	preserve	-	DTR			Dalamud's DTR bar abbreviation
 9c1cfbf518	YesAlready/UI/MainWindow.cs	115	preserve	-	QueueSave			
-aeae85c8d6	YesAlready/UI/MainWindow.cs	117	translate	P1	Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.	plugin=插件#glossary	在基本情報列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。	glossary: Server Info Bar=基本情報列
+aeae85c8d6	YesAlready/UI/MainWindow.cs	117	translate	P1	Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.	plugin=插件#glossary;server info bar=基本情報列#glossary;DTR bar=基本情報列#glossary	在基本情報列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。	glossary: Server Info Bar=基本情報列
 193edd7324	YesAlready/UI/MainWindow.cs	121	preserve	-	{0}			
 0fa486a3e8	YesAlready/UI/MainWindow.cs	125	internal-id	-				
 2b9612b4e3	YesAlready/UI/MainWindow.cs	125	preserve	-	{0}			
@@ -171,7 +171,7 @@ b6c95e3536	YesAlready/UI/MainWindow.cs	306	translate	P1	Add entry		新增項目
 fc0a9ed526	YesAlready/UI/MainWindow.cs	310	preserve	-	Your text goes here			default text stored in configuration
 091bdcf75e	YesAlready/UI/MainWindow.cs	315	preserve	-	Your text goes here			default text stored in configuration
 4b657d49ef	YesAlready/UI/MainWindow.cs	323	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
-5bbd2c89d4	YesAlready/UI/MainWindow.cs	356	translate	P1	Add folder		新增資料夾	
+5bbd2c89d4	YesAlready/UI/MainWindow.cs	356	translate	P1	Add folder	folder=資料夾#glossary	新增資料夾	
 04ceede282	YesAlready/UI/MainWindow.cs	358	preserve	-	Untitled folder			default text stored in configuration
 ccb11f21d1	YesAlready/UI/MainWindow.cs	365	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
 9e621a0813	YesAlready/UI/MainWindow.cs	377	internal-id	-				
@@ -257,7 +257,7 @@ fb64afcde8	YesAlready/UI/Tabs/Bothers.cs	360	translate	P1	Automatically confirm 
 0bb6afe60f	YesAlready/UI/Tabs/Bothers.cs	369	preserve	-	InclusionShopRemember			
 9ac9eef8bf	YesAlready/UI/Tabs/Bothers.cs	374	translate	P1	Remember the last panel visited on the scrip exchange window.	scrip exchange=工票交易員#ENpcResident:1001617:0;!scrip exchange=貿易人員#ENpcResident:1025963:8	記住工票交易員視窗上次瀏覽的頁面。	
 399a8c79fc	YesAlready/UI/Tabs/Bothers.cs	377	preserve	-	ShopExchangeItemDialog			
-e92e017ce0	YesAlready/UI/Tabs/Bothers.cs	382	translate	P1	Automatically exchange items/currencies in various shops (e.g., scrip vendors).	scrip exchange=工票交易員#ENpcResident:1001617:0	在各種商店中自動兌換道具/貨幣（例如工票交易員）。	
+e92e017ce0	YesAlready/UI/Tabs/Bothers.cs	382	translate	P1	Automatically exchange items/currencies in various shops (e.g., scrip vendors).	scrip exchange=工票交易員#ENpcResident:1001617:0;scrip=工票#glossary	在各種商店中自動兌換道具/貨幣（例如工票交易員）。	
 13121baf01	YesAlready/UI/Tabs/Bothers.cs	387	translate	P1	Other		其他	
 5a01ef76f5	YesAlready/UI/Tabs/Bothers.cs	390	preserve	-	SatisfactionSupply			
 6626f8e97b	YesAlready/UI/Tabs/Bothers.cs	395	translate	P1	Automatically turn in any available collectibles for Custom Deliveries.	turn in=遞交#glossary;Custom Deliveries=老主顧交易#Addon:5700:0;Collectables=收藏品#Addon:1456:0	自動向老主顧交易遞交所有可遞交的收藏品。	
@@ -289,7 +289,7 @@ be70a0eb30	YesAlready/UI/Tabs/CoreTab.cs	28	preserve	-	Core	Core=核心#Addon:11
 436c368f2c	YesAlready/UI/Tabs/CoreTab.cs	47	internal-id	-	AddNewEntry			
 80b62173cf	YesAlready/UI/Tabs/CoreTab.cs	53	translate	P1	Add Last Seen		新增上次看到的	
 4d50333073	YesAlready/UI/Tabs/CoreTab.cs	55	internal-id	-	AddLastSeen			
-d8beb77d42	YesAlready/UI/Tabs/CoreTab.cs	61	translate	P1	Add Folder		新增資料夾	
+d8beb77d42	YesAlready/UI/Tabs/CoreTab.cs	61	translate	P1	Add Folder	folder=資料夾#glossary	新增資料夾	
 8d39ada4dc	YesAlready/UI/Tabs/CoreTab.cs	69	internal-id	-				
 0f2ff18f1e	YesAlready/UI/Tabs/CoreTab.cs	76	translate	P1	Show Enabled		顯示已啟用	
 b0809ed292	YesAlready/UI/Tabs/CoreTab.cs	78	translate	P1	Show Disabled		顯示已停用	
@@ -328,7 +328,7 @@ b2fc41c9b2	YesAlready/UI/Tabs/CoreTab.cs	321	translate	P1	Core features for YesA
 e95e8edac6	YesAlready/UI/Tabs/CoreTab.cs	323	translate	P1	View Modes:		檢視模式：	
 f24e8cdd70	YesAlready/UI/Tabs/CoreTab.cs	324	translate	P1	  - By Type: Groups entries by their dialog type		  - 依類型：依對話框類型將項目分組	
 21b2393f56	YesAlready/UI/Tabs/CoreTab.cs	325	translate	P1	  - Alphabetical: Simple alphabetical list	!Alphabetical=按好友名字排序#Addon:1675:0	  - 依字母順序：簡單的字母順序清單	
-af86bc6449	YesAlready/UI/Tabs/CoreTab.cs	326	translate	P1	  - Folders: Current folder structure		  - 資料夾：目前的資料夾結構	
+af86bc6449	YesAlready/UI/Tabs/CoreTab.cs	326	translate	P1	  - Folders: Current folder structure	folder=資料夾#glossary	  - 資料夾：目前的資料夾結構	
 98c09875cc	YesAlready/UI/Tabs/CoreTab.cs	328	translate	P1	Features:		功能：	
 56252a9880	YesAlready/UI/Tabs/CoreTab.cs	329	translate	P1	  - Add new entry: Create a new entry of any type		  - 新增項目：建立任何類型的新項目	
 7fea01ce03	YesAlready/UI/Tabs/CoreTab.cs	330	translate	P1	  - Add last seen: Add from recently seen dialogs		  - 新增上次看到的：從最近看到的對話新增	
@@ -358,7 +358,7 @@ fdb47484f4	YesAlready/UI/Tabs/Custom.cs	95	internal-id	-
 9696e396a1	YesAlready/UI/Tabs/Lists.cs	17	translate	P1	Add new entry		新增項目	
 b72de02c00	YesAlready/UI/Tabs/Lists.cs	19	preserve	-	Your text goes here			default text stored in configuration
 7e8cb4641c	YesAlready/UI/Tabs/Lists.cs	25	translate	P1	Add last selected as new entry		將上次選擇的選項新增為項目	
-14b54f27aa	YesAlready/UI/Tabs/Lists.cs	33	translate	P1	Add folder		新增資料夾	
+14b54f27aa	YesAlready/UI/Tabs/Lists.cs	33	translate	P1	Add folder	folder=資料夾#glossary	新增資料夾	
 6a5c2f98ac	YesAlready/UI/Tabs/Lists.cs	35	preserve	-	Untitled folder			default text stored in configuration
 ecfa364ae8	YesAlready/UI/Tabs/Lists.cs	41	translate	P1	Enter into the input all or part of the text inside a line in a list dialog.		在輸入框中輸入清單對話框中某一行的全部或部分文字。	
 a70d85082b	YesAlready/UI/Tabs/Lists.cs	42	translate	P1	"For example: ""Purchase a Mini Cactpot ticket"" in the Gold Saucer."	!Purchase=購買#Addon:6956:0;!Purchase=確定#Addon:6976:0;!Purchase=用不了也要買#Addon:11512:0;!Mini Cactpot=仙人微彩#Addon:9260:0;The Gold Saucer=金碟遊樂園#PlaceName:1484:0	"例如：金碟遊樂園的 ""Purchase a Mini Cactpot ticket""。"	quoted list line kept in English: its Taiwan text is in no 7.31 sheet
@@ -386,7 +386,7 @@ db9fb12e50	YesAlready/UI/Tabs/Lists.cs	172	preserve	-	Could not find target			de
 8226ba2022	YesAlready/UI/Tabs/Numerics.cs	17	translate	P1	Add new entry		新增項目	
 339d074fdb	YesAlready/UI/Tabs/Numerics.cs	19	preserve	-	Your text goes here			default text stored in configuration
 fc008a7c6c	YesAlready/UI/Tabs/Numerics.cs	25	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
-ff8ac33f0f	YesAlready/UI/Tabs/Numerics.cs	35	translate	P1	Add folder		新增資料夾	
+ff8ac33f0f	YesAlready/UI/Tabs/Numerics.cs	35	translate	P1	Add folder	folder=資料夾#glossary	新增資料夾	
 6f9fefbee6	YesAlready/UI/Tabs/Numerics.cs	37	preserve	-	Untitled folder			default text stored in configuration
 ebacd5f4e0	YesAlready/UI/Tabs/Numerics.cs	43	translate	P1	Enter into the input all or part of the text inside a dialog.		在輸入框中輸入對話框內文字的全部或部分。	
 87af0ec6b5	YesAlready/UI/Tabs/Numerics.cs	44	translate	P1	"For example: ""Remove how many from stack?"" for the split stack dialog."	Remove how many from stack?=要拿出多少個？#Addon:533:0	"例如：拆分道具堆疊對話框的 ""要拿出多少個？""。"	
@@ -397,7 +397,7 @@ d1e08fc2bd	YesAlready/UI/Tabs/Numerics.cs	51	translate	P1	Right click a line to 
 ca2772efd3	YesAlready/UI/Tabs/Numerics.cs	52	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
 08791d77cf	YesAlready/UI/Tabs/Numerics.cs	53	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
 2f1d5ae955	YesAlready/UI/Tabs/Numerics.cs	55	translate	P1	"""Add last seen as new entry"" button modifiers:"		"""將上次看到的對話新增為項目"" 按鈕的組合鍵："	
-13c4baa073	YesAlready/UI/Tabs/Numerics.cs	56	translate	P1	   Shift-Click to add to a new or first existing folder.		   Shift-點擊可新增至新資料夾或第一個現有資料夾。	
+13c4baa073	YesAlready/UI/Tabs/Numerics.cs	56	translate	P1	   Shift-Click to add to a new or first existing folder.	folder=資料夾#glossary	   Shift-點擊可新增至新資料夾或第一個現有資料夾。	
 acce7820fd	YesAlready/UI/Tabs/Numerics.cs	58	translate	P1	Currently supported numeric addons:		目前支援的數值 addon：	
 b2a0c2da07	YesAlready/UI/Tabs/Numerics.cs	59	preserve	-	  - InputNumeric			addon name
 114f7d8c6b	YesAlready/UI/Tabs/Numerics.cs	73	translate	P1	Enabled		啟用	
@@ -410,7 +410,7 @@ ad4332e228	YesAlready/UI/Tabs/Numerics.cs	101	translate	P1	Percentage		百分比
 919da2dd38	YesAlready/UI/Tabs/Ok.cs	17	translate	P1	Add new entry		新增項目	
 28d8dd2ebd	YesAlready/UI/Tabs/Ok.cs	19	preserve	-	Your text goes here			default text stored in configuration
 93a072249f	YesAlready/UI/Tabs/Ok.cs	25	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
-27f7a590d1	YesAlready/UI/Tabs/Ok.cs	35	translate	P1	Add folder		新增資料夾	
+27f7a590d1	YesAlready/UI/Tabs/Ok.cs	35	translate	P1	Add folder	folder=資料夾#glossary	新增資料夾	
 eea414a4ae	YesAlready/UI/Tabs/Ok.cs	37	preserve	-	Untitled folder			default text stored in configuration
 0662d7e197	YesAlready/UI/Tabs/Ok.cs	43	translate	P1	Enter into the input all or part of the text inside a dialog.		在輸入框中輸入對話框內文字的全部或部分。	
 cda3c9811f	YesAlready/UI/Tabs/Ok.cs	44	translate	P1	"For example: ""You cannot carry any more letters"" for the full mailbox dialog."	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	"例如：信箱已滿對話框的 ""郵件數量已到達上限""。"	example text from Addon:1857:0
@@ -421,7 +421,7 @@ e9bcc68c42	YesAlready/UI/Tabs/Ok.cs	47	translate	P1	"As such: ""/.* carry any mo
 a1f890b202	YesAlready/UI/Tabs/Ok.cs	52	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
 0270bcfe37	YesAlready/UI/Tabs/Ok.cs	53	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
 6e21f2e3a6	YesAlready/UI/Tabs/Ok.cs	55	translate	P1	"""Add last seen as new entry"" button modifiers:"		"""將上次看到的對話新增為項目"" 按鈕的組合鍵："	
-8ed6d65247	YesAlready/UI/Tabs/Ok.cs	56	translate	P1	   Shift-Click to add to a new or first existing folder.		   Shift-點擊可新增至新資料夾或第一個現有資料夾。	
+8ed6d65247	YesAlready/UI/Tabs/Ok.cs	56	translate	P1	   Shift-Click to add to a new or first existing folder.	folder=資料夾#glossary	   Shift-點擊可新增至新資料夾或第一個現有資料夾。	
 937dbf9507	YesAlready/UI/Tabs/Ok.cs	58	translate	P1	Currently supported text addons:		目前支援的文字 addon：	
 da4a6f4055	YesAlready/UI/Tabs/Ok.cs	59	preserve	-	  - SelectOk			addon name
 17f2755630	YesAlready/UI/Tabs/Ok.cs	79	preserve	-	{0}			
@@ -434,7 +434,7 @@ bdcf2b4187	YesAlready/UI/Tabs/Ok.cs	134	translate	P1	Delete	Delete=刪除#Addon:
 c3986f8477	YesAlready/UI/Tabs/Talk.cs	19	preserve	-	Your text goes here			default text stored in configuration
 e986a27e62	YesAlready/UI/Tabs/Talk.cs	25	translate	P1	Add current target as a new entry	Target=目標#Addon:1030:0	將目前的目標新增為項目	
 0282b01a8b	YesAlready/UI/Tabs/Talk.cs	36	translate	P0	Unable to add entry: no target selected.	Target=目標#Addon:1030:0	無法新增項目：未選擇目標。	
-bc94186a1d	YesAlready/UI/Tabs/Talk.cs	40	translate	P1	Add folder		新增資料夾	
+bc94186a1d	YesAlready/UI/Tabs/Talk.cs	40	translate	P1	Add folder	folder=資料夾#glossary	新增資料夾	
 48c361def5	YesAlready/UI/Tabs/Talk.cs	42	preserve	-	Untitled folder			default text stored in configuration
 ae1cf0ce26	YesAlready/UI/Tabs/Talk.cs	48	translate	P1	Enter into the input all or part of the selected taret name while in a talk dialog.	Target=目標#Addon:1030:0	在輸入框中輸入 Talk 對話時所選目標名稱的全部或部分。	
 1997dbb2ce	YesAlready/UI/Tabs/Talk.cs	49	translate	P1	"For example: ""Moyce"" in the Crystarium."	!The Crystarium=The Crystarium#Addon:1600:0;The Crystarium=水晶都#PlaceName:516:0;Moyce=莫伊絲#ENpcResident:1027848:0	"例如：水晶都的 ""莫伊絲""。"	
@@ -457,7 +457,7 @@ af9d52c8a9	YesAlready/UI/Tabs/Talk.cs	159	preserve	-	Could not find target			def
 9349649a83	YesAlready/UI/Tabs/YesNo.cs	23	translate	P1	Add new entry		新增項目	
 55eff84218	YesAlready/UI/Tabs/YesNo.cs	25	preserve	-	Your text goes here			default text stored in configuration
 b59a976b8b	YesAlready/UI/Tabs/YesNo.cs	31	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
-a847481ce9	YesAlready/UI/Tabs/YesNo.cs	43	translate	P1	Add folder		新增資料夾	
+a847481ce9	YesAlready/UI/Tabs/YesNo.cs	43	translate	P1	Add folder	folder=資料夾#glossary	新增資料夾	
 715bc5fcfa	YesAlready/UI/Tabs/YesNo.cs	45	preserve	-	Untitled folder			default text stored in configuration
 93e1ac2cd5	YesAlready/UI/Tabs/YesNo.cs	51	translate	P1	Enter into the input all or part of the text inside a dialog.		在輸入框中輸入對話框內文字的全部或部分。	
 c5ea755863	YesAlready/UI/Tabs/YesNo.cs	52	translate	P1	"For example: ""Teleport to "" for the teleport dialog."	Teleport=傳送#Addon:186:0	"例如：傳送對話框的 ""確定要傳送到""。"	example text from Addon:3217:0
@@ -469,8 +469,8 @@ e77b78b509	YesAlready/UI/Tabs/YesNo.cs	56	translate	P1	"Or simpler: ""/Teleport 
 ae886d2f40	YesAlready/UI/Tabs/YesNo.cs	61	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
 c5d2fa65f1	YesAlready/UI/Tabs/YesNo.cs	62	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
 0090dc4a8a	YesAlready/UI/Tabs/YesNo.cs	64	translate	P1	"""Add last seen as new entry"" button modifiers:"		"""將上次看到的對話新增為項目"" 按鈕的組合鍵："	
-510e117cf2	YesAlready/UI/Tabs/YesNo.cs	65	translate	P1	   Shift-Click to add to a new or first existing folder with the current zone name, restricted to that zone.		   Shift-點擊可新增至以目前區域名稱命名的新資料夾或第一個現有資料夾，並限定於該區域。	
-304858af4f	YesAlready/UI/Tabs/YesNo.cs	66	translate	P1	   Ctrl-Click to create a entry restricted to the current zone, without a named folder.		   Ctrl-點擊可建立限定於目前區域的項目，不建立具名資料夾。	
+510e117cf2	YesAlready/UI/Tabs/YesNo.cs	65	translate	P1	   Shift-Click to add to a new or first existing folder with the current zone name, restricted to that zone.	zone=區域#glossary;folder=資料夾#glossary	   Shift-點擊可新增至以目前區域名稱命名的新資料夾或第一個現有資料夾，並限定於該區域。	
+304858af4f	YesAlready/UI/Tabs/YesNo.cs	66	translate	P1	   Ctrl-Click to create a entry restricted to the current zone, without a named folder.	zone=區域#glossary;folder=資料夾#glossary	   Ctrl-點擊可建立限定於目前區域的項目，不建立具名資料夾。	
 46039f8ae5	YesAlready/UI/Tabs/YesNo.cs	67	translate	P1	"   Alt-Click to create a ""Select No"" entry instead of ""Select Yes"""	Yes=是#Addon:576:0;No=否#Addon:577:0	"   Alt-點擊可建立 ""選擇否"" 項目，而非 ""選擇是"""	
 935b81a77f	YesAlready/UI/Tabs/YesNo.cs	68	translate	P1	   Alt-Click can be combined with Shift/Ctrl-Click.		   Alt-點擊可與 Shift/Ctrl-點擊合併使用。	
 4d55c19a89	YesAlready/UI/Tabs/YesNo.cs	70	translate	P1	Currently supported text addons:		目前支援的文字 addon：	
@@ -484,18 +484,18 @@ c51383987b	YesAlready/UI/Tabs/YesNo.cs	89	translate	P1	Auto GimmickYesNo		自動
 938ba27ff4	YesAlready/UI/Tabs/YesNo.cs	106	translate	P1	Auto Collectables	Collectables=收藏品#Addon:1456:0	自動收藏品	
 8de4770dfa	YesAlready/UI/Tabs/YesNo.cs	112	translate	P1	Automatically accept collectables that are worth turning in and decline insufficient ones.	collectable=收藏品#Addon:1055:0;turn in=遞交#glossary	自動接受值得遞交的收藏品，並拒絕不足的收藏品。	
 1c0916ca72	YesAlready/UI/Tabs/YesNo.cs	128	preserve	-	{0}			
-8095f996da	YesAlready/UI/Tabs/YesNo.cs	135	translate	P1	Invalid Text and Zone Regex		文字與區域正規表示式無效	glossary: zone=區域
+8095f996da	YesAlready/UI/Tabs/YesNo.cs	135	translate	P1	Invalid Text and Zone Regex	zone=區域#glossary	文字與區域正規表示式無效	glossary: zone=區域
 892b75d0a9	YesAlready/UI/Tabs/YesNo.cs	137	translate	P1	Invalid Text Regex		文字正規表示式無效	
-9b44dd2ee3	YesAlready/UI/Tabs/YesNo.cs	139	translate	P1	Invalid Zone Regex		區域正規表示式無效	glossary: zone=區域
+9b44dd2ee3	YesAlready/UI/Tabs/YesNo.cs	139	translate	P1	Invalid Zone Regex	zone=區域#glossary	區域正規表示式無效	glossary: zone=區域
 ef06aae8c1	YesAlready/UI/Tabs/YesNo.cs	164	internal-id	-	{0}-popup			
 92fdd3aba0	YesAlready/UI/Tabs/YesNo.cs	178	translate	P1	Enabled		啟用	
 92b1ab138f	YesAlready/UI/Tabs/YesNo.cs	186	translate	P1	Click Yes	Yes=是#Addon:576:0	點擊是	
 575bcfa904	YesAlready/UI/Tabs/YesNo.cs	186	translate	P1	Click No	No=否#Addon:577:0	點擊否	
 bdcbb834bb	YesAlready/UI/Tabs/YesNo.cs	196	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
 087c92107f	YesAlready/UI/Tabs/YesNo.cs	206	internal-id	-				
-5337f7c4fe	YesAlready/UI/Tabs/YesNo.cs	213	translate	P1	Zone Restricted		限定區域	glossary: zone=區域
-6c7b70c0f6	YesAlready/UI/Tabs/YesNo.cs	223	translate	P1	Zone List		區域列表	glossary: zone=區域
-f98607b119	YesAlready/UI/Tabs/YesNo.cs	227	translate	P1	Fill with current zone		填入目前的區域	
+5337f7c4fe	YesAlready/UI/Tabs/YesNo.cs	213	translate	P1	Zone Restricted	zone=區域#glossary	限定區域	glossary: zone=區域
+6c7b70c0f6	YesAlready/UI/Tabs/YesNo.cs	223	translate	P1	Zone List	zone=區域#glossary	區域列表	glossary: zone=區域
+f98607b119	YesAlready/UI/Tabs/YesNo.cs	227	translate	P1	Fill with current zone	zone=區域#glossary	填入目前的區域	
 73caf41864	YesAlready/UI/Tabs/YesNo.cs	237	preserve	-	Could not find name			default text stored in configuration
 7b33180b7a	YesAlready/UI/Tabs/YesNo.cs	243	internal-id	-				
 67d20ed82d	YesAlready/UI/Tabs/YesNo.cs	250	translate	P1	Condition Restricted	Condition=條件#Addon:3625:0	限定條件	
@@ -507,7 +507,7 @@ f98607b119	YesAlready/UI/Tabs/YesNo.cs	227	translate	P1	Fill with current zone		
 3b7539844a	YesAlready/UI/Tabs/YesNo.cs	280	internal-id	-				
 88290184c5	YesAlready/UI/Tabs/YesNo.cs	287	internal-id	-				
 8f209af68e	YesAlready/UI/Tabs/YesNo.cs	305	internal-id	-				
-15090a497f	YesAlready/UI/ZoneListWindow.cs	11	translate	P0	{0} Zone List		{0} 區域列表	glossary: zone=區域
+15090a497f	YesAlready/UI/ZoneListWindow.cs	11	translate	P0	{0} Zone List	zone=區域#glossary	{0} 區域列表	glossary: zone=區域
 f9cb08c0ad	YesAlready/UI/ZoneListWindow.cs	23	translate	P1	Current ID: {0}	ID=編號#Addon:1897:0	目前編號：{0}	
 0fb4694c9a	YesAlready/UI/ZoneListWindow.cs	25	translate	P1	Sort by Name	Sort by Name=按名字排列#Addon:1492:0	按名字排列	
 02ae8f05cf	YesAlready/UI/ZoneListWindow.cs	29	translate	P1	ID	ID=編號#Addon:1897:0	編號	
@@ -555,10 +555,10 @@ be3e527e23	YesAlready/YesAlready.cs	163	translate	P0	{0} - Toggle the config win
 9369c0c058	YesAlready/YesAlready.cs	164	translate	P0	{0} toggle - Toggle the plugin on/off.	plugin=插件#glossary	{0} toggle - 開啟/關閉插件。	
 7eb5802330	YesAlready/YesAlready.cs	165	translate	P0	{0} last - Add the last seen YesNo dialog.		{0} last - 新增上次看到的 YesNo 對話框。	
 12f98e2f9c	YesAlready/YesAlready.cs	166	translate	P0	{0} last no - Add the last seen YesNo dialog as a no.	No=否#Addon:577:0	{0} last no - 新增上次看到的 YesNo 對話框，並設為否。	
-eedbd51a6e	YesAlready/YesAlready.cs	167	translate	P0	{0} last zone - Add the last seen YesNo dialog with the current zone name.		{0} last zone - 新增上次看到的 YesNo 對話框，並附上目前的區域名稱。	
-b3cf2e3ed0	YesAlready/YesAlready.cs	168	translate	P0	{0} last zone no - Add the last seen YesNo dialog with the current zone name as a no.	No=否#Addon:577:0	{0} last zone no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，並設為否。	
-26affadd96	YesAlready/YesAlready.cs	169	translate	P0	{0} last zone folder - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name.		{0} last zone folder - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中。	
-e2cf5cccd2	YesAlready/YesAlready.cs	170	translate	P0	{0} last zone folder no - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name as a no.	No=否#Addon:577:0	{0} last zone folder no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中，並設為否。	
+eedbd51a6e	YesAlready/YesAlready.cs	167	translate	P0	{0} last zone - Add the last seen YesNo dialog with the current zone name.	zone=區域#glossary	{0} last zone - 新增上次看到的 YesNo 對話框，並附上目前的區域名稱。	
+b3cf2e3ed0	YesAlready/YesAlready.cs	168	translate	P0	{0} last zone no - Add the last seen YesNo dialog with the current zone name as a no.	No=否#Addon:577:0;zone=區域#glossary	{0} last zone no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，並設為否。	
+26affadd96	YesAlready/YesAlready.cs	169	translate	P0	{0} last zone folder - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name.	zone=區域#glossary;folder=資料夾#glossary	{0} last zone folder - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中。	
+e2cf5cccd2	YesAlready/YesAlready.cs	170	translate	P0	{0} last zone folder no - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name as a no.	No=否#Addon:577:0;zone=區域#glossary;folder=資料夾#glossary	{0} last zone folder no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中，並設為否。	
 a3235dd2b8	YesAlready/YesAlready.cs	171	translate	P0	{0} lastlist - Add the last selected list dialog with the target at the time.	Target=目標#Addon:1030:0	{0} lastlist - 新增上次選擇的清單對話框，並附上當時的目標。	
 9afcd206e8	YesAlready/YesAlready.cs	172	translate	P0	{0} lasttalk - Add the last seen target during a Talk dialog.	Target=目標#Addon:1030:0	{0} lasttalk - 新增 Talk 對話框中上次看到的目標。	
 82bec7d0cd	YesAlready/YesAlready.cs	173	translate	P0	{0} dutyconfirm - Toggle duty confirm.	Duty=任務#Addon:2225:0	{0} dutyconfirm - 切換任務確認。	
