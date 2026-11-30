@@ -186,7 +186,7 @@ a789d776e8	YesAlready/UI/MainWindow.cs	393	translate	P1	Greater than or equal		�
 544c73d56f	YesAlready/UI/MainWindow.cs	465	log	-	"Could not find parent of node ""{0}"""			
 c69030d454	YesAlready/UI/MainWindow.cs	471	log	-	"Could not find parent of node ""{0}"""			
 85ae68f052	YesAlready/UI/MainWindow.cs	503	log	-	"Could not find root folder for node ""{0}"""			
-202fafd2e9	YesAlready/UI/Tabs/Bothers.cs	13	translate	P1	None	None=無#Addon:7:0	無	
+202fafd2e9	YesAlready/UI/Tabs/Bothers.cs	13	translate	P1	None	None=無#Addon:7:0	無	wrapped at use: YesAlready/UI/Tabs/Bothers.cs:47
 28e762c72d	YesAlready/UI/Tabs/Bothers.cs	14	preserve	-	Control	Control=加工精度#Addon:275:0		key name
 1f67547404	YesAlready/UI/Tabs/Bothers.cs	15	preserve	-	Alt			key name
 9d33f36d42	YesAlready/UI/Tabs/Bothers.cs	16	preserve	-	Shift			key name
@@ -219,7 +219,7 @@ f0f6b3027c	YesAlready/UI/Tabs/Bothers.cs	170	preserve	-	RetainerTaskAsk
 e96dd6f305	YesAlready/UI/Tabs/Bothers.cs	178	preserve	-	RetainerTaskResult			
 e8b276b754	YesAlready/UI/Tabs/Bothers.cs	183	translate	P1	Automatically send a retainer on the same venture as before when receiving an item.	retainer=僱員#Addon:532:0;venture=探險#Addon:2322:0	領取道具時，自動讓僱員再次進行與之前相同的探險。	
 c22b996016	YesAlready/UI/Tabs/Bothers.cs	186	preserve	-	RetainerItemTransferList			
-2398d19e90	YesAlready/UI/Tabs/Bothers.cs	191	translate	P1	Skip the confirmation in the RetainerItemTransferList window to entrust all items to the retainer.	retainer=僱員#Addon:532:0	略過 RetainerItemTransferList 視窗中將所有道具交給僱員保管的確認。	
+2398d19e90	YesAlready/UI/Tabs/Bothers.cs	191	translate	P1	Skip the confirmation in the RetainerItemTransferList window to entrust all items to the retainer.	retainer=僱員#Addon:532:0;entrust=保管#glossary	略過 RetainerItemTransferList 視窗中將所有道具交給僱員保管的確認。	
 b12ec97afe	YesAlready/UI/Tabs/Bothers.cs	194	preserve	-	RetainerItemTransferProgress			
 2d0c768d3f	YesAlready/UI/Tabs/Bothers.cs	199	translate	P1	Automatically closes the RetainerItemTransferProgress window when finished entrusting items.	retainer=僱員#Addon:532:0	道具交給僱員保管完成時，自動關閉 RetainerItemTransferProgress 視窗。	
 642090b0d6	YesAlready/UI/Tabs/Bothers.cs	202	translate	P1	AirShipExplorationResult - Finalize		AirShipExplorationResult - 完成報告	
