@@ -155,7 +155,7 @@ a886fecb06	YesAlready/UI/MainWindow.cs	98	internal-id	-	Server info bar
 1afb3607e9	YesAlready/UI/MainWindow.cs	103	preserve	-	DtrIgnore			
 4b59d30142	YesAlready/UI/MainWindow.cs	105	preserve	-	DTR			Dalamud's DTR bar abbreviation
 9c1cfbf518	YesAlready/UI/MainWindow.cs	115	preserve	-	QueueSave			
-aeae85c8d6	YesAlready/UI/MainWindow.cs	117	translate	P1	Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.	plugin=插件#glossary;server info bar=基本情報列#glossary;DTR bar=基本情報列#glossary	在基本情報列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。	glossary: Server Info Bar=基本情報列
+aeae85c8d6	YesAlready/UI/MainWindow.cs	117	translate	P1	Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.	plugin=插件#glossary;server info bar=基本情報列#glossary;DTR bar=基本情報列#glossary	在基本情報列（DTR）顯示 {0} 的狀態。點擊可切換插件的開關。	glossary: Server Info Bar=基本情報列
 193edd7324	YesAlready/UI/MainWindow.cs	121	preserve	-	{0}			
 0fa486a3e8	YesAlready/UI/MainWindow.cs	125	internal-id	-				
 2b9612b4e3	YesAlready/UI/MainWindow.cs	125	preserve	-	{0}			
@@ -201,18 +201,18 @@ cc834dc7c8	YesAlready/UI/Tabs/Bothers.cs	47	translate	P1	Disable Hotkey		停用�
 6a2d5335af	YesAlready/UI/Tabs/Bothers.cs	90	translate	P1	2. While this key is held, any Yes/No prompt will always default to yes, and all talk dialogue will be skipped. Be careful.		2. 按住此鍵時，所有是/否提示一律選擇是，並略過所有 Talk 對話。請小心使用。	
 1371da9738	YesAlready/UI/Tabs/Bothers.cs	96	translate	P1	Desynthesis and Aetherial Reduction	Desynthesis=道具分解#Addon:1815:0;Aetherial Reduction=精選#Addon:2160:0	道具分解與精選	
 242252e0ba	YesAlready/UI/Tabs/Bothers.cs	100	preserve	-	SalvageDialog			
-da8c5e6650	YesAlready/UI/Tabs/Bothers.cs	105	translate	P1	Remove the Desynthesis menu confirmation.	Desynthesis=道具分解#Addon:1815:0	移除道具分解選單的確認。	
+da8c5e6650	YesAlready/UI/Tabs/Bothers.cs	105	translate	P1	Remove the Desynthesis menu confirmation.	Desynthesis=道具分解#Addon:1815:0	略過道具分解選單的確認步驟。	
 d3562cf625	YesAlready/UI/Tabs/Bothers.cs	118	preserve	-	SalvageResults			
 8ecf6d131a	YesAlready/UI/Tabs/Bothers.cs	123	translate	P1	Automatically closes the SalvageResults window when done desynthesizing.	Desynthesize=分解#Addon:1833:0	分解完成時自動關閉 SalvageResults 視窗。	
 fb4c993ee5	YesAlready/UI/Tabs/Bothers.cs	126	preserve	-	PurifyResult			
 e59d2c3047	YesAlready/UI/Tabs/Bothers.cs	131	translate	P1	Automatically closes the PurifyResult window when done reducing.	Aetherial Reduction=精選#Addon:2160:0	精選完成時自動關閉 PurifyResult 視窗。	
 9244a0e570	YesAlready/UI/Tabs/Bothers.cs	137	translate	P1	Melding	Materia Melding=鑲嵌魔晶石#Addon:4420:0	鑲嵌魔晶石	
 5630150c1b	YesAlready/UI/Tabs/Bothers.cs	140	preserve	-	MateriaAttachDialog			
-38f863c2c1	YesAlready/UI/Tabs/Bothers.cs	145	translate	P1	Remove the materia melding confirmation menu.	Materia Melding=鑲嵌魔晶石#Addon:4420:0	移除鑲嵌魔晶石的確認選單。	
+38f863c2c1	YesAlready/UI/Tabs/Bothers.cs	145	translate	P1	Remove the materia melding confirmation menu.	Materia Melding=鑲嵌魔晶石#Addon:4420:0	略過鑲嵌魔晶石的確認選單。	
 78b793e056	YesAlready/UI/Tabs/Bothers.cs	148	preserve	-	MaterializeDialog			
-e64c02c4f2	YesAlready/UI/Tabs/Bothers.cs	153	translate	P1	Remove the create new (extract) materia confirmation.	!Create New=新建肖像#Addon:14669:0;Materia Extraction=精製魔晶石#Addon:4400:0	移除精製魔晶石的確認。	create new (extract) materia is the game's Materia Extraction
+e64c02c4f2	YesAlready/UI/Tabs/Bothers.cs	153	translate	P1	Remove the create new (extract) materia confirmation.	!Create New=新建肖像#Addon:14669:0;Materia Extraction=精製魔晶石#Addon:4400:0	略過精製魔晶石的確認步驟。	create new (extract) materia is the game's Materia Extraction
 973e2b4325	YesAlready/UI/Tabs/Bothers.cs	156	preserve	-	MateriaRetrieveDialog			
-e55b9e4422	YesAlready/UI/Tabs/Bothers.cs	161	translate	P1	Remove the retrieve materia confirmation.	Retrieve Materia=回收魔晶石#Addon:5484:0	移除回收魔晶石的確認。	
+e55b9e4422	YesAlready/UI/Tabs/Bothers.cs	161	translate	P1	Remove the retrieve materia confirmation.	Retrieve Materia=回收魔晶石#Addon:5484:0	略過回收魔晶石的確認步驟。	
 9d6fe54c10	YesAlready/UI/Tabs/Bothers.cs	167	translate	P1	Retainers and Submersibles	Retainer=僱員#Addon:532:0;!Submersibles=潛水艇名#Addon:8817:0;submersible=潛水艇#Addon:6888:0	僱員與潛水艇	
 f0f6b3027c	YesAlready/UI/Tabs/Bothers.cs	170	preserve	-	RetainerTaskAsk			
 0573da6ec7	YesAlready/UI/Tabs/Bothers.cs	175	translate	P1	Skip the confirmation in the final dialog before sending out a retainer.	retainer=僱員#Addon:532:0	略過派遣僱員前最後一個對話框中的確認。	
@@ -255,14 +255,14 @@ ea77d0463e	YesAlready/UI/Tabs/Bothers.cs	352	translate	P1	Automatically quit Cho
 fb64afcde8	YesAlready/UI/Tabs/Bothers.cs	360	translate	P1	Automatically confirm selling Triple Triad cards in the saucer.	Triple Triad=九宮幻卡#Addon:9529:0;Gold Saucer=金碟遊樂園#Addon:8612:0	自動確認在金碟遊樂園出售九宮幻卡。	
 187cac4af1	YesAlready/UI/Tabs/Bothers.cs	366	translate	P1	Shops		商店	
 0bb6afe60f	YesAlready/UI/Tabs/Bothers.cs	369	preserve	-	InclusionShopRemember			
-9ac9eef8bf	YesAlready/UI/Tabs/Bothers.cs	374	translate	P1	Remember the last panel visited on the scrip exchange window.	scrip exchange=工票交易員#ENpcResident:1001617:0;!scrip exchange=貿易人員#ENpcResident:1025963:8	記住工票交易員視窗上次瀏覽的頁面。	
+9ac9eef8bf	YesAlready/UI/Tabs/Bothers.cs	374	translate	P1	Remember the last panel visited on the scrip exchange window.	!scrip exchange=工票交易員#ENpcResident:1001617:0;!scrip exchange=貿易人員#ENpcResident:1025963:8	記住上次在工票兌換視窗瀏覽的頁面。	
 399a8c79fc	YesAlready/UI/Tabs/Bothers.cs	377	preserve	-	ShopExchangeItemDialog			
 e92e017ce0	YesAlready/UI/Tabs/Bothers.cs	382	translate	P1	Automatically exchange items/currencies in various shops (e.g., scrip vendors).	scrip exchange=工票交易員#ENpcResident:1001617:0;scrip=工票#glossary	在各種商店中自動兌換道具/貨幣（例如工票交易員）。	
 13121baf01	YesAlready/UI/Tabs/Bothers.cs	387	translate	P1	Other		其他	
 5a01ef76f5	YesAlready/UI/Tabs/Bothers.cs	390	preserve	-	SatisfactionSupply			
-6626f8e97b	YesAlready/UI/Tabs/Bothers.cs	395	translate	P1	Automatically turn in any available collectibles for Custom Deliveries.	turn in=遞交#glossary;Custom Deliveries=老主顧交易#Addon:5700:0;Collectables=收藏品#Addon:1456:0	自動向老主顧交易遞交所有可遞交的收藏品。	
+6626f8e97b	YesAlready/UI/Tabs/Bothers.cs	395	translate	P1	Automatically turn in any available collectibles for Custom Deliveries.	turn in=遞交#glossary;Custom Deliveries=老主顧交易#Addon:5700:0;Collectables=收藏品#Addon:1456:0	自動遞交老主顧交易中所有可遞交的收藏品。	
 469b9299af	YesAlready/UI/Tabs/Bothers.cs	398	preserve	-	GrandCompanySupplyReward			
-4f578065c3	YesAlready/UI/Tabs/Bothers.cs	403	translate	P1	Skip the confirmation when submitting Grand Company expert delivery items.	Grand Company=軍隊#Addon:337:0;Expert Delivery=籌備稀有品#Addon:4574:0	略過向軍隊提交籌備稀有品道具時的確認。	
+4f578065c3	YesAlready/UI/Tabs/Bothers.cs	403	translate	P1	Skip the confirmation when submitting Grand Company expert delivery items.	Grand Company=軍隊#Addon:337:0;Expert Delivery=籌備稀有品#Addon:4574:0	遞交軍隊的「籌備稀有品」道具時，略過確認。	
 30eb14f513	YesAlready/UI/Tabs/Bothers.cs	406	preserve	-	JournalResultComplete			
 b25f1f8c4a	YesAlready/UI/Tabs/Bothers.cs	411	translate	P1	Automatically confirm quest reward acceptance when there is nothing to choose.		沒有可選擇的報酬時，自動確認領取任務報酬。	
 5e02f3a92a	YesAlready/UI/Tabs/Bothers.cs	414	preserve	-	GuildLeveDifficulty			
@@ -277,7 +277,7 @@ d449af2dd9	YesAlready/UI/Tabs/Bothers.cs	446	preserve	-	BannerPreviewUpdate
 d85aa7ee11	YesAlready/UI/Tabs/Bothers.cs	451	translate	P1	Automatically update portraits.		自動更新肖像。	
 7403a4d2dd	YesAlready/UI/Tabs/Bothers.cs	457	translate	P1	Forays	Field Operations=特殊場景探索#Addon:2307:0	特殊場景探索	Forays: the game's Field Operations
 4f0dda1ae2	YesAlready/UI/Tabs/Bothers.cs	460	preserve	-	ItemInspectionResult			
-a18630ab66	YesAlready/UI/Tabs/Bothers.cs	465	translate	P1	Eureka/Bozja lockboxes, forgotten fragments, and more. Warning: this does not check if you are maxed on items. Rate limiter (pause after N items).	Eureka=優雷卡#ContentType:26:0;Bozja=博茲雅#PlaceName:3534:0;lockbox=上鎖的寶箱#Item:17341:0;forgotten fragment=失傳碎晶#Item:30884:0	優雷卡/博茲雅的上鎖的寶箱、失傳碎晶等。警告：這不會檢查你的道具是否已達上限。速率限制（每 N 個道具後暫停）。	Bozja from 南方博茲雅戰線; 失傳碎晶 from 未鑑定的新銳失傳碎晶
+a18630ab66	YesAlready/UI/Tabs/Bothers.cs	465	translate	P1	Eureka/Bozja lockboxes, forgotten fragments, and more. Warning: this does not check if you are maxed on items. Rate limiter (pause after N items).	Eureka=優雷卡#ContentType:26:0;Bozja=博茲雅#PlaceName:3534:0;lockbox=上鎖的寶箱#Item:17341:0;forgotten fragment=失傳碎晶#Item:30884:0	優雷卡／博茲雅的「上鎖的寶箱」、失傳碎晶等。警告：這不會檢查你的道具是否已達上限。速率限制（每 N 個道具後暫停）。	Bozja from 南方博茲雅戰線; 失傳碎晶 from 未鑑定的新銳失傳碎晶
 a3c25ff54b	YesAlready/UI/Tabs/Bothers.cs	477	translate	P1	Rate limiter (pause after N items, 0 to disable).		速率限制（每 N 個道具後暫停，0 為停用）。	
 4cf98694ed	YesAlready/UI/Tabs/Bothers.cs	481	preserve	-	WKSAnnounceHide			
 0d94045d8a	YesAlready/UI/Tabs/Bothers.cs	486	translate	P1	Hide Cosmic Exploration announcements.	Cosmic Exploration=宇宙探索#Addon:3849:0	隱藏宇宙探索的公告。	
@@ -478,7 +478,7 @@ c5d2fa65f1	YesAlready/UI/Tabs/YesNo.cs	62	translate	P1	Ctrl-Shift right click a 
 dacee9b85e	YesAlready/UI/Tabs/YesNo.cs	79	internal-id	-	SelectYesno additional options			
 99c97cbf05	YesAlready/UI/Tabs/YesNo.cs	85	internal-id	-	SelectYesno additional options			popup ID, matches OpenPopup
 c51383987b	YesAlready/UI/Tabs/YesNo.cs	89	translate	P1	Auto GimmickYesNo		自動 GimmickYesNo	
-0866606765	YesAlready/UI/Tabs/YesNo.cs	94	translate	P1	"Automatically confirm any Yesno dialogs that are part of the GimmickYesNo sheet.\nThese are mostly the dungeon Yesnos like ""Unlock this door?"" or ""Pickup this item?"""		"自動確認所有屬於 GimmickYesNo 表的 Yesno 對話框。\n這些大多是副本中的 Yesno，例如 ""要開啟這扇門嗎？"" 或 ""要撿起這個道具嗎？"""	
+0866606765	YesAlready/UI/Tabs/YesNo.cs	94	translate	P1	"Automatically confirm any Yesno dialogs that are part of the GimmickYesNo sheet.\nThese are mostly the dungeon Yesnos like ""Unlock this door?"" or ""Pickup this item?"""		"自動確認所有屬於 GimmickYesNo 資料表的「是／否」對話框。\n這些大多是副本中的「是／否」對話框，例如 ""要開啟這扇門嗎？"" 或 ""要撿起這個道具嗎？"""	
 7726d1ad5e	YesAlready/UI/Tabs/YesNo.cs	97	preserve	-	LookingForGroup x SelectYesno			addon name label
 8cf1726831	YesAlready/UI/Tabs/YesNo.cs	103	translate	P1	Automatically confirm when joining a party finder group.	Party Finder=隊員招募#Addon:2201:0	加入隊員招募的小隊時自動確認。	
 938ba27ff4	YesAlready/UI/Tabs/YesNo.cs	106	translate	P1	Auto Collectables	Collectables=收藏品#Addon:1456:0	自動收藏品	
@@ -553,12 +553,12 @@ b437102395	YesAlready/YesAlready.cs	154	log	-	I didn't quite understand that.
 cf8a40613f	YesAlready/YesAlready.cs	162	translate	P0	Help menu		說明選單	
 be3e527e23	YesAlready/YesAlready.cs	163	translate	P0	{0} - Toggle the config window.		{0} - 切換設定視窗。	
 9369c0c058	YesAlready/YesAlready.cs	164	translate	P0	{0} toggle - Toggle the plugin on/off.	plugin=插件#glossary	{0} toggle - 開啟/關閉插件。	
-7eb5802330	YesAlready/YesAlready.cs	165	translate	P0	{0} last - Add the last seen YesNo dialog.		{0} last - 新增上次看到的 YesNo 對話框。	
-12f98e2f9c	YesAlready/YesAlready.cs	166	translate	P0	{0} last no - Add the last seen YesNo dialog as a no.	No=否#Addon:577:0	{0} last no - 新增上次看到的 YesNo 對話框，並設為否。	
-eedbd51a6e	YesAlready/YesAlready.cs	167	translate	P0	{0} last zone - Add the last seen YesNo dialog with the current zone name.	zone=區域#glossary	{0} last zone - 新增上次看到的 YesNo 對話框，並附上目前的區域名稱。	
-b3cf2e3ed0	YesAlready/YesAlready.cs	168	translate	P0	{0} last zone no - Add the last seen YesNo dialog with the current zone name as a no.	No=否#Addon:577:0;zone=區域#glossary	{0} last zone no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，並設為否。	
-26affadd96	YesAlready/YesAlready.cs	169	translate	P0	{0} last zone folder - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name.	zone=區域#glossary;folder=資料夾#glossary	{0} last zone folder - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中。	
-e2cf5cccd2	YesAlready/YesAlready.cs	170	translate	P0	{0} last zone folder no - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name as a no.	No=否#Addon:577:0;zone=區域#glossary;folder=資料夾#glossary	{0} last zone folder no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中，並設為否。	
+7eb5802330	YesAlready/YesAlready.cs	165	translate	P0	{0} last - Add the last seen YesNo dialog.		{0} last - 新增上次看到的 是／否對話框。	
+12f98e2f9c	YesAlready/YesAlready.cs	166	translate	P0	{0} last no - Add the last seen YesNo dialog as a no.	No=否#Addon:577:0	{0} last no - 新增上次看到的 是／否對話框，並設為否。	
+eedbd51a6e	YesAlready/YesAlready.cs	167	translate	P0	{0} last zone - Add the last seen YesNo dialog with the current zone name.	zone=區域#glossary	{0} last zone - 新增上次看到的 是／否對話框，並附上目前的區域名稱。	
+b3cf2e3ed0	YesAlready/YesAlready.cs	168	translate	P0	{0} last zone no - Add the last seen YesNo dialog with the current zone name as a no.	No=否#Addon:577:0;zone=區域#glossary	{0} last zone no - 新增上次看到的 是／否對話框並附上目前的區域名稱，並設為否。	
+26affadd96	YesAlready/YesAlready.cs	169	translate	P0	{0} last zone folder - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name.	zone=區域#glossary;folder=資料夾#glossary	{0} last zone folder - 新增上次看到的 是／否對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中。	
+e2cf5cccd2	YesAlready/YesAlready.cs	170	translate	P0	{0} last zone folder no - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name as a no.	No=否#Addon:577:0;zone=區域#glossary;folder=資料夾#glossary	{0} last zone folder no - 新增上次看到的 是／否對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中，並設為否。	
 a3235dd2b8	YesAlready/YesAlready.cs	171	translate	P0	{0} lastlist - Add the last selected list dialog with the target at the time.	Target=目標#Addon:1030:0	{0} lastlist - 新增上次選擇的清單對話框，並附上當時的目標。	
 9afcd206e8	YesAlready/YesAlready.cs	172	translate	P0	{0} lasttalk - Add the last seen target during a Talk dialog.	Target=目標#Addon:1030:0	{0} lasttalk - 新增 Talk 對話框中上次看到的目標。	
 82bec7d0cd	YesAlready/YesAlready.cs	173	translate	P0	{0} dutyconfirm - Toggle duty confirm.	Duty=任務#Addon:2225:0	{0} dutyconfirm - 切換任務確認。	
