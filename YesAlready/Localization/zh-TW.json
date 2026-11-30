@@ -87,7 +87,7 @@
   "Delete": "刪除",
   "Desynthesis and Aetherial Reduction": "道具分解與精選",
   "Disable Hotkey": "停用快捷鍵",
-  "Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.": "在伺服器資訊列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。",
+  "Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.": "在基本情報列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。",
   "Double click an entry for quick enable/disable.": "雙擊項目可快速啟用/停用。",
   "Duties": "任務",
   "Duty Confirm and One Time Confirm {0}.": "任務確認與單次確認{0}。",

@@ -155,7 +155,7 @@ a886fecb06	YesAlready/UI/MainWindow.cs	98	internal-id	-	Server info bar
 1afb3607e9	YesAlready/UI/MainWindow.cs	103	preserve	-	DtrIgnore			
 4b59d30142	YesAlready/UI/MainWindow.cs	105	preserve	-	DTR			Dalamud's DTR bar abbreviation
 9c1cfbf518	YesAlready/UI/MainWindow.cs	115	preserve	-	QueueSave			
-aeae85c8d6	YesAlready/UI/MainWindow.cs	117	translate	P1	Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.	plugin=插件#glossary	在伺服器資訊列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。	glossary: Server Info Bar=伺服器資訊列
+aeae85c8d6	YesAlready/UI/MainWindow.cs	117	translate	P1	Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.	plugin=插件#glossary	在基本情報列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。	glossary: Server Info Bar=基本情報列
 193edd7324	YesAlready/UI/MainWindow.cs	121	preserve	-	{0}			
 0fa486a3e8	YesAlready/UI/MainWindow.cs	125	internal-id	-				
 2b9612b4e3	YesAlready/UI/MainWindow.cs	125	preserve	-	{0}			
