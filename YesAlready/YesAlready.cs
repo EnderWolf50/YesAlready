@@ -32,6 +32,7 @@ public class YesAlready : IDalamudPlugin
     {
         P = this;
         ECommonsMain.Init(pluginInterface, P);
+        Loc.Init(pluginInterface);
 
         C = Svc.PluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
         C.Migrate();
@@ -41,10 +42,10 @@ public class YesAlready : IDalamudPlugin
         EzConfigGui.WindowSystem.AddWindow(new ZoneListWindow());
         EzConfigGui.WindowSystem.AddWindow(new ConditionsListWindow());
 
-        EzCmd.Add(Command, OnCommand, "Opens the plugin window.", int.MinValue);
-        Aliases.Each(a => EzCmd.Add(a, OnCommand, $"{Command} alias"));
+        EzCmd.Add(Command, OnCommand, Loc.T("Opens the plugin window."), int.MinValue);
+        Aliases.Each(a => EzCmd.Add(a, OnCommand, Loc.F("{0} alias", Command)));
 
-        _ = new EzDtr(() => new SeString(new TextPayload($"{Name}: {(C.Enabled ? (Service.BlockListHandler.Locked ? "Paused" : "On") : "Off")}")), () => { C.Enabled ^= true; C.Save(); });
+        _ = new EzDtr(() => new SeString(new TextPayload($"{Name}: {(C.Enabled ? (Service.BlockListHandler.Locked ? Loc.T("Paused") : Loc.T("On")) : Loc.T("Off"))}")), () => { C.Enabled ^= true; C.Save(); });
 
         LoadTerritories();
         ToggleFeatures(true);
@@ -87,6 +88,7 @@ public class YesAlready : IDalamudPlugin
     public void Dispose()
     {
         Svc.PluginInterface.UiBuilder.OpenMainUi -= EzConfigGui.Toggle;
+        Loc.Dispose();
         ECommonsMain.Dispose();
     }
 
@@ -157,19 +159,19 @@ public class YesAlready : IDalamudPlugin
     private static void CommandHelpMenu()
     {
         var sb = new StringBuilder();
-        sb.AppendLine("Help menu");
-        sb.AppendLine($"{Command} - Toggle the config window.");
-        sb.AppendLine($"{Command} toggle - Toggle the plugin on/off.");
-        sb.AppendLine($"{Command} last - Add the last seen YesNo dialog.");
-        sb.AppendLine($"{Command} last no - Add the last seen YesNo dialog as a no.");
-        sb.AppendLine($"{Command} last zone - Add the last seen YesNo dialog with the current zone name.");
-        sb.AppendLine($"{Command} last zone no - Add the last seen YesNo dialog with the current zone name as a no.");
-        sb.AppendLine($"{Command} last zone folder - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name.");
-        sb.AppendLine($"{Command} last zone folder no - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name as a no.");
-        sb.AppendLine($"{Command} lastlist - Add the last selected list dialog with the target at the time.");
-        sb.AppendLine($"{Command} lasttalk - Add the last seen target during a Talk dialog.");
-        sb.AppendLine($"{Command} dutyconfirm - Toggle duty confirm.");
-        sb.AppendLine($"{Command} onetimeconfirm - Toggles duty confirm as well as one-time confirm.");
+        sb.AppendLine(Loc.T("Help menu"));
+        sb.AppendLine(Loc.F("{0} - Toggle the config window.", Command));
+        sb.AppendLine(Loc.F("{0} toggle - Toggle the plugin on/off.", Command));
+        sb.AppendLine(Loc.F("{0} last - Add the last seen YesNo dialog.", Command));
+        sb.AppendLine(Loc.F("{0} last no - Add the last seen YesNo dialog as a no.", Command));
+        sb.AppendLine(Loc.F("{0} last zone - Add the last seen YesNo dialog with the current zone name.", Command));
+        sb.AppendLine(Loc.F("{0} last zone no - Add the last seen YesNo dialog with the current zone name as a no.", Command));
+        sb.AppendLine(Loc.F("{0} last zone folder - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name.", Command));
+        sb.AppendLine(Loc.F("{0} last zone folder no - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name as a no.", Command));
+        sb.AppendLine(Loc.F("{0} lastlist - Add the last selected list dialog with the target at the time.", Command));
+        sb.AppendLine(Loc.F("{0} lasttalk - Add the last seen target during a Talk dialog.", Command));
+        sb.AppendLine(Loc.F("{0} dutyconfirm - Toggle duty confirm.", Command));
+        sb.AppendLine(Loc.F("{0} onetimeconfirm - Toggles duty confirm as well as one-time confirm.", Command));
         Svc.Chat.PrintPluginMessage(sb);
     }
 
@@ -186,7 +188,7 @@ public class YesAlready : IDalamudPlugin
         Configuration.CreateNode<TextEntryNode>(C.RootFolder, createFolder, zoneRestricted ? GenericHelpers.GetRow<TerritoryType>(Player.Territory)?.Name.ExtractText() : null, !selectNo);
         C.Save();
 
-        Svc.Chat.PrintPluginMessage("Added a new text entry.");
+        Svc.Chat.PrintPluginMessage(Loc.T("Added a new text entry."));
     }
 
     private void CommandAddOkNode(bool createFolder)
@@ -202,7 +204,7 @@ public class YesAlready : IDalamudPlugin
         Configuration.CreateNode<OkEntryNode>(C.RootFolder, createFolder);
         C.Save();
 
-        Svc.Chat.PrintPluginMessage("Added a new text entry.");
+        Svc.Chat.PrintPluginMessage(Loc.T("Added a new text entry."));
     }
 
     private void CommandAddListNode()
@@ -228,7 +230,7 @@ public class YesAlready : IDalamudPlugin
         parent.Children.Add(newNode);
         C.Save();
 
-        Svc.Chat.PrintPluginMessage("Added a new list entry.");
+        Svc.Chat.PrintPluginMessage(Loc.T("Added a new list entry."));
     }
 
     private void CommandAddTalkNode()
@@ -247,7 +249,7 @@ public class YesAlready : IDalamudPlugin
         parent.Children.Add(newNode);
         C.Save();
 
-        Svc.Chat.PrintPluginMessage("Added a new talk entry.");
+        Svc.Chat.PrintPluginMessage(Loc.T("Added a new talk entry."));
     }
 
     private void ToggleDutyConfirm()
@@ -256,8 +258,8 @@ public class YesAlready : IDalamudPlugin
         C.ContentsFinderOneTimeConfirmEnabled = false;
         C.Save();
 
-        var state = C.ContentsFinderConfirmEnabled ? "enabled" : "disabled";
-        Svc.Chat.PrintPluginMessage($"Duty Confirm {state}.");
+        var state = C.ContentsFinderConfirmEnabled ? Loc.T("enabled") : Loc.T("disabled");
+        Svc.Chat.PrintPluginMessage(Loc.F("Duty Confirm {0}.", state));
     }
 
     private void ToggleOneTimeConfirm()
@@ -266,8 +268,8 @@ public class YesAlready : IDalamudPlugin
         C.ContentsFinderConfirmEnabled = C.ContentsFinderOneTimeConfirmEnabled;
         C.Save();
 
-        var state = C.ContentsFinderOneTimeConfirmEnabled ? "enabled" : "disabled";
-        Svc.Chat.PrintPluginMessage($"Duty Confirm and One Time Confirm {state}.");
+        var state = C.ContentsFinderOneTimeConfirmEnabled ? Loc.T("enabled") : Loc.T("disabled");
+        Svc.Chat.PrintPluginMessage(Loc.F("Duty Confirm and One Time Confirm {0}.", state));
     }
 
     #endregion

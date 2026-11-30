@@ -25,11 +25,11 @@ public static class NodeTypeExtensions
 
     public static string GetDisplayName(this NodeType type) => type switch
     {
-        NodeType.YesNo => "Yes/No Dialog",
-        NodeType.Ok => "OK Dialog",
-        NodeType.List => "List Selection",
-        NodeType.Talk => "Talk Dialog",
-        NodeType.Numerics => "Numeric Input",
-        _ => "Unknown"
+        NodeType.YesNo => Loc.T("Yes/No Dialog"),
+        NodeType.Ok => Loc.T("OK Dialog"),
+        NodeType.List => Loc.T("List Selection"),
+        NodeType.Talk => Loc.T("Talk Dialog"),
+        NodeType.Numerics => Loc.T("Numeric Input"),
+        _ => Loc.T("Unknown")
     };
 }

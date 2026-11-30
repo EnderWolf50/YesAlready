@@ -14,7 +14,7 @@ public static class Talk
         var newStyle = new Vector2(style.ItemSpacing.X / 2, style.ItemSpacing.Y);
         ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, newStyle);
 
-        if (ImGuiX.IconButton(FontAwesomeIcon.Plus, "Add new entry"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.Plus, Loc.T("Add new entry")))
         {
             var newNode = new TalkEntryNode { Enabled = false, TargetText = "Your text goes here" };
             TalkRootFolder.Children.Add(newNode);
@@ -22,7 +22,7 @@ public static class Talk
         }
 
         ImGui.SameLine();
-        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, "Add current target as a new entry"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, Loc.T("Add current target as a new entry")))
         {
             var target = Svc.Targets.Target;
             if (target != null)
@@ -33,11 +33,11 @@ public static class Talk
                 C.Save();
             }
             else
-                Svc.Toasts.ShowError("Unable to add entry: no target selected.");
+                Svc.Toasts.ShowError(Loc.T("Unable to add entry: no target selected."));
         }
 
         ImGui.SameLine();
-        if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, "Add folder"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, Loc.T("Add folder")))
         {
             var newNode = new TextFolderNode { Name = "Untitled folder" };
             TalkRootFolder.Children.Add(newNode);
@@ -45,19 +45,19 @@ public static class Talk
         }
 
         var sb = new StringBuilder();
-        sb.AppendLine("Enter into the input all or part of the selected taret name while in a talk dialog.");
-        sb.AppendLine("For example: \"Moyce\" in the Crystarium.");
+        sb.AppendLine(Loc.T("Enter into the input all or part of the selected taret name while in a talk dialog."));
+        sb.AppendLine(Loc.T("For example: \"Moyce\" in the Crystarium."));
         sb.AppendLine();
-        sb.AppendLine("Alternatively, wrap your text in forward slashes to use as a regex.");
-        sb.AppendLine("As such: \"/(Moyce|Eirikur)/\"");
+        sb.AppendLine(Loc.T("Alternatively, wrap your text in forward slashes to use as a regex."));
+        sb.AppendLine(Loc.T("As such: \"/(Moyce|Eirikur)/\""));
         sb.AppendLine();
-        sb.AppendLine("To skip your retainers, add the summoning bell.");
+        sb.AppendLine(Loc.T("To skip your retainers, add the summoning bell."));
         sb.AppendLine();
-        sb.AppendLine("Right click a line to view options.");
-        sb.AppendLine("Double click an entry for quick enable/disable.");
-        sb.AppendLine("Ctrl-Shift right click a line to delete it and any children.");
+        sb.AppendLine(Loc.T("Right click a line to view options."));
+        sb.AppendLine(Loc.T("Double click an entry for quick enable/disable."));
+        sb.AppendLine(Loc.T("Ctrl-Shift right click a line to delete it and any children."));
         sb.AppendLine();
-        sb.AppendLine("Currently supported list addons:");
+        sb.AppendLine(Loc.T("Currently supported list addons:"));
         sb.AppendLine("  - Talk");
 
         ImGui.SameLine();
@@ -84,7 +84,7 @@ public static class Talk
             ImGui.PopStyleColor();
 
         if (!validTarget)
-            ImGuiX.TextTooltip("Invalid Target Regex");
+            ImGuiX.TextTooltip(Loc.T("Invalid Target Regex"));
 
         if (ImGui.IsItemHovered())
         {
@@ -123,7 +123,7 @@ public static class Talk
         ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, spacing);
 
         var enabled = node.Enabled;
-        if (ImGui.Checkbox("Enabled", ref enabled))
+        if (ImGui.Checkbox(Loc.T("Enabled"), ref enabled))
         {
             node.Enabled = enabled;
             C.Save();
@@ -132,7 +132,7 @@ public static class Talk
         var trashAltWidth = ImGuiX.GetIconButtonWidth(FontAwesomeIcon.TrashAlt);
 
         ImGui.SameLine(ImGui.GetContentRegionMax().X - trashAltWidth);
-        if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, "Delete"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, Loc.T("Delete")))
         {
             if (C.TryFindParent(node, out var parentNode))
             {
@@ -144,7 +144,7 @@ public static class Talk
         var searchPlusWidth = ImGuiX.GetIconButtonWidth(FontAwesomeIcon.SearchPlus);
 
         ImGui.SameLine(ImGui.GetContentRegionMax().X - searchPlusWidth - trashAltWidth - spacing.X);
-        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, "Fill with current target"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, Loc.T("Fill with current target")))
         {
             var target = Svc.Targets.Target;
             var name = target?.Name?.TextValue ?? string.Empty;

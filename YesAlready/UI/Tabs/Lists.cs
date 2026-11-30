@@ -14,7 +14,7 @@ public static class Lists
         var newStyle = new Vector2(style.ItemSpacing.X / 2, style.ItemSpacing.Y);
         ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, newStyle);
 
-        if (ImGuiX.IconButton(FontAwesomeIcon.Plus, "Add new entry"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.Plus, Loc.T("Add new entry")))
         {
             var newNode = new ListEntryNode { Enabled = false, Text = "Your text goes here" };
             ListRootFolder.Children.Add(newNode);
@@ -22,7 +22,7 @@ public static class Lists
         }
 
         ImGui.SameLine();
-        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, "Add last selected as new entry"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, Loc.T("Add last selected as new entry")))
         {
             var newNode = new ListEntryNode { Enabled = true, Text = Service.Watcher.LastSeenListSelection, TargetRestricted = true, TargetText = Service.Watcher.LastSeenListTarget };
             ListRootFolder.Children.Add(newNode);
@@ -30,7 +30,7 @@ public static class Lists
         }
 
         ImGui.SameLine();
-        if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, "Add folder"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, Loc.T("Add folder")))
         {
             var newNode = new TextFolderNode { Name = "Untitled folder" };
             ListRootFolder.Children.Add(newNode);
@@ -38,19 +38,19 @@ public static class Lists
         }
 
         var sb = new StringBuilder();
-        sb.AppendLine("Enter into the input all or part of the text inside a line in a list dialog.");
-        sb.AppendLine("For example: \"Purchase a Mini Cactpot ticket\" in the Gold Saucer.");
+        sb.AppendLine(Loc.T("Enter into the input all or part of the text inside a line in a list dialog."));
+        sb.AppendLine(Loc.T("For example: \"Purchase a Mini Cactpot ticket\" in the Gold Saucer."));
         sb.AppendLine();
-        sb.AppendLine("Alternatively, wrap your text in forward slashes to use as a regex.");
-        sb.AppendLine("As such: \"/Purchase a .*? ticket/\"");
+        sb.AppendLine(Loc.T("Alternatively, wrap your text in forward slashes to use as a regex."));
+        sb.AppendLine(Loc.T("As such: \"/Purchase a .*? ticket/\""));
         sb.AppendLine();
-        sb.AppendLine("If any line in the list matches, then that line will be chosen.");
+        sb.AppendLine(Loc.T("If any line in the list matches, then that line will be chosen."));
         sb.AppendLine();
-        sb.AppendLine("Right click a line to view options.");
-        sb.AppendLine("Double click an entry for quick enable/disable.");
-        sb.AppendLine("Ctrl-Shift right click a line to delete it and any children.");
+        sb.AppendLine(Loc.T("Right click a line to view options."));
+        sb.AppendLine(Loc.T("Double click an entry for quick enable/disable."));
+        sb.AppendLine(Loc.T("Ctrl-Shift right click a line to delete it and any children."));
         sb.AppendLine();
-        sb.AppendLine("Currently supported list addons:");
+        sb.AppendLine(Loc.T("Currently supported list addons:"));
         sb.AppendLine("  - SelectString");
         sb.AppendLine("  - SelectIconString");
 
@@ -79,11 +79,11 @@ public static class Lists
             ImGui.PopStyleColor();
 
         if (!validRegex && !validTarget)
-            ImGuiX.TextTooltip("Invalid Text and Target Regex");
+            ImGuiX.TextTooltip(Loc.T("Invalid Text and Target Regex"));
         else if (!validRegex)
-            ImGuiX.TextTooltip("Invalid Text Regex");
+            ImGuiX.TextTooltip(Loc.T("Invalid Text Regex"));
         else if (!validTarget)
-            ImGuiX.TextTooltip("Invalid Target Regex");
+            ImGuiX.TextTooltip(Loc.T("Invalid Target Regex"));
 
         if (ImGui.IsItemHovered())
         {
@@ -122,7 +122,7 @@ public static class Lists
         ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, spacing);
 
         var enabled = node.Enabled;
-        if (ImGui.Checkbox("Enabled", ref enabled))
+        if (ImGui.Checkbox(Loc.T("Enabled"), ref enabled))
         {
             node.Enabled = enabled;
             C.Save();
@@ -131,7 +131,7 @@ public static class Lists
         var trashAltWidth = ImGuiX.GetIconButtonWidth(FontAwesomeIcon.TrashAlt);
 
         ImGui.SameLine(ImGui.GetContentRegionMax().X - trashAltWidth);
-        if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, "Delete"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, Loc.T("Delete")))
         {
             if (C.TryFindParent(node, out var parentNode))
             {
@@ -148,7 +148,7 @@ public static class Lists
         }
 
         var targetRestricted = node.TargetRestricted;
-        if (ImGui.Checkbox("Target Restricted", ref targetRestricted))
+        if (ImGui.Checkbox(Loc.T("Target Restricted"), ref targetRestricted))
         {
             node.TargetRestricted = targetRestricted;
             C.Save();
@@ -157,7 +157,7 @@ public static class Lists
         var searchPlusWidth = ImGuiX.GetIconButtonWidth(FontAwesomeIcon.SearchPlus);
 
         ImGui.SameLine(ImGui.GetContentRegionMax().X - searchPlusWidth);
-        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, "Fill with current target"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, Loc.T("Fill with current target")))
         {
             var target = Svc.Targets.Target;
             var name = target?.Name?.TextValue ?? string.Empty;

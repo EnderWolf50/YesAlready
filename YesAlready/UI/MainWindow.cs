@@ -47,15 +47,15 @@ internal class MainWindow : Window
     {
         if (Service.BlockListHandler.Locked)
         {
-            ECommons.ImGuiMethods.ImGuiEx.TextWrapped(ImGuiColors.DalamudRed, $"Yes Already function is paused because following plugins have requested it: {Service.BlockListHandler.BlockList.Print()}");
-            if (ImGui.Button("Force unlock"))
+            ECommons.ImGuiMethods.ImGuiEx.TextWrapped(ImGuiColors.DalamudRed, Loc.F("Yes Already function is paused because following plugins have requested it: {0}", Service.BlockListHandler.BlockList.Print()));
+            if (ImGui.Button(Loc.T("Force unlock")))
             {
                 Service.BlockListHandler.BlockList.Clear();
             }
         }
 
         var enabled = C.Enabled;
-        if (ImGui.Checkbox("Enabled", ref enabled))
+        if (ImGui.Checkbox(Loc.T("Enabled"), ref enabled))
         {
             C.Enabled = enabled;
             C.Save();
@@ -73,7 +73,7 @@ internal class MainWindow : Window
             Bothers.Draw();
             DisplayGenericOptions("Custom", Custom.DrawButtons, () => DisplayNodes(C.CustomRootFolder, () => new CustomEntryNode() { Enabled = false, Text = "Add some text here!" }));
             DisplayMiscOptions();
-            using (var tab = ImRaii.TabItem("Log"))
+            using (var tab = ImRaii.TabItem(Loc.T("Log")))
                 if (tab)
                     InternalLog.PrintImgui();
         }
@@ -93,7 +93,7 @@ internal class MainWindow : Window
     private readonly XivChatType? selectedChannel;
     private void DisplayMiscOptions()
     {
-        using var tab = ImRaii.TabItem("Settings");
+        using var tab = ImRaii.TabItem(Loc.T("Settings"));
         if (!tab) return;
         using (ImRaii.PushId("Server info bar"))
         {
@@ -114,7 +114,7 @@ internal class MainWindow : Window
                     }
                     config.Call("QueueSave", []);
                 }
-                ImGuiX.IndentedTextColored($"Display the status of the {Name} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.");
+                ImGuiX.IndentedTextColored(Loc.F("Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.", Name));
             }
             catch (Exception e)
             {
@@ -141,7 +141,7 @@ internal class MainWindow : Window
                 }
             }
         }
-        ImGuiX.IndentedTextColored($"Select the chat channel for {Name} messages to output to.");
+        ImGuiX.IndentedTextColored(Loc.F("Select the chat channel for {0} messages to output to.", Name));
     }
 
     // ====================================================================================================
@@ -198,7 +198,7 @@ internal class MainWindow : Window
             ImGui.PopStyleColor();
 
         if (!validRegex)
-            ImGuiX.TextTooltip("Invalid Text Regex");
+            ImGuiX.TextTooltip(Loc.T("Invalid Text Regex"));
 
         if (ImGui.IsItemHovered())
         {
@@ -303,7 +303,7 @@ internal class MainWindow : Window
             {
                 ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, spacing);
 
-                if (ImGuiX.IconButton(FontAwesomeIcon.Plus, "Add entry"))
+                if (ImGuiX.IconButton(FontAwesomeIcon.Plus, Loc.T("Add entry")))
                 {
                     if (root == YesNoRootFolder)
                     {
@@ -320,7 +320,7 @@ internal class MainWindow : Window
                 }
 
                 ImGui.SameLine();
-                if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, "Add last seen as new entry"))
+                if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, Loc.T("Add last seen as new entry")))
                 {
                     if (root == YesNoRootFolder)
                     {
@@ -353,7 +353,7 @@ internal class MainWindow : Window
                 }
 
                 ImGui.SameLine();
-                if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, "Add folder"))
+                if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, Loc.T("Add folder")))
                 {
                     var newNode = new TextFolderNode { Name = "Untitled folder" };
                     folderNode.Children.Add(newNode);
@@ -362,7 +362,7 @@ internal class MainWindow : Window
 
                 var trashWidth = ImGuiX.GetIconButtonWidth(FontAwesomeIcon.TrashAlt);
                 ImGui.SameLine(ImGui.GetContentRegionMax().X - trashWidth);
-                if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, "Delete"))
+                if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, Loc.T("Delete")))
                 {
                     if (C.TryFindParent(node, out var parentNode))
                     {
@@ -387,11 +387,11 @@ internal class MainWindow : Window
 
     public static string ComparisonTypeToText(ComparisonType comparisonType) => comparisonType switch
     {
-        ComparisonType.LessThan => "Less than",
-        ComparisonType.LessThanOrEqual => "Less than or equal",
-        ComparisonType.GreaterThan => "Greater than",
-        ComparisonType.GreaterThanOrEqual => "Greater than or equal",
-        ComparisonType.Equal => "Equal",
+        ComparisonType.LessThan => Loc.T("Less than"),
+        ComparisonType.LessThanOrEqual => Loc.T("Less than or equal"),
+        ComparisonType.GreaterThan => Loc.T("Greater than"),
+        ComparisonType.GreaterThanOrEqual => Loc.T("Greater than or equal"),
+        ComparisonType.Equal => Loc.T("Equal"),
         _ => throw new Exception("Invalid enum value"),
     };
 

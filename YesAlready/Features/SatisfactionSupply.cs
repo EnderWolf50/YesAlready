@@ -30,7 +30,7 @@ internal class SatisfactionSupply : AddonFeature
             {
                 if (reader.WillItemOvercap(AgentSatisfactionSupply.Instance()->Items[index], Log))
                 {
-                    Svc.Chat.PrintPluginMessage("Further turn in will overcap scrips.");
+                    Svc.Chat.PrintPluginMessage(Loc.T("Further turn in will overcap scrips."));
                     Disabled = true;
                     return;
                 }

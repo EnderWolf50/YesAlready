@@ -14,7 +14,7 @@ public static class Numerics
         var newStyle = new Vector2(style.ItemSpacing.X / 2, style.ItemSpacing.Y);
         ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, newStyle);
 
-        if (ImGuiX.IconButton(FontAwesomeIcon.Plus, "Add new entry"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.Plus, Loc.T("Add new entry")))
         {
             var newNode = new NumericsEntryNode { Enabled = false, Text = "Your text goes here" };
             NumericsRootFolder.Children.Add(newNode);
@@ -22,7 +22,7 @@ public static class Numerics
         }
 
         ImGui.SameLine();
-        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, "Add last seen as new entry"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.SearchPlus, Loc.T("Add last seen as new entry")))
         {
             var io = ImGui.GetIO();
             var createFolder = io.KeyShift;
@@ -32,7 +32,7 @@ public static class Numerics
         }
 
         ImGui.SameLine();
-        if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, "Add folder"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.FolderPlus, Loc.T("Add folder")))
         {
             var newNode = new TextFolderNode { Name = "Untitled folder" };
             NumericsRootFolder.Children.Add(newNode);
@@ -40,22 +40,22 @@ public static class Numerics
         }
 
         var sb = new StringBuilder();
-        sb.AppendLine("Enter into the input all or part of the text inside a dialog.");
-        sb.AppendLine("For example: \"Remove how many from stack?\" for the split stack dialog.");
+        sb.AppendLine(Loc.T("Enter into the input all or part of the text inside a dialog."));
+        sb.AppendLine(Loc.T("For example: \"Remove how many from stack?\" for the split stack dialog."));
         sb.AppendLine();
-        sb.AppendLine("Alternatively, wrap your text in forward slashes to use as a regex.");
-        sb.AppendLine("As such: \"/Remove .*/\"");
+        sb.AppendLine(Loc.T("Alternatively, wrap your text in forward slashes to use as a regex."));
+        sb.AppendLine(Loc.T("As such: \"/Remove .*/\""));
         sb.AppendLine();
-        sb.AppendLine("If it matches, the ok button will be clicked.");
+        sb.AppendLine(Loc.T("If it matches, the ok button will be clicked."));
         sb.AppendLine();
-        sb.AppendLine("Right click a line to view options.");
-        sb.AppendLine("Double click an entry for quick enable/disable.");
-        sb.AppendLine("Ctrl-Shift right click a line to delete it and any children.");
+        sb.AppendLine(Loc.T("Right click a line to view options."));
+        sb.AppendLine(Loc.T("Double click an entry for quick enable/disable."));
+        sb.AppendLine(Loc.T("Ctrl-Shift right click a line to delete it and any children."));
         sb.AppendLine();
-        sb.AppendLine("\"Add last seen as new entry\" button modifiers:");
-        sb.AppendLine("   Shift-Click to add to a new or first existing folder.");
+        sb.AppendLine(Loc.T("\"Add last seen as new entry\" button modifiers:"));
+        sb.AppendLine(Loc.T("   Shift-Click to add to a new or first existing folder."));
         sb.AppendLine();
-        sb.AppendLine("Currently supported numeric addons:");
+        sb.AppendLine(Loc.T("Currently supported numeric addons:"));
         sb.AppendLine("  - InputNumeric");
 
         ImGui.SameLine();
@@ -70,7 +70,7 @@ public static class Numerics
         ImGui.PushStyleVar(ImGuiStyleVar.ItemSpacing, spacing);
 
         var enabled = node.Enabled;
-        if (ImGui.Checkbox("Enabled", ref enabled))
+        if (ImGui.Checkbox(Loc.T("Enabled"), ref enabled))
         {
             node.Enabled = enabled;
             C.Save();
@@ -79,7 +79,7 @@ public static class Numerics
         var trashAltWidth = ImGuiX.GetIconButtonWidth(FontAwesomeIcon.TrashAlt);
 
         ImGui.SameLine(ImGui.GetContentRegionMax().X - trashAltWidth);
-        if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, "Delete"))
+        if (ImGuiX.IconButton(FontAwesomeIcon.TrashAlt, Loc.T("Delete")))
         {
             if (C.TryFindParent(node, out var parentNode))
             {
@@ -98,7 +98,7 @@ public static class Numerics
         ImGui.PopStyleVar(); // ItemSpacing
 
         var percent = node.IsPercent;
-        if (ImGui.Checkbox("Percentage", ref percent))
+        if (ImGui.Checkbox(Loc.T("Percentage"), ref percent))
         {
             node.IsPercent = percent;
             C.Save();
@@ -106,7 +106,7 @@ public static class Numerics
         if (node.IsPercent)
         {
             var percentage = node.Percentage;
-            if (ImGui.SliderInt($"Percent of Max##{node.GetHashCode()}", ref percentage, 0, 100, "%d%%", ImGuiSliderFlags.AlwaysClamp))
+            if (ImGui.SliderInt(Loc.T($"Percent of Max##{node.GetHashCode()}"), ref percentage, 0, 100, "%d%%", ImGuiSliderFlags.AlwaysClamp))
             {
                 if (percentage < 0) node.Percentage = 0;
                 else node.Percentage = percentage;
@@ -118,7 +118,7 @@ public static class Numerics
         else
         {
             var quantity = node.Quantity;
-            if (ImGui.InputInt($"Default Quantity##{node.GetHashCode()}", ref quantity))
+            if (ImGui.InputInt(Loc.T($"Default Quantity##{node.GetHashCode()}"), ref quantity))
             {
                 if (quantity < 1) node.Quantity = 1;
                 else node.Quantity = quantity;

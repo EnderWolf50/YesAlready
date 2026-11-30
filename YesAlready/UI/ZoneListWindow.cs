@@ -8,7 +8,7 @@ namespace YesAlready.Interface;
 
 internal class ZoneListWindow : Window
 {
-    public static string Title = $"{Name} Zone List";
+    public static string Title = Loc.F("{0} Zone List", Name);
     private bool sortZoneByName = false;
     public ZoneListWindow() : base(Title)
     {
@@ -20,16 +20,16 @@ internal class ZoneListWindow : Window
     {
         using var _ = ImRaii.PushColor(ImGuiCol.ResizeGrip, 0);
 
-        ImGui.Text($"Current ID: {Svc.ClientState.TerritoryType}");
+        ImGui.Text(Loc.F("Current ID: {0}", Svc.ClientState.TerritoryType));
 
-        ImGui.Checkbox("Sort by Name", ref sortZoneByName);
+        ImGui.Checkbox(Loc.T("Sort by Name"), ref sortZoneByName);
 
         ImGui.Columns(2);
 
-        ImGui.Text("ID");
+        ImGui.Text(Loc.T("ID"));
         ImGui.NextColumn();
 
-        ImGui.Text("Name");
+        ImGui.Text(Loc.T("Name"));
         ImGui.NextColumn();
 
         ImGui.Separator();

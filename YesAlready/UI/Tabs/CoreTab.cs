@@ -42,7 +42,7 @@ public class CoreTab : BaseTab
         using var _ = ImRaii.PushStyle(ImGuiStyleVar.ItemSpacing, newStyle);
 
         // Add new entry button with type selection
-        if (ImGui.Button("Add New"))
+        if (ImGui.Button(Loc.T("Add New")))
         {
             ImGui.OpenPopup("AddNewEntry");
         }
@@ -50,7 +50,7 @@ public class CoreTab : BaseTab
 
         // Add last seen button with preview
         ImGui.SameLine();
-        if (ImGui.Button("Add Last Seen"))
+        if (ImGui.Button(Loc.T("Add Last Seen")))
         {
             ImGui.OpenPopup("AddLastSeen");
         }
@@ -58,7 +58,7 @@ public class CoreTab : BaseTab
 
         // Add folder button
         ImGui.SameLine();
-        if (ImGui.Button("Add Folder"))
+        if (ImGui.Button(Loc.T("Add Folder")))
         {
 
         }
@@ -73,11 +73,11 @@ public class CoreTab : BaseTab
 
         // Filter toggles
         ImGui.SameLine();
-        if (ImGui.Checkbox("Show Enabled", ref showEnabled)) { }
+        if (ImGui.Checkbox(Loc.T("Show Enabled"), ref showEnabled)) { }
         ImGui.SameLine();
-        if (ImGui.Checkbox("Show Disabled", ref showDisabled)) { }
+        if (ImGui.Checkbox(Loc.T("Show Disabled"), ref showDisabled)) { }
         ImGui.SameLine();
-        if (ImGui.Checkbox("Show Invalid", ref showInvalid)) { }
+        if (ImGui.Checkbox(Loc.T("Show Invalid"), ref showInvalid)) { }
 
         DrawHelpButton();
     }
@@ -103,31 +103,31 @@ public class CoreTab : BaseTab
     {
         if (ImGui.BeginPopup("AddNewEntry"))
         {
-            if (ImGui.Selectable("Yes/No Dialog"))
+            if (ImGui.Selectable(Loc.T("Yes/No Dialog")))
             {
                 var newNode = new TextEntryNode { Enabled = false, Text = "Your text goes here" };
                 C.RootFolder.Children.Add(newNode);
                 C.Save();
             }
-            if (ImGui.Selectable("OK Dialog"))
+            if (ImGui.Selectable(Loc.T("OK Dialog")))
             {
                 var newNode = new OkEntryNode { Enabled = false, Text = "Your text goes here" };
                 C.OkRootFolder.Children.Add(newNode);
                 C.Save();
             }
-            if (ImGui.Selectable("List Selection"))
+            if (ImGui.Selectable(Loc.T("List Selection")))
             {
                 var newNode = new ListEntryNode { Enabled = false, Text = "Your text goes here" };
                 C.ListRootFolder.Children.Add(newNode);
                 C.Save();
             }
-            if (ImGui.Selectable("Talk Dialog"))
+            if (ImGui.Selectable(Loc.T("Talk Dialog")))
             {
                 var newNode = new TalkEntryNode { Enabled = false, TargetText = "Your text goes here" };
                 C.TalkRootFolder.Children.Add(newNode);
                 C.Save();
             }
-            if (ImGui.Selectable("Numeric Input"))
+            if (ImGui.Selectable(Loc.T("Numeric Input")))
             {
                 var newNode = new NumericsEntryNode { Enabled = false, Text = "Your text goes here" };
                 C.NumericsRootFolder.Children.Add(newNode);
@@ -141,9 +141,9 @@ public class CoreTab : BaseTab
     {
         if (ImGui.BeginPopup("AddLastSeen"))
         {
-            ImGui.Text("Select type and preview:");
+            ImGui.Text(Loc.T("Select type and preview:"));
 
-            if (ImGui.CollapsingHeader("Yes/No Dialogs"))
+            if (ImGui.CollapsingHeader(Loc.T("Yes/No Dialogs")))
             {
                 if (ImGui.Selectable(Service.Watcher.LastSeenDialogText))
                 {
@@ -157,7 +157,7 @@ public class CoreTab : BaseTab
                 }
             }
 
-            if (ImGui.CollapsingHeader("OK Dialogs"))
+            if (ImGui.CollapsingHeader(Loc.T("OK Dialogs")))
             {
                 if (ImGui.Selectable(Service.Watcher.LastSeenOkText))
                 {
@@ -171,7 +171,7 @@ public class CoreTab : BaseTab
                 }
             }
 
-            if (ImGui.CollapsingHeader("List Dialogs"))
+            if (ImGui.CollapsingHeader(Loc.T("List Dialogs")))
             {
                 if (ImGui.Selectable(Service.Watcher.LastSeenListSelection))
                 {
@@ -185,7 +185,7 @@ public class CoreTab : BaseTab
                 }
             }
 
-            if (ImGui.CollapsingHeader("Talk Dialogs"))
+            if (ImGui.CollapsingHeader(Loc.T("Talk Dialogs")))
             {
                 if (ImGui.Selectable(Service.Watcher.LastSeenTalkTarget))
                 {
@@ -199,7 +199,7 @@ public class CoreTab : BaseTab
                 }
             }
 
-            if (ImGui.CollapsingHeader("Numeric Dialogs"))
+            if (ImGui.CollapsingHeader(Loc.T("Numeric Dialogs")))
             {
                 if (ImGui.Selectable(Service.Watcher.LastSeenNumericsText))
                 {
@@ -235,27 +235,27 @@ public class CoreTab : BaseTab
 
     private void DrawByTypeView()
     {
-        if (ImGui.CollapsingHeader("Yes/No Dialogs", ImGuiTreeNodeFlags.DefaultOpen))
+        if (ImGui.CollapsingHeader(Loc.T("Yes/No Dialogs"), ImGuiTreeNodeFlags.DefaultOpen))
         {
             DisplayNodes(C.RootFolder, () => new TextEntryNode() { Enabled = false, Text = "Add some text here!" });
         }
 
-        if (ImGui.CollapsingHeader("OK Dialogs", ImGuiTreeNodeFlags.DefaultOpen))
+        if (ImGui.CollapsingHeader(Loc.T("OK Dialogs"), ImGuiTreeNodeFlags.DefaultOpen))
         {
             DisplayNodes(C.OkRootFolder, () => new OkEntryNode() { Enabled = false, Text = "Add some text here!" });
         }
 
-        if (ImGui.CollapsingHeader("List Dialogs", ImGuiTreeNodeFlags.DefaultOpen))
+        if (ImGui.CollapsingHeader(Loc.T("List Dialogs"), ImGuiTreeNodeFlags.DefaultOpen))
         {
             DisplayNodes(C.ListRootFolder, () => new ListEntryNode() { Enabled = false, Text = "Add some text here!" });
         }
 
-        if (ImGui.CollapsingHeader("Talk Dialogs", ImGuiTreeNodeFlags.DefaultOpen))
+        if (ImGui.CollapsingHeader(Loc.T("Talk Dialogs"), ImGuiTreeNodeFlags.DefaultOpen))
         {
             DisplayNodes(C.TalkRootFolder, () => new TalkEntryNode { Enabled = false, TargetText = "Your text goes here" });
         }
 
-        if (ImGui.CollapsingHeader("Numeric Dialogs", ImGuiTreeNodeFlags.DefaultOpen))
+        if (ImGui.CollapsingHeader(Loc.T("Numeric Dialogs"), ImGuiTreeNodeFlags.DefaultOpen))
         {
             DisplayNodes(C.NumericsRootFolder, () => new NumericsEntryNode() { Enabled = false, Text = "Add some text here!" });
         }
@@ -318,18 +318,18 @@ public class CoreTab : BaseTab
     private string GetHelpText()
     {
         var sb = new StringBuilder();
-        sb.AppendLine("Core features for YesAlready:");
+        sb.AppendLine(Loc.T("Core features for YesAlready:"));
         sb.AppendLine();
-        sb.AppendLine("View Modes:");
-        sb.AppendLine("  - By Type: Groups entries by their dialog type");
-        sb.AppendLine("  - Alphabetical: Simple alphabetical list");
-        sb.AppendLine("  - Folders: Current folder structure");
+        sb.AppendLine(Loc.T("View Modes:"));
+        sb.AppendLine(Loc.T("  - By Type: Groups entries by their dialog type"));
+        sb.AppendLine(Loc.T("  - Alphabetical: Simple alphabetical list"));
+        sb.AppendLine(Loc.T("  - Folders: Current folder structure"));
         sb.AppendLine();
-        sb.AppendLine("Features:");
-        sb.AppendLine("  - Add new entry: Create a new entry of any type");
-        sb.AppendLine("  - Add last seen: Add from recently seen dialogs");
-        sb.AppendLine("  - Search: Filter entries by name or text");
-        sb.AppendLine("  - Show/Hide: Toggle visibility of enabled/disabled/invalid entries");
+        sb.AppendLine(Loc.T("Features:"));
+        sb.AppendLine(Loc.T("  - Add new entry: Create a new entry of any type"));
+        sb.AppendLine(Loc.T("  - Add last seen: Add from recently seen dialogs"));
+        sb.AppendLine(Loc.T("  - Search: Filter entries by name or text"));
+        sb.AppendLine(Loc.T("  - Show/Hide: Toggle visibility of enabled/disabled/invalid entries"));
         return sb.ToString();
     }
 }

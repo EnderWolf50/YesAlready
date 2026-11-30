@@ -1,0 +1,594 @@
+id	file	line	state	priority	en	terms	zh	note
+701ee98bee	YesAlready/BaseFeatures/AddonFeature.cs	47	log	-	[{0}] {1}			
+2253616273	YesAlready/BaseFeatures/AddonFeature.cs	48	log	-	[{0}] {1}			
+6b9abf5bec	YesAlready/BaseFeatures/AddonFeature.cs	49	log	-	[{0}] {1}			
+96b3045b9e	YesAlready/BaseFeatures/BaseFeature.cs	10	log	-	Enabling {0}			
+6ec206dc0f	YesAlready/BaseFeatures/BaseFeature.cs	16	log	-	Disabling {0}			
+127376def2	YesAlready/BaseFeatures/OnSetupSelectListFeature.cs	71	log	-	PopupMenu RCV: listener={0} {1:X}, type={2}, param={3}, input={4:X16} {5:X16} {6:X16} {7}			
+a50ba08c33	YesAlready/BaseFeatures/OnSetupSelectListFeature.cs	80	log	-	Don't crash the game.\n{0}			
+2bbde251fa	YesAlready/BaseFeatures/OnSetupSelectListFeature.cs	90	log	-	SelectString: Reading {0} strings			
+11f6b3ae9d	YesAlready/BaseFeatures/TextMatchingFeature.cs	21	parser	-	SelectString			
+60de36aebd	YesAlready/BaseFeatures/TextMatchingFeature.cs	21	parser	-	SelectIconString			
+1fb5f64503	YesAlready/BaseFeatures/TextMatchingFeature.cs	29	parser	-	Talk			
+c115e9e35c	YesAlready/BaseFeatures/TextMatchingFeature.cs	30	log	-	Addon not ready			
+be95c61b2c	YesAlready/BaseFeatures/TextMatchingFeature.cs	35	log	-	text={0}			
+d56feac7e3	YesAlready/BaseFeatures/TextMatchingFeature.cs	39	log	-	Proceeding			
+2704fee543	YesAlready/BaseFeatures/TextMatchingFeature.cs	43	log	-	Not proceeding			
+13e4e8da67	YesAlready/BaseFeatures/TextMatchingFeature.cs	56	log	-	Matched on regex {0} ({1})			
+1f78dd9411	YesAlready/BaseFeatures/TextMatchingFeature.cs	62	log	-	Invalid regex pattern {0}: {1}			
+2c49fb23fa	YesAlready/BaseFeatures/TextMatchingFeature.cs	68	log	-	Matched on text {0} ({1})			
+106653ceb7	YesAlready/BaseFeatures/TextMatchingFeature.cs	71	log	-	No match on {0} ({1})			
+0ae85e7d0b	YesAlready/BaseFeatures/TextMatchingFeature.cs	85	log	-	Matched on regex {0} ({1})			
+8c6a03491c	YesAlready/BaseFeatures/TextMatchingFeature.cs	91	log	-	Invalid regex pattern {0}: {1}			
+4a27061f07	YesAlready/BaseFeatures/TextMatchingFeature.cs	100	log	-	Matched on text {0} ({1})			
+866664ba45	YesAlready/BaseFeatures/TextMatchingFeature.cs	104	log	-	No match on {0} ({1})			
+687a19727b	YesAlready/BaseFeatures/TextMatchingFeature.cs	142	log	-	Zone restriction not met: {0} does not match {1}			
+5cc36c52e6	YesAlready/BaseFeatures/TextMatchingFeature.cs	154	log	-	Target restriction not met: {0} does not match {1}			
+7c1c3caab2	YesAlready/BaseFeatures/TextMatchingFeature.cs	160	log	-	Target restriction not met: No target selected			
+f28e67b39a	YesAlready/BaseFeatures/TextMatchingFeature.cs	167	parser	-	 			
+2705ba6a9a	YesAlready/BaseFeatures/TextMatchingFeature.cs	167	parser	-				
+68871a54ea	YesAlready/BaseFeatures/TextMatchingFeature.cs	168	log	-	[{0}] Conditions: {1}			
+5767261476	YesAlready/BaseFeatures/TextMatchingFeature.cs	168	preserve	-	, 			
+867a84ad8b	YesAlready/BaseFeatures/TextMatchingFeature.cs	171	log	-	Matched on {0}, but not all conditions were met			
+e3a6af1109	YesAlready/BaseFeatures/TextMatchingFeature.cs	180	log	-	AddonSelectYesNo: Is conditional matches			
+a8ce892668	YesAlready/BaseFeatures/TextMatchingFeature.cs	183	log	-	AddonSelectYesNo: Is conditional - {0}			
+680ac1fae5	YesAlready/BaseFeatures/TextMatchingFeature.cs	191	log	-	Uncaught enum			
+3caec866b3	YesAlready/Configuration.cs	21	preserve	-	/			
+f8295f5317	YesAlready/Configuration.cs	22	preserve	-	/			
+b41645eab2	YesAlready/Configuration.cs	23	preserve	-	/			
+4f5183b935	YesAlready/Configuration.cs	24	preserve	-	/			
+4700afcb2e	YesAlready/Configuration.cs	25	preserve	-	/			
+4084560a59	YesAlready/Configuration.cs	26	preserve	-	/			
+d711f2317a	YesAlready/Configuration.cs	96	preserve	-	YesAlready.json			
+dfd27fb9e5	YesAlready/Configuration.cs	208	log	-	Migrating from {0} to {1}			
+15a8b5bca8	YesAlready/Features/CustomAddonCallbacks.cs	15	log	-	Registering callback for {0}			
+add3d0ed15	YesAlready/Features/CustomAddonCallbacks.cs	24	log	-	Unregistering all custom bothers			
+fcbbb5660f	YesAlready/Features/CustomAddonCallbacks.cs	53	preserve	-	"""{0}"""			
+55af1ce8d9	YesAlready/Features/CustomAddonCallbacks.cs	68	preserve	-				
+b15250f8c6	YesAlready/Features/CustomAddonCallbacks.cs	93	preserve	-	 			
+9e18de557a	YesAlready/Features/CustomAddonCallbacks.cs	95	preserve	-				
+6c6e95f469	YesAlready/Features/CustomAddonCallbacks.cs	98	preserve	-	 			
+3662b256f4	YesAlready/Features/DifficultySelectYesNo.cs	11	internal-id	-	E8 ?? ?? ?? ?? 8D 46 0A			signature pattern
+c520323d26	YesAlready/Features/DifficultySelectYesNo.cs	14	log	-	Selecting difficulty: {0} [{1}]			
+3041203b18	YesAlready/Features/FashionCheck.cs	6	preserve	-	ContentsInfo			
+3e86299fab	YesAlready/Features/InclusionShop.cs	16	log	-	Firing 12,{0}			
+373a6e10b5	YesAlready/Features/InclusionShop.cs	20	log	-	Firing 13,{0}			
+e8360ea6c0	YesAlready/Features/InclusionShop.cs	25	internal-id	-	40 53 48 83 EC ?? 48 8B DA 4D 8B D0			signature pattern
+8114431bc7	YesAlready/Features/InclusionShop.cs	51	log	-	Remembring InclusionShop category: {0}			
+7e4a9c410c	YesAlready/Features/InclusionShop.cs	62	log	-	Remembring InclusionShop subcategory: {0}			
+41d916c368	YesAlready/Features/InputNumeric.cs	38	log	-	Selecting ok			
+527c493a74	YesAlready/Features/ItemInspectionResult.cs	21	parser	-	liées à Garde-la-Reine			
+49e34a943f	YesAlready/Features/ItemInspectionResult.cs	23	translate	P0	Received: 	Received=已獲得#Addon:12466:0;!Received=日期#Addon:11811:0	已獲得：	
+0e7cac8160	YesAlready/Features/ItemInspectionResult.cs	32	translate	P0	Rate limited, pausing item inspection loop.		已達速率限制，暫停道具鑑定循環。	
+173be8a481	YesAlready/Features/LobbyDKTCheck.cs	3	preserve	-	LobbyDKTCheck			
+96fe32b19d	YesAlready/Features/LobbyDKTCheck.cs	4	preserve	-	LobbyDKTCheckExec			
+fc6e120726	YesAlready/Features/MateriaAttachDialog.cs	16	log	-	Success rate {0} less than 100%, aborting meld.			
+9c258c96c1	YesAlready/Features/PurifyResult.cs	18	log	-	Closing Purify Results menu			
+9d173156e9	YesAlready/Features/RetainerItemTransferProgress.cs	18	log	-	Closing Entrust Duplicates menu			
+0704d3581b	YesAlready/Features/SalvageResult.cs	4	preserve	-	SalvageAutoDialog			
+e1b0c57b6c	YesAlready/Features/SalvageResult.cs	15	parser	-	SalvageResult			
+4d053d2b36	YesAlready/Features/SalvageResult.cs	19	parser	-	SalvageAutoDialog			
+8efbe03d1e	YesAlready/Features/SatisfactionSupply.cs	29	internal-id	-	Request			addon name
+2577f57383	YesAlready/Features/SatisfactionSupply.cs	33	translate	P0	Further turn in will overcap scrips.	turn in=遞交#glossary	繼續遞交將使工票超過上限。	glossary: scrip=工票 (as in 工票交易員)
+b5029d9344	YesAlready/Features/SatisfactionSupply.cs	37	log	-	Turning in item #{0}			
+f813a29aa4	YesAlready/Features/SatisfactionSupply.cs	48	preserve	-	SatisfactionSupply			
+4569d1becd	YesAlready/Features/SatisfactionSupply.cs	63	preserve	-	SatisfactionSupply			
+e40640a127	YesAlready/Features/SatisfactionSupply.cs	66	internal-id	-	Request			addon name
+7353fd1fc7	YesAlready/Features/SatisfactionSupply.cs	91	preserve	-	ContextIconMenu			
+44703ae7d1	YesAlready/Features/SatisfactionSupply.cs	105	log	-	Filled slot {0}			
+64e1b8b7f5	YesAlready/Features/SatisfactionSupply.cs	113	preserve	-	SatisfactionSupply			
+d92efeaa6f	YesAlready/Features/SatisfactionSupply.cs	116	internal-id	-	Request			addon name
+e4f1c0f8a7	YesAlready/Features/SatisfactionSupply.cs	125	internal-id	-	Handin			throttle key
+2756e2c51f	YesAlready/Features/SatisfactionSupply.cs	127	log	-	Handing over request			
+d34f00466e	YesAlready/Features/SatisfactionSupply.cs	155	log	-	Checking overcap for item #{0} with collectability {1}			
+a306681692	YesAlready/Features/SatisfactionSupply.cs	158	log	-	Item #{0} [{1} > {2} || {3} > {4}]	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
+aa02efdfd3	YesAlready/Features/SatisfactionSupply.cs	163	log	-	Item #{0} [{1} > {2} || {3} > {4}]	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
+4b47e0fe45	YesAlready/Features/SatisfactionSupply.cs	168	log	-	Item #{0} [{1} > {2} || {3} > {4}]	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		
+91a90341db	YesAlready/Features/SatisfactionSupply.cs	172	log	-	Failed to find item [{0}] in inventory			
+4e42a6f43d	YesAlready/Features/SelectIconString.cs	13	preserve	-	, 			
+97828be066	YesAlready/Features/SelectString.cs	13	preserve	-	, 			
+d55dba4d93	YesAlready/Features/SelectString.cs	32	log	-	Skipping match because it was the same as last			
+29badb4c5b	YesAlready/Features/SelectYesNo.cs	25	log	-	Forced yes hotkey pressed			
+e0cd0c78ff	YesAlready/Features/SelectYesNo.cs	31	log	-	Entry is a gimmick			
+0399d994b2	YesAlready/Features/SelectYesNo.cs	35	preserve	-	LookingForGroupDetail			
+08664d1d87	YesAlready/Features/SelectYesNo.cs	37	log	-	Entry is party finder join confirmation			
+d2cfd8def6	YesAlready/Features/SelectYesNo.cs	43	log	-	Entry is collectable			
+84277c9f95	YesAlready/Features/SelectYesNo.cs	44	parser	-				
+d50f5b7458	YesAlready/Features/SelectYesNo.cs	47	log	-	Detected item [{0}] {1}			
+07624e3bb3	YesAlready/Features/SelectYesNo.cs	48	parser	-	\\d+			
+40466a4677	YesAlready/Features/SelectYesNo.cs	53	log	-	Minimum collectability required is {0}, value detected is {1}			
+2cc621a2da	YesAlready/Features/SelectYesNo.cs	56	log	-	Entry is [{0}] {1} with a sufficient collectability of {2}			
+50692a647a	YesAlready/Features/SelectYesNo.cs	61	log	-	Entry is [{0}] {1} with an insufficient collectability of {2}			
+7989a57908	YesAlready/Features/SelectYesNo.cs	69	log	-	Entry is [#{0}] {1} and probably an aethersand fish. Skipping collectability check.			
+368f4e6ebd	YesAlready/Features/SelectYesNo.cs	74	log	-	Entry is [#{0}] {1} for {2}. Skipping collectability check.			
+52d6da964c	YesAlready/Features/SelectYesNo.cs	74	log	-	null			
+a4d59dd15a	YesAlready/Features/SelectYesNo.cs	78	log	-	Failed to find matching CollectablesShopItem for [{0}] {1}. Not an aethersand fish or a CE fish. Ping the dev or create a git issue if you found this message erroneously.			
+9a4ee51430	YesAlready/Features/SelectYesNo.cs	83	log	-	Failed to match any collectable to {0} [original={1}]			
+effc76e703	YesAlready/Features/SelectYesNo.cs	113	parser	-	Join .* party\\?			
+d42e262ea3	YesAlready/Features/SelectYesNo.cs	114	parser	-	.*のパーティに参加します。よろしいですか？			
+7b84a8370e	YesAlready/Features/SelectYesNo.cs	115	parser	-	Der Gruppe von .* beitreten\\?			
+943252f69f	YesAlready/Features/SelectYesNo.cs	116	parser	-	Rejoindre l'équipe de .*\\?			
+5be96fb6fc	YesAlready/Features/SelectYesNo.cs	117	parser	-	確定要加入.*的小隊嗎？			
+803d7cffca	YesAlready/Features/SelectYesNo.cs	123	parser	-	collectability of			collectable dialog pattern
+2d4fed0535	YesAlready/Features/SelectYesNo.cs	124	parser	-	収集価値			collectable dialog pattern
+9351682df2	YesAlready/Features/SelectYesNo.cs	125	parser	-	Sammlerwert			collectable dialog pattern
+f42a627331	YesAlready/Features/SelectYesNo.cs	126	parser	-	Valeur de collection			collectable dialog pattern
+91aa73eef8	YesAlready/Features/SelectYesNo.cs	127	parser	-	收為收藏品			collectable dialog pattern
+a38c2affd5	YesAlready/Features/Talk.cs	19	log	-	{0}: Forced hotkey pressed			
+4b933a5cfd	YesAlready/IPC/BlockListHandler.cs	7	preserve	-	YesAlready.StopRequests			
+bcc006896d	YesAlready/UI/Components/BaseTab.cs	17	internal-id	-	{0}Options			
+995ea77cf6	YesAlready/UI/Components/NodeType.cs	28	translate	P1	Yes/No Dialog		是/否對話框	
+460342bdc7	YesAlready/UI/Components/NodeType.cs	29	translate	P1	OK Dialog		確定對話框	
+754a80c78b	YesAlready/UI/Components/NodeType.cs	30	translate	P1	List Selection		清單選擇	
+f7e96f41eb	YesAlready/UI/Components/NodeType.cs	31	translate	P1	Talk Dialog		Talk 對話框	
+7c81955613	YesAlready/UI/Components/NodeType.cs	32	translate	P1	Numeric Input		數值輸入	
+9846d85a12	YesAlready/UI/Components/NodeType.cs	33	translate	P1	Unknown	Unknown=未知#Addon:369:0	未知	
+d86d7efb69	YesAlready/UI/ConditionsListWindow.cs	13	translate	P0	{0} Conditions List	Conditions=條件#Addon:6692:0;!Conditions=招募條件#Addon:10932:0	{0} 條件列表	
+9de9e4a2c0	YesAlready/UI/ConditionsListWindow.cs	24	translate	P1	Current Conditions: {0}	Conditions=條件#Addon:6692:0;!Conditions=招募條件#Addon:10932:0	目前條件：{0}	
+d76a82b91b	YesAlready/UI/ConditionsListWindow.cs	24	preserve	-	, 			
+8e9ea54d02	YesAlready/UI/ConditionsListWindow.cs	28	translate	P1	ID	ID=編號#Addon:1897:0	編號	
+cbd5783168	YesAlready/UI/ConditionsListWindow.cs	31	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	
+7323e5dafb	YesAlready/UI/ConditionsListWindow.cs	38	preserve	-	{0}			
+2d034ab410	YesAlready/UI/ConditionsListWindow.cs	41	preserve	-	{0}			
+c2f690f001	YesAlready/UI/MainWindow.cs	21	preserve	-	{0} {1}			
+76192e8641	YesAlready/UI/MainWindow.cs	50	translate	P1	Yes Already function is paused because following plugins have requested it: {0}	plugin=插件#glossary	Yes Already 的功能已暫停，因為下列插件要求暫停：{0}	
+9bbfa482ba	YesAlready/UI/MainWindow.cs	51	translate	P1	Force unlock		強制解除鎖定	
+b9b4663f1c	YesAlready/UI/MainWindow.cs	58	translate	P1	Enabled		啟用	
+87b01fc8fa	YesAlready/UI/MainWindow.cs	64	internal-id	-	Tabs			
+98afe3de0b	YesAlready/UI/MainWindow.cs	68	preserve	-	YesNo			
+4d9528963b	YesAlready/UI/MainWindow.cs	68	preserve	-	Add some text here!			default text stored in configuration
+fe25872df9	YesAlready/UI/MainWindow.cs	69	preserve	-	Ok			tab name, also part of the ImGui ID
+61db0239d7	YesAlready/UI/MainWindow.cs	69	preserve	-	Add some text here!			default text stored in configuration
+30e2109388	YesAlready/UI/MainWindow.cs	70	preserve	-	List			tab name, also part of the ImGui ID
+264746fb52	YesAlready/UI/MainWindow.cs	70	preserve	-	Add some text here!			default text stored in configuration
+9144ea8718	YesAlready/UI/MainWindow.cs	71	preserve	-	Talk			tab name, also part of the ImGui ID
+15c807708b	YesAlready/UI/MainWindow.cs	71	preserve	-	Your text goes here			default text stored in configuration
+ea692081f9	YesAlready/UI/MainWindow.cs	72	preserve	-	Numerics			tab name, also part of the ImGui ID
+9b8c412b3e	YesAlready/UI/MainWindow.cs	72	preserve	-	Add some text here!			default text stored in configuration
+53bc6b0ebb	YesAlready/UI/MainWindow.cs	74	preserve	-	Custom			tab name, also part of the ImGui ID
+af13ee9cc2	YesAlready/UI/MainWindow.cs	74	preserve	-	Add some text here!			default text stored in configuration
+f4cd591cd6	YesAlready/UI/MainWindow.cs	76	translate	P1	Log		記錄	
+06c0be074b	YesAlready/UI/MainWindow.cs	88	internal-id	-	{0}Options			
+3fe2d06f67	YesAlready/UI/MainWindow.cs	96	translate	P1	Settings		設定	
+a886fecb06	YesAlready/UI/MainWindow.cs	98	internal-id	-	Server info bar			
+9fc744e632	YesAlready/UI/MainWindow.cs	102	preserve	-	Dalamud.Configuration.Internal.DalamudConfiguration			
+1afb3607e9	YesAlready/UI/MainWindow.cs	103	preserve	-	DtrIgnore			
+4b59d30142	YesAlready/UI/MainWindow.cs	105	preserve	-	DTR			Dalamud's DTR bar abbreviation
+9c1cfbf518	YesAlready/UI/MainWindow.cs	115	preserve	-	QueueSave			
+aeae85c8d6	YesAlready/UI/MainWindow.cs	117	translate	P1	Display the status of the {0} in the Server Info Bar (DTR Bar). Clicking toggles the plugin.	plugin=插件#glossary	在伺服器資訊列（DTR 列）顯示 {0} 的狀態。點擊可切換插件的開關。	glossary: Server Info Bar=伺服器資訊列
+193edd7324	YesAlready/UI/MainWindow.cs	121	preserve	-	{0}			
+0fa486a3e8	YesAlready/UI/MainWindow.cs	125	internal-id	-				
+2b9612b4e3	YesAlready/UI/MainWindow.cs	125	preserve	-	{0}			
+5ec2bab3e5	YesAlready/UI/MainWindow.cs	133	preserve	-	{0}			
+30e89a9516	YesAlready/UI/MainWindow.cs	144	translate	P1	Select the chat channel for {0} messages to output to.		選擇 {0} 訊息輸出的聊天頻道。	
+e73099b009	YesAlready/UI/MainWindow.cs	194	preserve	-	{0}			
+fe7916f693	YesAlready/UI/MainWindow.cs	201	translate	P1	Invalid Text Regex		文字正規表示式無效	
+5701e35617	YesAlready/UI/MainWindow.cs	230	internal-id	-	{0}-popup			
+872fc7df70	YesAlready/UI/MainWindow.cs	241	preserve	-	{0}			
+d1f2a13391	YesAlready/UI/MainWindow.cs	260	internal-id	-	{0}-popup			
+2cb3900177	YesAlready/UI/MainWindow.cs	282	internal-id	-	{0}-popup			
+b6c95e3536	YesAlready/UI/MainWindow.cs	306	translate	P1	Add entry		新增項目	
+fc0a9ed526	YesAlready/UI/MainWindow.cs	310	preserve	-	Your text goes here			default text stored in configuration
+091bdcf75e	YesAlready/UI/MainWindow.cs	315	preserve	-	Your text goes here			default text stored in configuration
+4b657d49ef	YesAlready/UI/MainWindow.cs	323	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
+5bbd2c89d4	YesAlready/UI/MainWindow.cs	356	translate	P1	Add folder		新增資料夾	
+04ceede282	YesAlready/UI/MainWindow.cs	358	preserve	-	Untitled folder			default text stored in configuration
+ccb11f21d1	YesAlready/UI/MainWindow.cs	365	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+9e621a0813	YesAlready/UI/MainWindow.cs	377	internal-id	-				
+dcda5c153c	YesAlready/UI/MainWindow.cs	390	translate	P1	Less than		小於	
+ef51ff6252	YesAlready/UI/MainWindow.cs	391	translate	P1	Less than or equal		小於或等於	
+9ae6b4dc58	YesAlready/UI/MainWindow.cs	392	translate	P1	Greater than		大於	
+a789d776e8	YesAlready/UI/MainWindow.cs	393	translate	P1	Greater than or equal		大於或等於	
+14fe7388f4	YesAlready/UI/MainWindow.cs	394	translate	P1	Equal		等於	
+0b5186e372	YesAlready/UI/MainWindow.cs	395	log	-	Invalid enum value			
+6003995ab1	YesAlready/UI/MainWindow.cs	413	preserve	-	TextNodePayload			
+83f84ac08d	YesAlready/UI/MainWindow.cs	419	preserve	-	TextNodePayload			
+544c73d56f	YesAlready/UI/MainWindow.cs	465	log	-	"Could not find parent of node ""{0}"""			
+c69030d454	YesAlready/UI/MainWindow.cs	471	log	-	"Could not find parent of node ""{0}"""			
+85ae68f052	YesAlready/UI/MainWindow.cs	503	log	-	"Could not find root folder for node ""{0}"""			
+202fafd2e9	YesAlready/UI/Tabs/Bothers.cs	13	translate	P1	None	None=無#Addon:7:0	無	
+28e762c72d	YesAlready/UI/Tabs/Bothers.cs	14	preserve	-	Control	Control=加工精度#Addon:275:0		key name
+1f67547404	YesAlready/UI/Tabs/Bothers.cs	15	preserve	-	Alt			key name
+9d33f36d42	YesAlready/UI/Tabs/Bothers.cs	16	preserve	-	Shift			key name
+fa214f547e	YesAlready/UI/Tabs/Bothers.cs	29	preserve	-	Bothers			tab name, also part of the ImGui ID
+397bba1e18	YesAlready/UI/Tabs/Bothers.cs	31	internal-id	-	BothersOptions			
+037c4999fd	YesAlready/UI/Tabs/Bothers.cs	35	translate	P1	Hotkey Settings		快捷鍵設定	
+cc834dc7c8	YesAlready/UI/Tabs/Bothers.cs	47	translate	P1	Disable Hotkey		停用快捷鍵	
+51710477d3	YesAlready/UI/Tabs/Bothers.cs	53	translate	P1	While this key is held, the plugin is disabled.	plugin=插件#glossary	按住此鍵時，插件會停用。	
+1af63cfa77	YesAlready/UI/Tabs/Bothers.cs	65	translate	P1	Forced Yes Hotkey		強制選是快捷鍵	
+5c9c13ac6a	YesAlready/UI/Tabs/Bothers.cs	73	translate	P1	Separate Yes/Talk		分開是/Talk	
+9b234a5b3e	YesAlready/UI/Tabs/Bothers.cs	83	translate	P1	Forced Talk Hotkey		強制 Talk 快捷鍵	
+6a2d5335af	YesAlready/UI/Tabs/Bothers.cs	90	translate	P1	2. While this key is held, any Yes/No prompt will always default to yes, and all talk dialogue will be skipped. Be careful.		2. 按住此鍵時，所有是/否提示一律選擇是，並略過所有 Talk 對話。請小心使用。	
+1371da9738	YesAlready/UI/Tabs/Bothers.cs	96	translate	P1	Desynthesis and Aetherial Reduction	Desynthesis=道具分解#Addon:1815:0;Aetherial Reduction=精選#Addon:2160:0	道具分解與精選	
+242252e0ba	YesAlready/UI/Tabs/Bothers.cs	100	preserve	-	SalvageDialog			
+da8c5e6650	YesAlready/UI/Tabs/Bothers.cs	105	translate	P1	Remove the Desynthesis menu confirmation.	Desynthesis=道具分解#Addon:1815:0	移除道具分解選單的確認。	
+d3562cf625	YesAlready/UI/Tabs/Bothers.cs	118	preserve	-	SalvageResults			
+8ecf6d131a	YesAlready/UI/Tabs/Bothers.cs	123	translate	P1	Automatically closes the SalvageResults window when done desynthesizing.	Desynthesize=分解#Addon:1833:0	分解完成時自動關閉 SalvageResults 視窗。	
+fb4c993ee5	YesAlready/UI/Tabs/Bothers.cs	126	preserve	-	PurifyResult			
+e59d2c3047	YesAlready/UI/Tabs/Bothers.cs	131	translate	P1	Automatically closes the PurifyResult window when done reducing.	Aetherial Reduction=精選#Addon:2160:0	精選完成時自動關閉 PurifyResult 視窗。	
+9244a0e570	YesAlready/UI/Tabs/Bothers.cs	137	translate	P1	Melding	Materia Melding=鑲嵌魔晶石#Addon:4420:0	鑲嵌魔晶石	
+5630150c1b	YesAlready/UI/Tabs/Bothers.cs	140	preserve	-	MateriaAttachDialog			
+38f863c2c1	YesAlready/UI/Tabs/Bothers.cs	145	translate	P1	Remove the materia melding confirmation menu.	Materia Melding=鑲嵌魔晶石#Addon:4420:0	移除鑲嵌魔晶石的確認選單。	
+78b793e056	YesAlready/UI/Tabs/Bothers.cs	148	preserve	-	MaterializeDialog			
+e64c02c4f2	YesAlready/UI/Tabs/Bothers.cs	153	translate	P1	Remove the create new (extract) materia confirmation.	!Create New=新建肖像#Addon:14669:0;Materia Extraction=精製魔晶石#Addon:4400:0	移除精製魔晶石的確認。	create new (extract) materia is the game's Materia Extraction
+973e2b4325	YesAlready/UI/Tabs/Bothers.cs	156	preserve	-	MateriaRetrieveDialog			
+e55b9e4422	YesAlready/UI/Tabs/Bothers.cs	161	translate	P1	Remove the retrieve materia confirmation.	Retrieve Materia=回收魔晶石#Addon:5484:0	移除回收魔晶石的確認。	
+9d6fe54c10	YesAlready/UI/Tabs/Bothers.cs	167	translate	P1	Retainers and Submersibles	Retainer=僱員#Addon:532:0;!Submersibles=潛水艇名#Addon:8817:0;submersible=潛水艇#Addon:6888:0	僱員與潛水艇	
+f0f6b3027c	YesAlready/UI/Tabs/Bothers.cs	170	preserve	-	RetainerTaskAsk			
+0573da6ec7	YesAlready/UI/Tabs/Bothers.cs	175	translate	P1	Skip the confirmation in the final dialog before sending out a retainer.	retainer=僱員#Addon:532:0	略過派遣僱員前最後一個對話框中的確認。	
+e96dd6f305	YesAlready/UI/Tabs/Bothers.cs	178	preserve	-	RetainerTaskResult			
+e8b276b754	YesAlready/UI/Tabs/Bothers.cs	183	translate	P1	Automatically send a retainer on the same venture as before when receiving an item.	retainer=僱員#Addon:532:0;venture=探險#Addon:2322:0	領取道具時，自動讓僱員再次進行與之前相同的探險。	
+c22b996016	YesAlready/UI/Tabs/Bothers.cs	186	preserve	-	RetainerItemTransferList			
+2398d19e90	YesAlready/UI/Tabs/Bothers.cs	191	translate	P1	Skip the confirmation in the RetainerItemTransferList window to entrust all items to the retainer.	retainer=僱員#Addon:532:0	略過 RetainerItemTransferList 視窗中將所有道具交給僱員保管的確認。	
+b12ec97afe	YesAlready/UI/Tabs/Bothers.cs	194	preserve	-	RetainerItemTransferProgress			
+2d0c768d3f	YesAlready/UI/Tabs/Bothers.cs	199	translate	P1	Automatically closes the RetainerItemTransferProgress window when finished entrusting items.	retainer=僱員#Addon:532:0	道具交給僱員保管完成時，自動關閉 RetainerItemTransferProgress 視窗。	
+642090b0d6	YesAlready/UI/Tabs/Bothers.cs	202	translate	P1	AirShipExplorationResult - Finalize		AirShipExplorationResult - 完成報告	
+59709366bd	YesAlready/UI/Tabs/Bothers.cs	209	translate	P1	Automatically finalize submersible reports when the AirShipExplorationResult window opens.	submersible=潛水艇#Addon:6888:0	AirShipExplorationResult 視窗開啟時，自動完成潛水艇的報告。	
+571f444278	YesAlready/UI/Tabs/Bothers.cs	212	translate	P1	AirShipExplorationResult - Redeploy	Redeploy=再次出發#Addon:6596:0	AirShipExplorationResult - 再次出發	
+e63dd3e78a	YesAlready/UI/Tabs/Bothers.cs	219	translate	P1	Automatically redeploy submersibles when the AirShipExplorationResult window opens.	Redeploy=再次出發#Addon:6596:0;submersible=潛水艇#Addon:6888:0	AirShipExplorationResult 視窗開啟時，自動讓潛水艇再次出發。	
+1f5cc8cc38	YesAlready/UI/Tabs/Bothers.cs	225	translate	P1	Duties	!Duties=特殊技能#Addon:15793:0;Duty=任務#Addon:2225:0	任務	
+77d6684030	YesAlready/UI/Tabs/Bothers.cs	228	preserve	-	ContentsFinderConfirm			
+0d842262c0	YesAlready/UI/Tabs/Bothers.cs	237	translate	P1	Automatically commence duties when ready.	Duty=任務#Addon:2225:0	準備就緒時自動開始任務。	
+3b3ba4596c	YesAlready/UI/Tabs/Bothers.cs	240	preserve	-	ContentsFinderOneTimeConfirm			
+8229140b2e	YesAlready/UI/Tabs/Bothers.cs	249	translate	P1	Automatically commence duties when ready, but only once. Requires Contents Finder Confirm, and disables both after activation.	Duty=任務#Addon:2225:0	準備就緒時自動開始任務，但只執行一次。需要 Contents Finder Confirm，觸發後兩者都會停用。	Contents Finder Confirm names the ContentsFinderConfirm checkbox
+c038c2643e	YesAlready/UI/Tabs/Bothers.cs	273	preserve	-	PvP			
+8c8e3e90b5	YesAlready/UI/Tabs/Bothers.cs	276	preserve	-	MKSRecord			addon name label
+8a89f870e7	YesAlready/UI/Tabs/Bothers.cs	281	translate	P1	Automatically leave the Crystalline Conflict match when the results appear.	!Crystalline Conflict=關於水晶衝突#Addon:5557:0;Crystalline Conflict=水晶衝突#Addon:14863:0	結果出現時自動離開水晶衝突的比賽。	
+e7815de9d6	YesAlready/UI/Tabs/Bothers.cs	284	preserve	-	FrontlineRecord			
+58c5dc0d54	YesAlready/UI/Tabs/Bothers.cs	289	translate	P1	Automatically leave the Frontline match when the results appear.	!Frontline=關於紛爭前線#Addon:5558:0;Frontline=紛爭前線#Addon:10043:0	結果出現時自動離開紛爭前線的比賽。	
+75068f9d46	YesAlready/UI/Tabs/Bothers.cs	295	translate	P1	Minigames and Special Events	!Special=特殊分類#Addon:1455:0;!Special=特殊#Addon:12671:0	小遊戲與特殊活動	
+3180d82a2b	YesAlready/UI/Tabs/Bothers.cs	298	preserve	-	LotteryWeeklyInput			
+893a9dc409	YesAlready/UI/Tabs/Bothers.cs	303	translate	P1	Automatically purchase a Jumbo Cactpot ticket with a random number.	Jumbo Cactpot=仙人仙彩#Addon:9272:0	自動以隨機號碼購買仙人仙彩彩券。	
+33c31f2e03	YesAlready/UI/Tabs/Bothers.cs	307	preserve	-	HWDLottery			addon name label
+a5c3841e4a	YesAlready/UI/Tabs/Bothers.cs	312	translate	P1	Automatically select a kupo of fortune reward. This will instantly complete a single kupo ticket but is unable to continue to the next automatically.	Kupo of Fortune=咕波好運道#Addon:12780:0	自動選擇咕波好運道的獎勵。這會立即完成一張咕波彩券，但無法自動繼續下一張。	
+1aa04ca814	YesAlready/UI/Tabs/Bothers.cs	315	preserve	-	LovmResult			
+b3794c6d93	YesAlready/UI/Tabs/Bothers.cs	320	translate	P1	Automatically quit Lord of Verminion when the results menu appears.	Lord of Verminion=萌寵之王#Addon:9550:0	結果選單出現時自動退出萌寵之王。	
+aef18f0727	YesAlready/UI/Tabs/Bothers.cs	323	preserve	-	FGSEnterDialog			
+a797ad89ca	YesAlready/UI/Tabs/Bothers.cs	328	translate	P1	Automatically register for Blunderville when speaking with the Blunderville Registrar.	Blunderville registrar=節目登記員#ENpcResident:1046440:0;Blunderville=金碟巨豆中心#PlaceName:4469:0	與節目登記員交談時，自動報名參加金碟巨豆中心。	
+2e6825ad46	YesAlready/UI/Tabs/Bothers.cs	331	preserve	-	FGSExitDialog			
+104a23c766	YesAlready/UI/Tabs/Bothers.cs	336	translate	P1	Automatically confirm the exit prompt when leaving Blunderville.	Blunderville=金碟巨豆中心#PlaceName:4469:0	離開金碟巨豆中心時，自動確認離開提示。	
+74dd1c67e4	YesAlready/UI/Tabs/Bothers.cs	339	preserve	-	FashionCheck			
+6d16d76990	YesAlready/UI/Tabs/Bothers.cs	344	translate	P1	Automatically confirm the Fashion Reports results.	Fashion Report=時尚品鑑#Addon:8819:0	自動確認時尚品鑑的結果。	
+23e1fa4114	YesAlready/UI/Tabs/Bothers.cs	347	preserve	-	RaceChocoboResult			
+ea77d0463e	YesAlready/UI/Tabs/Bothers.cs	352	translate	P1	Automatically quit Chocobo Racing when the results menu appears.	Chocobo=陸行鳥#Addon:9081:0;!Chocobo=CHOCOBO#Addon:11207:0	結果選單出現時自動退出陸行鳥競賽。	Chocobo Racing: 陸行鳥競賽 from ContentFinderCondition:497:43
+02b37dd324	YesAlready/UI/Tabs/Bothers.cs	355	preserve	-	ShopCardDialog			
+fb64afcde8	YesAlready/UI/Tabs/Bothers.cs	360	translate	P1	Automatically confirm selling Triple Triad cards in the saucer.	Triple Triad=九宮幻卡#Addon:9529:0;Gold Saucer=金碟遊樂園#Addon:8612:0	自動確認在金碟遊樂園出售九宮幻卡。	
+187cac4af1	YesAlready/UI/Tabs/Bothers.cs	366	translate	P1	Shops		商店	
+0bb6afe60f	YesAlready/UI/Tabs/Bothers.cs	369	preserve	-	InclusionShopRemember			
+9ac9eef8bf	YesAlready/UI/Tabs/Bothers.cs	374	translate	P1	Remember the last panel visited on the scrip exchange window.	scrip exchange=工票交易員#ENpcResident:1001617:0;!scrip exchange=貿易人員#ENpcResident:1025963:8	記住工票交易員視窗上次瀏覽的頁面。	
+399a8c79fc	YesAlready/UI/Tabs/Bothers.cs	377	preserve	-	ShopExchangeItemDialog			
+e92e017ce0	YesAlready/UI/Tabs/Bothers.cs	382	translate	P1	Automatically exchange items/currencies in various shops (e.g., scrip vendors).	scrip exchange=工票交易員#ENpcResident:1001617:0	在各種商店中自動兌換道具/貨幣（例如工票交易員）。	
+13121baf01	YesAlready/UI/Tabs/Bothers.cs	387	translate	P1	Other		其他	
+5a01ef76f5	YesAlready/UI/Tabs/Bothers.cs	390	preserve	-	SatisfactionSupply			
+6626f8e97b	YesAlready/UI/Tabs/Bothers.cs	395	translate	P1	Automatically turn in any available collectibles for Custom Deliveries.	turn in=遞交#glossary;Custom Deliveries=老主顧交易#Addon:5700:0;Collectables=收藏品#Addon:1456:0	自動向老主顧交易遞交所有可遞交的收藏品。	
+469b9299af	YesAlready/UI/Tabs/Bothers.cs	398	preserve	-	GrandCompanySupplyReward			
+4f578065c3	YesAlready/UI/Tabs/Bothers.cs	403	translate	P1	Skip the confirmation when submitting Grand Company expert delivery items.	Grand Company=軍隊#Addon:337:0;Expert Delivery=籌備稀有品#Addon:4574:0	略過向軍隊提交籌備稀有品道具時的確認。	
+30eb14f513	YesAlready/UI/Tabs/Bothers.cs	406	preserve	-	JournalResultComplete			
+b25f1f8c4a	YesAlready/UI/Tabs/Bothers.cs	411	translate	P1	Automatically confirm quest reward acceptance when there is nothing to choose.		沒有可選擇的報酬時，自動確認領取任務報酬。	
+5e02f3a92a	YesAlready/UI/Tabs/Bothers.cs	414	preserve	-	GuildLeveDifficulty			
+6b33ee1008	YesAlready/UI/Tabs/Bothers.cs	419	translate	P1	Automatically confirms guild leves upon initiation at the highest difficulty.	Guildleves=理符#Addon:574:0	開始理符時，自動以最高難度確認。	
+73748a677a	YesAlready/UI/Tabs/Bothers.cs	422	preserve	-	DataCentreTravelConfirm			
+d9b1e82538	YesAlready/UI/Tabs/Bothers.cs	427	translate	P1	Automatically accept the Data Center travel confirmation.	Data Center=DC#Lobby:802:3;!Data Center=全部#Addon:10890:0	自動接受 DC 旅行的確認。	
+75c430a725	YesAlready/UI/Tabs/Bothers.cs	430	preserve	-	MiragePrismRemoveDispel			
+2a0909a0de	YesAlready/UI/Tabs/Bothers.cs	435	translate	P1	Automatically dispel glamours when using Glamour Dispellers.	!Glamour Dispellers=驅幻晶持有數#Addon:12184:0;Glamour Dispeller=驅幻晶#Item:7621:0;Dispel=解除投影#Addon:11450:0	使用驅幻晶時自動解除投影。	
+773ab5bce2	YesAlready/UI/Tabs/Bothers.cs	438	preserve	-	MiragePrismExecuteCast			
+3cb1d806e2	YesAlready/UI/Tabs/Bothers.cs	443	translate	P1	Automatically cast glamours when using Glamour Prisms.	Glamour Prism=幻象棱晶#Item:21800:0;Cast Glamour=武具投影#Addon:3700:0	使用幻象棱晶時自動進行武具投影。	
+d449af2dd9	YesAlready/UI/Tabs/Bothers.cs	446	preserve	-	BannerPreviewUpdate			
+d85aa7ee11	YesAlready/UI/Tabs/Bothers.cs	451	translate	P1	Automatically update portraits.		自動更新肖像。	
+7403a4d2dd	YesAlready/UI/Tabs/Bothers.cs	457	translate	P1	Forays	Field Operations=特殊場景探索#Addon:2307:0	特殊場景探索	Forays: the game's Field Operations
+4f0dda1ae2	YesAlready/UI/Tabs/Bothers.cs	460	preserve	-	ItemInspectionResult			
+a18630ab66	YesAlready/UI/Tabs/Bothers.cs	465	translate	P1	Eureka/Bozja lockboxes, forgotten fragments, and more. Warning: this does not check if you are maxed on items. Rate limiter (pause after N items).	Eureka=優雷卡#ContentType:26:0;Bozja=博茲雅#PlaceName:3534:0;lockbox=上鎖的寶箱#Item:17341:0;forgotten fragment=失傳碎晶#Item:30884:0	優雷卡/博茲雅的上鎖的寶箱、失傳碎晶等。警告：這不會檢查你的道具是否已達上限。速率限制（每 N 個道具後暫停）。	Bozja from 南方博茲雅戰線; 失傳碎晶 from 未鑑定的新銳失傳碎晶
+a3c25ff54b	YesAlready/UI/Tabs/Bothers.cs	477	translate	P1	Rate limiter (pause after N items, 0 to disable).		速率限制（每 N 個道具後暫停，0 為停用）。	
+4cf98694ed	YesAlready/UI/Tabs/Bothers.cs	481	preserve	-	WKSAnnounceHide			
+0d94045d8a	YesAlready/UI/Tabs/Bothers.cs	486	translate	P1	Hide Cosmic Exploration announcements.	Cosmic Exploration=宇宙探索#Addon:3849:0	隱藏宇宙探索的公告。	
+1fd3c9f5e6	YesAlready/UI/Tabs/Bothers.cs	489	preserve	-	WKSRewardHide			
+2bd2f94aca	YesAlready/UI/Tabs/Bothers.cs	494	translate	P1	Automatically close the Cosmic Exploration rewards window.	Cosmic Exploration=宇宙探索#Addon:3849:0	自動關閉宇宙探索的報酬視窗。	
+219d8f7dc3	YesAlready/UI/Tabs/CoreTab.cs	23	preserve	-				
+be70a0eb30	YesAlready/UI/Tabs/CoreTab.cs	28	preserve	-	Core	Core=核心#Addon:11366:0		tab name, also part of the ImGui ID
+2bff03d10b	YesAlready/UI/Tabs/CoreTab.cs	45	translate	P1	Add New		新增	
+436c368f2c	YesAlready/UI/Tabs/CoreTab.cs	47	internal-id	-	AddNewEntry			
+80b62173cf	YesAlready/UI/Tabs/CoreTab.cs	53	translate	P1	Add Last Seen		新增上次看到的	
+4d50333073	YesAlready/UI/Tabs/CoreTab.cs	55	internal-id	-	AddLastSeen			
+d8beb77d42	YesAlready/UI/Tabs/CoreTab.cs	61	translate	P1	Add Folder		新增資料夾	
+8d39ada4dc	YesAlready/UI/Tabs/CoreTab.cs	69	internal-id	-				
+0f2ff18f1e	YesAlready/UI/Tabs/CoreTab.cs	76	translate	P1	Show Enabled		顯示已啟用	
+b0809ed292	YesAlready/UI/Tabs/CoreTab.cs	78	translate	P1	Show Disabled		顯示已停用	
+3acd33c446	YesAlready/UI/Tabs/CoreTab.cs	80	translate	P1	Show Invalid		顯示無效	
+7b155931be	YesAlready/UI/Tabs/CoreTab.cs	89	internal-id	-				
+d8419c8fe9	YesAlready/UI/Tabs/CoreTab.cs	104	internal-id	-	AddNewEntry			
+6bcb79ed1b	YesAlready/UI/Tabs/CoreTab.cs	106	translate	P1	Yes/No Dialog		是/否對話框	
+bb4d1682e2	YesAlready/UI/Tabs/CoreTab.cs	108	preserve	-	Your text goes here			default text stored in configuration
+e7ba1eafb0	YesAlready/UI/Tabs/CoreTab.cs	112	translate	P1	OK Dialog		確定對話框	
+a4f3dcfe5e	YesAlready/UI/Tabs/CoreTab.cs	114	preserve	-	Your text goes here			default text stored in configuration
+908a354734	YesAlready/UI/Tabs/CoreTab.cs	118	translate	P1	List Selection		清單選擇	
+c1b014be53	YesAlready/UI/Tabs/CoreTab.cs	120	preserve	-	Your text goes here			default text stored in configuration
+3c70d3abd5	YesAlready/UI/Tabs/CoreTab.cs	124	translate	P1	Talk Dialog		Talk 對話框	
+5c409291b0	YesAlready/UI/Tabs/CoreTab.cs	126	preserve	-	Your text goes here			default text stored in configuration
+d6f036e954	YesAlready/UI/Tabs/CoreTab.cs	130	translate	P1	Numeric Input		數值輸入	
+4804232906	YesAlready/UI/Tabs/CoreTab.cs	132	preserve	-	Your text goes here			default text stored in configuration
+e69077cce0	YesAlready/UI/Tabs/CoreTab.cs	142	internal-id	-	AddLastSeen			
+113530af8f	YesAlready/UI/Tabs/CoreTab.cs	144	translate	P1	Select type and preview:		選擇類型並預覽：	
+72ef9c75ae	YesAlready/UI/Tabs/CoreTab.cs	146	translate	P1	Yes/No Dialogs		是/否對話框	
+336293d1f3	YesAlready/UI/Tabs/CoreTab.cs	160	translate	P1	OK Dialogs		確定對話框	
+fab783c4a1	YesAlready/UI/Tabs/CoreTab.cs	174	translate	P1	List Dialogs		清單對話框	
+f2c9099170	YesAlready/UI/Tabs/CoreTab.cs	188	translate	P1	Talk Dialogs		Talk 對話框	
+0dcafe8de9	YesAlready/UI/Tabs/CoreTab.cs	202	translate	P1	Numeric Dialogs		數值對話框	
+3c227f6605	YesAlready/UI/Tabs/CoreTab.cs	238	translate	P1	Yes/No Dialogs		是/否對話框	
+adccf6f90e	YesAlready/UI/Tabs/CoreTab.cs	240	preserve	-	Add some text here!			default text stored in configuration
+b51ff4d3d0	YesAlready/UI/Tabs/CoreTab.cs	243	translate	P1	OK Dialogs		確定對話框	
+2980d2dd9b	YesAlready/UI/Tabs/CoreTab.cs	245	preserve	-	Add some text here!			default text stored in configuration
+df76c4f6ad	YesAlready/UI/Tabs/CoreTab.cs	248	translate	P1	List Dialogs		清單對話框	
+08963b1788	YesAlready/UI/Tabs/CoreTab.cs	250	preserve	-	Add some text here!			default text stored in configuration
+4a2ce8f180	YesAlready/UI/Tabs/CoreTab.cs	253	translate	P1	Talk Dialogs		Talk 對話框	
+15adf00724	YesAlready/UI/Tabs/CoreTab.cs	255	preserve	-	Your text goes here			default text stored in configuration
+6913046ae1	YesAlready/UI/Tabs/CoreTab.cs	258	translate	P1	Numeric Dialogs		數值對話框	
+b05bea4207	YesAlready/UI/Tabs/CoreTab.cs	260	preserve	-	Add some text here!			default text stored in configuration
+9c814a2b9f	YesAlready/UI/Tabs/CoreTab.cs	278	preserve	-	Add some text here!			default text stored in configuration
+b2fc41c9b2	YesAlready/UI/Tabs/CoreTab.cs	321	translate	P1	Core features for YesAlready:	!Core=核心#Addon:11366:0	YesAlready 的核心功能：	
+e95e8edac6	YesAlready/UI/Tabs/CoreTab.cs	323	translate	P1	View Modes:		檢視模式：	
+f24e8cdd70	YesAlready/UI/Tabs/CoreTab.cs	324	translate	P1	  - By Type: Groups entries by their dialog type		  - 依類型：依對話框類型將項目分組	
+21b2393f56	YesAlready/UI/Tabs/CoreTab.cs	325	translate	P1	  - Alphabetical: Simple alphabetical list	!Alphabetical=按好友名字排序#Addon:1675:0	  - 依字母順序：簡單的字母順序清單	
+af86bc6449	YesAlready/UI/Tabs/CoreTab.cs	326	translate	P1	  - Folders: Current folder structure		  - 資料夾：目前的資料夾結構	
+98c09875cc	YesAlready/UI/Tabs/CoreTab.cs	328	translate	P1	Features:		功能：	
+56252a9880	YesAlready/UI/Tabs/CoreTab.cs	329	translate	P1	  - Add new entry: Create a new entry of any type		  - 新增項目：建立任何類型的新項目	
+7fea01ce03	YesAlready/UI/Tabs/CoreTab.cs	330	translate	P1	  - Add last seen: Add from recently seen dialogs		  - 新增上次看到的：從最近看到的對話新增	
+3aedfd3f9d	YesAlready/UI/Tabs/CoreTab.cs	331	translate	P1	  - Search: Filter entries by name or text	!By Name=按名字排列#Addon:1173:0	  - 搜尋：依名稱或文字篩選項目	
+3e2b613c44	YesAlready/UI/Tabs/CoreTab.cs	332	translate	P1	  - Show/Hide: Toggle visibility of enabled/disabled/invalid entries		  - 顯示/隱藏：切換已啟用/已停用/無效項目的顯示	
+175ec4c497	YesAlready/UI/Tabs/Custom.cs	18	translate	P1	Add new entry		新增項目	
+1ed7d3f4f4	YesAlready/UI/Tabs/Custom.cs	23	preserve	-	AddonName			
+8d6cdf6ba0	YesAlready/UI/Tabs/Custom.cs	24	preserve	-	-1			
+2f20d7b044	YesAlready/UI/Tabs/Custom.cs	32	translate	P1	"This section allows you to build custom ""Bothers""."		"此區塊可讓你建立自訂的 ""Bothers""。"	
+f15692c5a1	YesAlready/UI/Tabs/Custom.cs	33	translate	P1	Many bothers are very simple, consisting of a single callback parameter to a given addon when it appears. This is for those types of bothers.		許多 bother 都很簡單，只是在指定的 addon 出現時傳送一個回呼參數給它。此功能就是用於這類 bother。	
+97c3b81148	YesAlready/UI/Tabs/Custom.cs	35	translate	P1	Callback parameter parsing works the same as in Something Need Doing.	!Need=需求#Addon:390:0	回呼參數的解析方式與 Something Need Doing 相同。	
+080174f498	YesAlready/UI/Tabs/Custom.cs	36	translate	P1	Custom bothers are registered via AddonLifeCycle on the PostSetup event.		自訂 bother 是透過 AddonLifeCycle 在 PostSetup 事件上註冊的。	
+87f2e0c8d3	YesAlready/UI/Tabs/Custom.cs	38	translate	P1	Some bothers may require infeasible parameters, waits, or different AddonEvents. Those can still be requested for the normal bother system.	!Some=簡單顯示#Addon:4151:0	有些 bother 可能需要無法實現的參數、等待或不同的 AddonEvents。這些仍可提出請求，加入一般的 bother 系統。	
+1df786f3e0	YesAlready/UI/Tabs/Custom.cs	40	translate	P1	Example:		範例：	
+0420706d5a	YesAlready/UI/Tabs/Custom.cs	41	preserve	-	   AddonName: Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		addon name
+51cb6b87c5	YesAlready/UI/Tabs/Custom.cs	42	translate	P1	   Parameters: -1	!Parameters=狀態參數#Addon:9373:0	   參數：-1	
+415599964d	YesAlready/UI/Tabs/Custom.cs	43	translate	P1	   Effect: When opening the Character addon, it will instantly be closed. Probably not useful.	!Character=角色#Addon:230:0;!Character=靠近角色#Addon:4045:0;!Character=人物#Addon:14685:0	   效果：開啟 Character addon 時，它會立即被關閉。大概沒什麼用。	
+be48f52552	YesAlready/UI/Tabs/Custom.cs	54	translate	P1	Enabled		啟用	
+f4d6112f7a	YesAlready/UI/Tabs/Custom.cs	64	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+f8fd60ddbc	YesAlready/UI/Tabs/Custom.cs	74	translate	P1	Note:		備註：	
+139c79e26a	YesAlready/UI/Tabs/Custom.cs	76	internal-id	-				
+20a73afc0a	YesAlready/UI/Tabs/Custom.cs	82	translate	P1	This is not used for anything, it's just a note to help remember what this bother does.		這不會用於任何用途，只是幫助你記住這個 bother 做什麼的備註。	
+dab940585c	YesAlready/UI/Tabs/Custom.cs	84	translate	P1	Addon Name:		Addon 名稱：	
+c3265140fb	YesAlready/UI/Tabs/Custom.cs	86	internal-id	-				
+866ee48a02	YesAlready/UI/Tabs/Custom.cs	93	translate	P1	Parameters:	!Parameters=狀態參數#Addon:9373:0	參數：	
+fdb47484f4	YesAlready/UI/Tabs/Custom.cs	95	internal-id	-				
+9696e396a1	YesAlready/UI/Tabs/Lists.cs	17	translate	P1	Add new entry		新增項目	
+b72de02c00	YesAlready/UI/Tabs/Lists.cs	19	preserve	-	Your text goes here			default text stored in configuration
+7e8cb4641c	YesAlready/UI/Tabs/Lists.cs	25	translate	P1	Add last selected as new entry		將上次選擇的選項新增為項目	
+14b54f27aa	YesAlready/UI/Tabs/Lists.cs	33	translate	P1	Add folder		新增資料夾	
+6a5c2f98ac	YesAlready/UI/Tabs/Lists.cs	35	preserve	-	Untitled folder			default text stored in configuration
+ecfa364ae8	YesAlready/UI/Tabs/Lists.cs	41	translate	P1	Enter into the input all or part of the text inside a line in a list dialog.		在輸入框中輸入清單對話框中某一行的全部或部分文字。	
+a70d85082b	YesAlready/UI/Tabs/Lists.cs	42	translate	P1	"For example: ""Purchase a Mini Cactpot ticket"" in the Gold Saucer."	!Purchase=購買#Addon:6956:0;!Purchase=確定#Addon:6976:0;!Purchase=用不了也要買#Addon:11512:0;!Mini Cactpot=仙人微彩#Addon:9260:0;The Gold Saucer=金碟遊樂園#PlaceName:1484:0	"例如：金碟遊樂園的 ""Purchase a Mini Cactpot ticket""。"	quoted list line kept in English: its Taiwan text is in no 7.31 sheet
+8908e36073	YesAlready/UI/Tabs/Lists.cs	44	translate	P1	Alternatively, wrap your text in forward slashes to use as a regex.		或者，用斜線包住文字即可作為正規表示式使用。	
+6a82e8aa2d	YesAlready/UI/Tabs/Lists.cs	45	translate	P1	"As such: ""/Purchase a .*? ticket/"""	!Purchase=購買#Addon:6956:0;!Purchase=確定#Addon:6976:0;!Purchase=用不了也要買#Addon:11512:0	"如：""/Purchase a .*? ticket/"""	regex example kept, see the row above
+eb7084abd1	YesAlready/UI/Tabs/Lists.cs	47	translate	P1	If any line in the list matches, then that line will be chosen.		若清單中任一行符合，就會選擇該行。	
+1bbe6b7249	YesAlready/UI/Tabs/Lists.cs	49	translate	P1	Right click a line to view options.		右鍵點擊一行以檢視選項。	
+abc93f53a9	YesAlready/UI/Tabs/Lists.cs	50	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
+c19e56c1c9	YesAlready/UI/Tabs/Lists.cs	51	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
+f9f92092c7	YesAlready/UI/Tabs/Lists.cs	53	translate	P1	Currently supported list addons:		目前支援的清單 addon：	
+eb530d1e22	YesAlready/UI/Tabs/Lists.cs	54	preserve	-	  - SelectString			addon name
+b97719acba	YesAlready/UI/Tabs/Lists.cs	55	preserve	-	  - SelectIconString			addon name
+413f80b74a	YesAlready/UI/Tabs/Lists.cs	75	preserve	-	{0}			
+3bb35e9079	YesAlready/UI/Tabs/Lists.cs	82	translate	P1	Invalid Text and Target Regex		文字與目標正規表示式無效	
+0bac9eb991	YesAlready/UI/Tabs/Lists.cs	84	translate	P1	Invalid Text Regex		文字正規表示式無效	
+a9e06fb2f2	YesAlready/UI/Tabs/Lists.cs	86	translate	P1	Invalid Target Regex		目標正規表示式無效	
+c75103c678	YesAlready/UI/Tabs/Lists.cs	111	internal-id	-	{0}-popup			
+7d106f1a82	YesAlready/UI/Tabs/Lists.cs	125	translate	P1	Enabled		啟用	
+2795586552	YesAlready/UI/Tabs/Lists.cs	134	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+66fee9e2bf	YesAlready/UI/Tabs/Lists.cs	144	internal-id	-				
+be8cd6b910	YesAlready/UI/Tabs/Lists.cs	151	translate	P1	Target Restricted	Target=目標#Addon:1030:0	限定目標	
+e73f87be0b	YesAlready/UI/Tabs/Lists.cs	160	translate	P1	Fill with current target	Target=目標#Addon:1030:0	填入目前的目標	
+db9fb12e50	YesAlready/UI/Tabs/Lists.cs	172	preserve	-	Could not find target			default text stored in configuration
+77dd8c283e	YesAlready/UI/Tabs/Lists.cs	180	internal-id	-				
+8226ba2022	YesAlready/UI/Tabs/Numerics.cs	17	translate	P1	Add new entry		新增項目	
+339d074fdb	YesAlready/UI/Tabs/Numerics.cs	19	preserve	-	Your text goes here			default text stored in configuration
+fc008a7c6c	YesAlready/UI/Tabs/Numerics.cs	25	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
+ff8ac33f0f	YesAlready/UI/Tabs/Numerics.cs	35	translate	P1	Add folder		新增資料夾	
+6f9fefbee6	YesAlready/UI/Tabs/Numerics.cs	37	preserve	-	Untitled folder			default text stored in configuration
+ebacd5f4e0	YesAlready/UI/Tabs/Numerics.cs	43	translate	P1	Enter into the input all or part of the text inside a dialog.		在輸入框中輸入對話框內文字的全部或部分。	
+87af0ec6b5	YesAlready/UI/Tabs/Numerics.cs	44	translate	P1	"For example: ""Remove how many from stack?"" for the split stack dialog."	Remove how many from stack?=要拿出多少個？#Addon:533:0	"例如：拆分道具堆疊對話框的 ""要拿出多少個？""。"	
+63908046e3	YesAlready/UI/Tabs/Numerics.cs	46	translate	P1	Alternatively, wrap your text in forward slashes to use as a regex.		或者，用斜線包住文字即可作為正規表示式使用。	
+cb9fbd2f2c	YesAlready/UI/Tabs/Numerics.cs	47	translate	P1	"As such: ""/Remove .*/"""		"如：""/要拿出.*/"""	regex example rebuilt on Addon:533:0
+c563f503b1	YesAlready/UI/Tabs/Numerics.cs	49	translate	P1	If it matches, the ok button will be clicked.		若符合，就會點擊確定按鈕。	
+d1e08fc2bd	YesAlready/UI/Tabs/Numerics.cs	51	translate	P1	Right click a line to view options.		右鍵點擊一行以檢視選項。	
+ca2772efd3	YesAlready/UI/Tabs/Numerics.cs	52	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
+08791d77cf	YesAlready/UI/Tabs/Numerics.cs	53	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
+2f1d5ae955	YesAlready/UI/Tabs/Numerics.cs	55	translate	P1	"""Add last seen as new entry"" button modifiers:"		"""將上次看到的對話新增為項目"" 按鈕的組合鍵："	
+13c4baa073	YesAlready/UI/Tabs/Numerics.cs	56	translate	P1	   Shift-Click to add to a new or first existing folder.		   Shift-點擊可新增至新資料夾或第一個現有資料夾。	
+acce7820fd	YesAlready/UI/Tabs/Numerics.cs	58	translate	P1	Currently supported numeric addons:		目前支援的數值 addon：	
+b2a0c2da07	YesAlready/UI/Tabs/Numerics.cs	59	preserve	-	  - InputNumeric			addon name
+114f7d8c6b	YesAlready/UI/Tabs/Numerics.cs	73	translate	P1	Enabled		啟用	
+f547b6fc54	YesAlready/UI/Tabs/Numerics.cs	82	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+f368666692	YesAlready/UI/Tabs/Numerics.cs	92	internal-id	-				
+ad4332e228	YesAlready/UI/Tabs/Numerics.cs	101	translate	P1	Percentage		百分比	
+4f68e2255a	YesAlready/UI/Tabs/Numerics.cs	109	translate	P1	Percent of Max		最大值的百分比	
+5f31accdfc	YesAlready/UI/Tabs/Numerics.cs	109	preserve	-	%d%%			
+59556f7985	YesAlready/UI/Tabs/Numerics.cs	121	translate	P1	Default Quantity	Quantity=數量#Addon:1899:0	預設數量	
+919da2dd38	YesAlready/UI/Tabs/Ok.cs	17	translate	P1	Add new entry		新增項目	
+28d8dd2ebd	YesAlready/UI/Tabs/Ok.cs	19	preserve	-	Your text goes here			default text stored in configuration
+93a072249f	YesAlready/UI/Tabs/Ok.cs	25	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
+27f7a590d1	YesAlready/UI/Tabs/Ok.cs	35	translate	P1	Add folder		新增資料夾	
+eea414a4ae	YesAlready/UI/Tabs/Ok.cs	37	preserve	-	Untitled folder			default text stored in configuration
+0662d7e197	YesAlready/UI/Tabs/Ok.cs	43	translate	P1	Enter into the input all or part of the text inside a dialog.		在輸入框中輸入對話框內文字的全部或部分。	
+cda3c9811f	YesAlready/UI/Tabs/Ok.cs	44	translate	P1	"For example: ""You cannot carry any more letters"" for the full mailbox dialog."	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	"例如：信箱已滿對話框的 ""郵件數量已到達上限""。"	example text from Addon:1857:0
+c73fbec390	YesAlready/UI/Tabs/Ok.cs	46	translate	P1	Alternatively, wrap your text in forward slashes to use as a regex.		或者，用斜線包住文字即可作為正規表示式使用。	
+e9bcc68c42	YesAlready/UI/Tabs/Ok.cs	47	translate	P1	"As such: ""/.* carry any more letters .*/"""		"如：""/.*郵件數量已到達上限.*/"""	regex example rebuilt on Addon:1857:0
+6cacba333c	YesAlready/UI/Tabs/Ok.cs	49	translate	P1	If it matches, the ok button will be clicked.		若符合，就會點擊確定按鈕。	
+95b1d7dddd	YesAlready/UI/Tabs/Ok.cs	51	translate	P1	Right click a line to view options.		右鍵點擊一行以檢視選項。	
+a1f890b202	YesAlready/UI/Tabs/Ok.cs	52	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
+0270bcfe37	YesAlready/UI/Tabs/Ok.cs	53	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
+6e21f2e3a6	YesAlready/UI/Tabs/Ok.cs	55	translate	P1	"""Add last seen as new entry"" button modifiers:"		"""將上次看到的對話新增為項目"" 按鈕的組合鍵："	
+8ed6d65247	YesAlready/UI/Tabs/Ok.cs	56	translate	P1	   Shift-Click to add to a new or first existing folder.		   Shift-點擊可新增至新資料夾或第一個現有資料夾。	
+937dbf9507	YesAlready/UI/Tabs/Ok.cs	58	translate	P1	Currently supported text addons:		目前支援的文字 addon：	
+da4a6f4055	YesAlready/UI/Tabs/Ok.cs	59	preserve	-	  - SelectOk			addon name
+17f2755630	YesAlready/UI/Tabs/Ok.cs	79	preserve	-	{0}			
+8ebefbea79	YesAlready/UI/Tabs/Ok.cs	86	translate	P1	Invalid Text Regex		文字正規表示式無效	
+5175f9ee30	YesAlready/UI/Tabs/Ok.cs	111	internal-id	-	{0}-popup			
+1ac23efc2f	YesAlready/UI/Tabs/Ok.cs	125	translate	P1	Enabled		啟用	
+bdcf2b4187	YesAlready/UI/Tabs/Ok.cs	134	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+576e8e8b34	YesAlready/UI/Tabs/Ok.cs	144	internal-id	-				
+76dcd4c817	YesAlready/UI/Tabs/Talk.cs	17	translate	P1	Add new entry		新增項目	
+c3986f8477	YesAlready/UI/Tabs/Talk.cs	19	preserve	-	Your text goes here			default text stored in configuration
+e986a27e62	YesAlready/UI/Tabs/Talk.cs	25	translate	P1	Add current target as a new entry	Target=目標#Addon:1030:0	將目前的目標新增為項目	
+0282b01a8b	YesAlready/UI/Tabs/Talk.cs	36	translate	P0	Unable to add entry: no target selected.	Target=目標#Addon:1030:0	無法新增項目：未選擇目標。	
+bc94186a1d	YesAlready/UI/Tabs/Talk.cs	40	translate	P1	Add folder		新增資料夾	
+48c361def5	YesAlready/UI/Tabs/Talk.cs	42	preserve	-	Untitled folder			default text stored in configuration
+ae1cf0ce26	YesAlready/UI/Tabs/Talk.cs	48	translate	P1	Enter into the input all or part of the selected taret name while in a talk dialog.	Target=目標#Addon:1030:0	在輸入框中輸入 Talk 對話時所選目標名稱的全部或部分。	
+1997dbb2ce	YesAlready/UI/Tabs/Talk.cs	49	translate	P1	"For example: ""Moyce"" in the Crystarium."	!The Crystarium=The Crystarium#Addon:1600:0;The Crystarium=水晶都#PlaceName:516:0;Moyce=莫伊絲#ENpcResident:1027848:0	"例如：水晶都的 ""莫伊絲""。"	
+8562c71b95	YesAlready/UI/Tabs/Talk.cs	51	translate	P1	Alternatively, wrap your text in forward slashes to use as a regex.		或者，用斜線包住文字即可作為正規表示式使用。	
+48f2810908	YesAlready/UI/Tabs/Talk.cs	52	translate	P1	"As such: ""/(Moyce|Eirikur)/"""	Moyce=莫伊絲#ENpcResident:1027848:0;Eirikur=艾利庫魯#ENpcResident:1027847:0	"如：""/(莫伊絲|艾利庫魯)/"""	
+52a392119a	YesAlready/UI/Tabs/Talk.cs	54	translate	P1	To skip your retainers, add the summoning bell.	summoning bell=傳喚鈴#Item:7064:0;retainer=僱員#Addon:532:0	若要略過僱員，請新增傳喚鈴。	
+5b8ec52bd5	YesAlready/UI/Tabs/Talk.cs	56	translate	P1	Right click a line to view options.		右鍵點擊一行以檢視選項。	
+aec5510b78	YesAlready/UI/Tabs/Talk.cs	57	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
+53c4f78080	YesAlready/UI/Tabs/Talk.cs	58	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
+ab732901b6	YesAlready/UI/Tabs/Talk.cs	60	translate	P1	Currently supported list addons:		目前支援的清單 addon：	
+7a47388d1f	YesAlready/UI/Tabs/Talk.cs	61	preserve	-	  - Talk			addon name
+9393b1337d	YesAlready/UI/Tabs/Talk.cs	80	preserve	-	{0}			
+efe8294394	YesAlready/UI/Tabs/Talk.cs	87	translate	P1	Invalid Target Regex		目標正規表示式無效	
+33c1ffe7a5	YesAlready/UI/Tabs/Talk.cs	112	internal-id	-	{0}-popup			
+77fddd01d6	YesAlready/UI/Tabs/Talk.cs	126	translate	P1	Enabled		啟用	
+ef8c7c1145	YesAlready/UI/Tabs/Talk.cs	135	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+ab5a1da7e3	YesAlready/UI/Tabs/Talk.cs	147	translate	P1	Fill with current target	Target=目標#Addon:1030:0	填入目前的目標	
+af9d52c8a9	YesAlready/UI/Tabs/Talk.cs	159	preserve	-	Could not find target			default text stored in configuration
+005c31e9c6	YesAlready/UI/Tabs/Talk.cs	167	internal-id	-				
+9349649a83	YesAlready/UI/Tabs/YesNo.cs	23	translate	P1	Add new entry		新增項目	
+55eff84218	YesAlready/UI/Tabs/YesNo.cs	25	preserve	-	Your text goes here			default text stored in configuration
+b59a976b8b	YesAlready/UI/Tabs/YesNo.cs	31	translate	P1	Add last seen as new entry		將上次看到的對話新增為項目	
+a847481ce9	YesAlready/UI/Tabs/YesNo.cs	43	translate	P1	Add folder		新增資料夾	
+715bc5fcfa	YesAlready/UI/Tabs/YesNo.cs	45	preserve	-	Untitled folder			default text stored in configuration
+93e1ac2cd5	YesAlready/UI/Tabs/YesNo.cs	51	translate	P1	Enter into the input all or part of the text inside a dialog.		在輸入框中輸入對話框內文字的全部或部分。	
+c5ea755863	YesAlready/UI/Tabs/YesNo.cs	52	translate	P1	"For example: ""Teleport to "" for the teleport dialog."	Teleport=傳送#Addon:186:0	"例如：傳送對話框的 ""確定要傳送到""。"	example text from Addon:3217:0
+bb18bacd43	YesAlready/UI/Tabs/YesNo.cs	54	translate	P1	Alternatively, wrap your text in forward slashes to use as a regex.		或者，用斜線包住文字即可作為正規表示式使用。	
+1681c78625	YesAlready/UI/Tabs/YesNo.cs	55	translate	P1	"As such: ""/Teleport to .*? for \\d+(,\\d+)? gil\\?/"""	Teleport=傳送#Addon:186:0	"如：""/確定要傳送到「.*?」嗎？/"""	regex example rebuilt on Addon:3217:0; the gil amount follows a line break there
+e77b78b509	YesAlready/UI/Tabs/YesNo.cs	56	translate	P1	"Or simpler: ""/Teleport to .*?/"" (and hope it doesn't match something unexpected)"	Teleport=傳送#Addon:186:0	"或更簡單的：""/確定要傳送到.*?/""（並祈禱它不會比對到意料之外的內容）"	regex example rebuilt on Addon:3217:0
+63f7e1866c	YesAlready/UI/Tabs/YesNo.cs	58	translate	P1	If it matches, the yes button (and checkbox if present) will be clicked.	Yes=是#Addon:576:0	若符合，就會點擊是按鈕（若有核取方塊也會一併點擊）。	
+70b1267a7d	YesAlready/UI/Tabs/YesNo.cs	60	translate	P1	Right click a line to view options.		右鍵點擊一行以檢視選項。	
+ae886d2f40	YesAlready/UI/Tabs/YesNo.cs	61	translate	P1	Double click an entry for quick enable/disable.		雙擊項目可快速啟用/停用。	
+c5d2fa65f1	YesAlready/UI/Tabs/YesNo.cs	62	translate	P1	Ctrl-Shift right click a line to delete it and any children.		Ctrl-Shift 右鍵點擊一行可刪除該行及其所有子項目。	
+0090dc4a8a	YesAlready/UI/Tabs/YesNo.cs	64	translate	P1	"""Add last seen as new entry"" button modifiers:"		"""將上次看到的對話新增為項目"" 按鈕的組合鍵："	
+510e117cf2	YesAlready/UI/Tabs/YesNo.cs	65	translate	P1	   Shift-Click to add to a new or first existing folder with the current zone name, restricted to that zone.		   Shift-點擊可新增至以目前區域名稱命名的新資料夾或第一個現有資料夾，並限定於該區域。	
+304858af4f	YesAlready/UI/Tabs/YesNo.cs	66	translate	P1	   Ctrl-Click to create a entry restricted to the current zone, without a named folder.		   Ctrl-點擊可建立限定於目前區域的項目，不建立具名資料夾。	
+46039f8ae5	YesAlready/UI/Tabs/YesNo.cs	67	translate	P1	"   Alt-Click to create a ""Select No"" entry instead of ""Select Yes"""	Yes=是#Addon:576:0;No=否#Addon:577:0	"   Alt-點擊可建立 ""選擇否"" 項目，而非 ""選擇是"""	
+935b81a77f	YesAlready/UI/Tabs/YesNo.cs	68	translate	P1	   Alt-Click can be combined with Shift/Ctrl-Click.		   Alt-點擊可與 Shift/Ctrl-點擊合併使用。	
+4d55c19a89	YesAlready/UI/Tabs/YesNo.cs	70	translate	P1	Currently supported text addons:		目前支援的文字 addon：	
+188b074fa4	YesAlready/UI/Tabs/YesNo.cs	71	preserve	-	  - SelectYesNo			addon name
+dacee9b85e	YesAlready/UI/Tabs/YesNo.cs	79	internal-id	-	SelectYesno additional options			
+99c97cbf05	YesAlready/UI/Tabs/YesNo.cs	85	internal-id	-	SelectYesno additional options			popup ID, matches OpenPopup
+c51383987b	YesAlready/UI/Tabs/YesNo.cs	89	translate	P1	Auto GimmickYesNo		自動 GimmickYesNo	
+0866606765	YesAlready/UI/Tabs/YesNo.cs	94	translate	P1	"Automatically confirm any Yesno dialogs that are part of the GimmickYesNo sheet.\nThese are mostly the dungeon Yesnos like ""Unlock this door?"" or ""Pickup this item?"""		"自動確認所有屬於 GimmickYesNo 表的 Yesno 對話框。\n這些大多是副本中的 Yesno，例如 ""要開啟這扇門嗎？"" 或 ""要撿起這個道具嗎？"""	
+7726d1ad5e	YesAlready/UI/Tabs/YesNo.cs	97	preserve	-	LookingForGroup x SelectYesno			addon name label
+8cf1726831	YesAlready/UI/Tabs/YesNo.cs	103	translate	P1	Automatically confirm when joining a party finder group.	Party Finder=隊員招募#Addon:2201:0	加入隊員招募的小隊時自動確認。	
+938ba27ff4	YesAlready/UI/Tabs/YesNo.cs	106	translate	P1	Auto Collectables	Collectables=收藏品#Addon:1456:0	自動收藏品	
+8de4770dfa	YesAlready/UI/Tabs/YesNo.cs	112	translate	P1	Automatically accept collectables that are worth turning in and decline insufficient ones.	collectable=收藏品#Addon:1055:0;turn in=遞交#glossary	自動接受值得遞交的收藏品，並拒絕不足的收藏品。	
+1c0916ca72	YesAlready/UI/Tabs/YesNo.cs	128	preserve	-	{0}			
+8095f996da	YesAlready/UI/Tabs/YesNo.cs	135	translate	P1	Invalid Text and Zone Regex		文字與區域正規表示式無效	glossary: zone=區域
+892b75d0a9	YesAlready/UI/Tabs/YesNo.cs	137	translate	P1	Invalid Text Regex		文字正規表示式無效	
+9b44dd2ee3	YesAlready/UI/Tabs/YesNo.cs	139	translate	P1	Invalid Zone Regex		區域正規表示式無效	glossary: zone=區域
+ef06aae8c1	YesAlready/UI/Tabs/YesNo.cs	164	internal-id	-	{0}-popup			
+92fdd3aba0	YesAlready/UI/Tabs/YesNo.cs	178	translate	P1	Enabled		啟用	
+92b1ab138f	YesAlready/UI/Tabs/YesNo.cs	186	translate	P1	Click Yes	Yes=是#Addon:576:0	點擊是	
+575bcfa904	YesAlready/UI/Tabs/YesNo.cs	186	translate	P1	Click No	No=否#Addon:577:0	點擊否	
+bdcbb834bb	YesAlready/UI/Tabs/YesNo.cs	196	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+087c92107f	YesAlready/UI/Tabs/YesNo.cs	206	internal-id	-				
+5337f7c4fe	YesAlready/UI/Tabs/YesNo.cs	213	translate	P1	Zone Restricted		限定區域	glossary: zone=區域
+6c7b70c0f6	YesAlready/UI/Tabs/YesNo.cs	223	translate	P1	Zone List		區域列表	glossary: zone=區域
+f98607b119	YesAlready/UI/Tabs/YesNo.cs	227	translate	P1	Fill with current zone		填入目前的區域	
+73caf41864	YesAlready/UI/Tabs/YesNo.cs	237	preserve	-	Could not find name			default text stored in configuration
+7b33180b7a	YesAlready/UI/Tabs/YesNo.cs	243	internal-id	-				
+67d20ed82d	YesAlready/UI/Tabs/YesNo.cs	250	translate	P1	Condition Restricted	Condition=條件#Addon:3625:0	限定條件	
+4df290ba99	YesAlready/UI/Tabs/YesNo.cs	255	translate	P1	"Conditions can either be their name (case sensitive) or ID. They must be comma separated if there are multiple. Condition restricted only allows the match to go through if all conditions are met. If you would like to invert a condition, put a ""!"" in front of it."	Conditions=條件#Addon:6692:0;ID=編號#Addon:1897:0;Condition=條件#Addon:3625:0	"條件可以是其名稱（區分大小寫）或編號。若有多個，必須以逗號分隔。限定條件只會在所有條件都符合時才讓比對通過。若想反轉某個條件，請在其前方加上 ""!""。"	
+59cb22f899	YesAlready/UI/Tabs/YesNo.cs	258	translate	P1	Conditions List	Conditions=條件#Addon:6692:0	條件列表	
+470e12b795	YesAlready/UI/Tabs/YesNo.cs	262	internal-id	-				
+50bbeb112f	YesAlready/UI/Tabs/YesNo.cs	271	translate	P1	Is Conditional		條件式	
+6601801155	YesAlready/UI/Tabs/YesNo.cs	277	translate	P1	Currently only supports number extraction		目前僅支援擷取數字	
+3b7539844a	YesAlready/UI/Tabs/YesNo.cs	280	internal-id	-				
+88290184c5	YesAlready/UI/Tabs/YesNo.cs	287	internal-id	-				
+8f209af68e	YesAlready/UI/Tabs/YesNo.cs	305	internal-id	-				
+15090a497f	YesAlready/UI/ZoneListWindow.cs	11	translate	P0	{0} Zone List		{0} 區域列表	glossary: zone=區域
+f9cb08c0ad	YesAlready/UI/ZoneListWindow.cs	23	translate	P1	Current ID: {0}	ID=編號#Addon:1897:0	目前編號：{0}	
+0fb4694c9a	YesAlready/UI/ZoneListWindow.cs	25	translate	P1	Sort by Name	Sort by Name=按名字排列#Addon:1492:0	按名字排列	
+02ae8f05cf	YesAlready/UI/ZoneListWindow.cs	29	translate	P1	ID	ID=編號#Addon:1897:0	編號	
+ac1e92e05a	YesAlready/UI/ZoneListWindow.cs	32	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	
+f24d43e173	YesAlready/UI/ZoneListWindow.cs	44	preserve	-	{0}			
+99b1c08d36	YesAlready/UI/ZoneListWindow.cs	47	preserve	-	{0}			
+535b494854	YesAlready/Utilities/AtkValueArray.cs	77	log	-	Unable to convert type {0} to AtkValue			
+2d09ac4dbe	YesAlready/Utilities/ChatExtensions.cs	15	preserve	-	[{0}] 			
+a39b915559	YesAlready/Utilities/ChatExtensions.cs	26	preserve	-	[{0}] 			
+d4a354bd7a	YesAlready/Utilities/ImGuiX.cs	27	preserve	-				
+fe52af4a01	YesAlready/Utilities/ImGuiX.cs	34	preserve	-	{0}			
+2d7526a009	YesAlready/Utilities/ImGuiX.cs	47	preserve	-	{0}			
+6c502e1c6f	YesAlready/Watcher.cs	14	internal-id	-	E8 ?? ?? ?? ?? 0F B6 E8 8B 44 24 20			signature pattern
+4a144f5cc8	YesAlready/Watcher.cs	85	parser	-	SelectString			
+7c88001fb5	YesAlready/Watcher.cs	85	parser	-	SelectIconString			
+549fa68a80	YesAlready/Watcher.cs	97	log	-	Unknown Type: {0}			
+b92142df00	YesAlready/Watcher.cs	100	log	-	[{0}] Callback triggered on {1} with values: {2}			
+46ca8875b5	YesAlready/Watcher.cs	100	preserve	-	, 			
+15132f5985	YesAlready/Watcher.cs	105	log	-	Exception in {0}: {1}			
+f960a97988	YesAlready/YesAlready.cs	22	preserve	-	YesAlready			
+c0f2b15792	YesAlready/YesAlready.cs	26	preserve	-	/yesalready			
+9353cc2954	YesAlready/YesAlready.cs	27	preserve	-	/pyes			
+ecf3a83024	YesAlready/YesAlready.cs	45	translate	P0	Opens the plugin window.	plugin=插件#glossary	開啟插件視窗。	
+215eaa0fbb	YesAlready/YesAlready.cs	46	translate	P0	{0} alias		{0} 的別名	
+df955deb93	YesAlready/YesAlready.cs	48	preserve	-	{0}: {1}			
+50584ffaea	YesAlready/YesAlready.cs	48	translate	P0	Paused		已暫停	
+3c9f91f0b1	YesAlready/YesAlready.cs	48	translate	P0	On		開啟	
+e85a6ff3ec	YesAlready/YesAlready.cs	48	translate	P0	Off		關閉	
+fde45561da	YesAlready/YesAlready.cs	113	preserve	-	help			
+00e12cec0c	YesAlready/YesAlready.cs	116	preserve	-	toggle			
+1dea60424c	YesAlready/YesAlready.cs	120	preserve	-	last			
+d7a129ce7f	YesAlready/YesAlready.cs	123	preserve	-	last no			
+bf74db5cde	YesAlready/YesAlready.cs	126	preserve	-	last zone			
+3bd811faa2	YesAlready/YesAlready.cs	129	preserve	-	last zone no			
+3bd3e74876	YesAlready/YesAlready.cs	132	preserve	-	last zone folder			
+bba9af86b2	YesAlready/YesAlready.cs	135	preserve	-	last zone folder no			
+8cb66703e8	YesAlready/YesAlready.cs	138	preserve	-	lastok			
+0773d16a0e	YesAlready/YesAlready.cs	141	preserve	-	lastlist			
+646eb686de	YesAlready/YesAlready.cs	144	preserve	-	lasttalk			
+75159bff5e	YesAlready/YesAlready.cs	147	preserve	-	dutyconfirm			
+5f72c5ef33	YesAlready/YesAlready.cs	150	preserve	-	onetimeconfirm			
+b437102395	YesAlready/YesAlready.cs	154	log	-	I didn't quite understand that.			
+cf8a40613f	YesAlready/YesAlready.cs	162	translate	P0	Help menu		說明選單	
+be3e527e23	YesAlready/YesAlready.cs	163	translate	P0	{0} - Toggle the config window.		{0} - 切換設定視窗。	
+9369c0c058	YesAlready/YesAlready.cs	164	translate	P0	{0} toggle - Toggle the plugin on/off.	plugin=插件#glossary	{0} toggle - 開啟/關閉插件。	
+7eb5802330	YesAlready/YesAlready.cs	165	translate	P0	{0} last - Add the last seen YesNo dialog.		{0} last - 新增上次看到的 YesNo 對話框。	
+12f98e2f9c	YesAlready/YesAlready.cs	166	translate	P0	{0} last no - Add the last seen YesNo dialog as a no.	No=否#Addon:577:0	{0} last no - 新增上次看到的 YesNo 對話框，並設為否。	
+eedbd51a6e	YesAlready/YesAlready.cs	167	translate	P0	{0} last zone - Add the last seen YesNo dialog with the current zone name.		{0} last zone - 新增上次看到的 YesNo 對話框，並附上目前的區域名稱。	
+b3cf2e3ed0	YesAlready/YesAlready.cs	168	translate	P0	{0} last zone no - Add the last seen YesNo dialog with the current zone name as a no.	No=否#Addon:577:0	{0} last zone no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，並設為否。	
+26affadd96	YesAlready/YesAlready.cs	169	translate	P0	{0} last zone folder - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name.		{0} last zone folder - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中。	
+e2cf5cccd2	YesAlready/YesAlready.cs	170	translate	P0	{0} last zone folder no - Add the last seen YesNo dialog with the current zone name in a folder with the current zone name as a no.	No=否#Addon:577:0	{0} last zone folder no - 新增上次看到的 YesNo 對話框並附上目前的區域名稱，放在以目前區域名稱命名的資料夾中，並設為否。	
+a3235dd2b8	YesAlready/YesAlready.cs	171	translate	P0	{0} lastlist - Add the last selected list dialog with the target at the time.	Target=目標#Addon:1030:0	{0} lastlist - 新增上次選擇的清單對話框，並附上當時的目標。	
+9afcd206e8	YesAlready/YesAlready.cs	172	translate	P0	{0} lasttalk - Add the last seen target during a Talk dialog.	Target=目標#Addon:1030:0	{0} lasttalk - 新增 Talk 對話框中上次看到的目標。	
+82bec7d0cd	YesAlready/YesAlready.cs	173	translate	P0	{0} dutyconfirm - Toggle duty confirm.	Duty=任務#Addon:2225:0	{0} dutyconfirm - 切換任務確認。	
+3078c810ea	YesAlready/YesAlready.cs	174	translate	P0	{0} onetimeconfirm - Toggles duty confirm as well as one-time confirm.	Duty=任務#Addon:2225:0	{0} onetimeconfirm - 切換任務確認以及單次確認。	
+73530bf111	YesAlready/YesAlready.cs	184	log	-	No dialog has been seen.			
+7270437243	YesAlready/YesAlready.cs	191	translate	P0	Added a new text entry.		已新增文字項目。	
+e7159f7662	YesAlready/YesAlready.cs	200	log	-	No dialog has been seen.			
+08cf08d3ff	YesAlready/YesAlready.cs	207	translate	P0	Added a new text entry.		已新增文字項目。	
+b4619af488	YesAlready/YesAlready.cs	217	log	-	No dialog has been selected.			
+78d03fca8b	YesAlready/YesAlready.cs	233	translate	P0	Added a new list entry.		已新增清單項目。	
+124e205d05	YesAlready/YesAlready.cs	242	log	-	No talk dialog has been seen.			
+0068d268ae	YesAlready/YesAlready.cs	252	translate	P0	Added a new talk entry.		已新增 Talk 項目。	
+d3253dda39	YesAlready/YesAlready.cs	261	translate	P0	enabled		已啟用	
+d6540edd0a	YesAlready/YesAlready.cs	261	translate	P0	disabled		已停用	
+8e0dc289cc	YesAlready/YesAlready.cs	262	translate	P0	Duty Confirm {0}.	Duty=任務#Addon:2225:0	任務確認{0}。	
+17efab38a7	YesAlready/YesAlready.cs	271	translate	P0	enabled		已啟用	
+3f5e1a1b69	YesAlready/YesAlready.cs	271	translate	P0	disabled		已停用	
+4d5d37693f	YesAlready/YesAlready.cs	272	translate	P0	Duty Confirm and One Time Confirm {0}.	Duty=任務#Addon:2225:0	任務確認與單次確認{0}。	
+4bf7f6ede9	YesAlready/YesAlready.json	4	hardcoded	P0	Clicks Yes in various dialogs you've specified.	Yes=是#Addon:576:0	在你指定的各種對話框中點擊是。	
+97b1ae96bb	YesAlready/YesAlready.json	5	hardcoded	P0	Tired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).	plugin=插件#glossary;Praetorium=天幕魔導城#PlaceName:430:0;Desynthesize=分解#Addon:1833:0	厭倦了在天幕魔導城一直點擊是嗎？受不了在副本裡使用鑰匙嗎？那我正好有個插件適合你！Yes Already 專門用來點擊所有你早已習慣隨手亂按的煩人對話框。只要輸入對話框的文字，你就再也不會看到它！也支援 /regex/，並內建數個模組，處理那些不完全是是/否提示但行為類似的對話框（例如分解）。	
+9bfcbdf686	YesAlready/YesAlreadyConfigurationTypes.cs	146	preserve	-	({0}) {1}			
+edf7ce6879	YesAlready/YesAlreadyConfigurationTypes.cs	153	preserve	-	Invalid regex pattern			ValidationError is never read
+35cd4ea306	YesAlready/YesAlreadyConfigurationTypes.cs	162	preserve	-	Invalid regex pattern			ValidationError is never read
+0b086d87d3	YesAlready/YesAlreadyConfigurationTypes.cs	178	preserve	-	({0}) {1}			
+3143297066	YesAlready/YesAlreadyConfigurationTypes.cs	185	preserve	-	Invalid regex pattern			ValidationError is never read
+2b08993fb3	YesAlready/YesAlreadyConfigurationTypes.cs	205	preserve	-	Invalid regex pattern			ValidationError is never read
+e4bc1fa42f	YesAlready/YesAlreadyConfigurationTypes.cs	215	preserve	-	({0}%) {1}			
+4b8673e07c	YesAlready/YesAlreadyConfigurationTypes.cs	215	preserve	-	({0}f) {1}			
+3c480ee307	YesAlready/YesAlreadyConfigurationTypes.cs	221	preserve	-	Invalid regex pattern			ValidationError is never read
+a514704950	YesAlready/YesAlreadyConfigurationTypes.cs	231	preserve	-	{0} ({1})			
+e828966138	YesAlready/YesAlreadyConfigurationTypes.cs	258	external-schema	-	$type			JSON type discriminator
+d869e2c2ad	YesAlready/YesAlreadyConfigurationTypes.cs	269	log	-	"Node type ""{0}"" is not supported."			
+1801275be8	YesAlready/YesAlreadyConfigurationTypes.cs	284	preserve	-	{0}, {1}			

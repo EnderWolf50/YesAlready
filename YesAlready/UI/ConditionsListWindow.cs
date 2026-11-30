@@ -10,7 +10,7 @@ namespace YesAlready.Interface;
 
 internal class ConditionsListWindow : Window
 {
-    public static string Title = $"{Name} Conditions List";
+    public static string Title = Loc.F("{0} Conditions List", Name);
     public ConditionsListWindow() : base(Title)
     {
         Size = new Vector2(525, 600);
@@ -21,14 +21,14 @@ internal class ConditionsListWindow : Window
     {
         using var _ = ImRaii.PushColor(ImGuiCol.ResizeGrip, 0);
 
-        ImGui.TextUnformatted($"Current Conditions: {string.Join(", ", Svc.Condition.AsReadOnlySet().Where(x => Svc.Condition[x]).Select(flag => flag.ToString()).ToList())}");
+        ImGui.TextUnformatted(Loc.F("Current Conditions: {0}", string.Join(", ", Svc.Condition.AsReadOnlySet().Where(x => Svc.Condition[x]).Select(flag => flag.ToString()).ToList())));
 
         ImGui.Columns(2);
 
-        ImGui.TextUnformatted("ID");
+        ImGui.TextUnformatted(Loc.T("ID"));
         ImGui.NextColumn();
 
-        ImGui.TextUnformatted("Name");
+        ImGui.TextUnformatted(Loc.T("Name"));
         ImGui.NextColumn();
 
         ImGui.Separator();

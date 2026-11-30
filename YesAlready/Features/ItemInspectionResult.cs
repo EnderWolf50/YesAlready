@@ -20,7 +20,7 @@ internal class ItemInspectionResult : AddonFeature
             // Languages that dont contain the magic character will need special handling.
             if (am.Description.TextValue.Contains('※') || am.Description.TextValue.Contains("liées à Garde-la-Reine"))
             {
-                am.ItemName.Payloads.Insert(0, new TextPayload("Received: "));
+                am.ItemName.Payloads.Insert(0, new TextPayload(Loc.T("Received: ")));
                 Svc.Chat.PrintPluginMessage(am.ItemName);
             }
 
@@ -29,7 +29,7 @@ internal class ItemInspectionResult : AddonFeature
             if (rateLimiter != 0 && itemInspectionCount % rateLimiter == 0)
             {
                 itemInspectionCount = 0;
-                Svc.Chat.PrintPluginMessage("Rate limited, pausing item inspection loop.");
+                Svc.Chat.PrintPluginMessage(Loc.T("Rate limited, pausing item inspection loop."));
                 return;
             }
 
