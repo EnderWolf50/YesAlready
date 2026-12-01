@@ -69,7 +69,7 @@ fc6e120726	YesAlready/Features/MateriaAttachDialog.cs	16	log	-	Success rate {0} 
 e1b0c57b6c	YesAlready/Features/SalvageResult.cs	15	parser	-	SalvageResult			
 4d053d2b36	YesAlready/Features/SalvageResult.cs	19	parser	-	SalvageAutoDialog			
 8efbe03d1e	YesAlready/Features/SatisfactionSupply.cs	29	internal-id	-	Request			addon name
-2577f57383	YesAlready/Features/SatisfactionSupply.cs	33	translate	P0	Further turn in will overcap scrips.	turn in=遞交#glossary	繼續遞交將使工票超過上限。	glossary: scrip=工票 (as in 工票交易員)
+2577f57383	YesAlready/Features/SatisfactionSupply.cs	33	translate	P0	Further turn in will overcap scrips.	turn in=繳交#glossary	繼續繳交將使工票超過上限。	glossary: scrip=工票 (as in 工票交易員)
 b5029d9344	YesAlready/Features/SatisfactionSupply.cs	37	log	-	Turning in item #{0}			
 f813a29aa4	YesAlready/Features/SatisfactionSupply.cs	48	preserve	-	SatisfactionSupply			
 4569d1becd	YesAlready/Features/SatisfactionSupply.cs	63	preserve	-	SatisfactionSupply			
@@ -260,7 +260,7 @@ fb64afcde8	YesAlready/UI/Tabs/Bothers.cs	360	translate	P1	Automatically confirm 
 e92e017ce0	YesAlready/UI/Tabs/Bothers.cs	382	translate	P1	Automatically exchange items/currencies in various shops (e.g., scrip vendors).	scrip exchange=工票交易員#ENpcResident:1001617:0;scrip=工票#glossary	在各種商店中自動兌換道具/貨幣（例如工票交易員）。	
 13121baf01	YesAlready/UI/Tabs/Bothers.cs	387	translate	P1	Other		其他	
 5a01ef76f5	YesAlready/UI/Tabs/Bothers.cs	390	preserve	-	SatisfactionSupply			
-6626f8e97b	YesAlready/UI/Tabs/Bothers.cs	395	translate	P1	Automatically turn in any available collectibles for Custom Deliveries.	turn in=遞交#glossary;Custom Deliveries=老主顧交易#Addon:5700:0;Collectables=收藏品#Addon:1456:0	自動遞交老主顧交易中所有可遞交的收藏品。	
+6626f8e97b	YesAlready/UI/Tabs/Bothers.cs	395	translate	P1	Automatically turn in any available collectibles for Custom Deliveries.	turn in=繳交#glossary;Custom Deliveries=老主顧交易#Addon:5700:0;Collectables=收藏品#Addon:1456:0	自動繳交老主顧交易中所有可繳交的收藏品。	
 469b9299af	YesAlready/UI/Tabs/Bothers.cs	398	preserve	-	GrandCompanySupplyReward			
 4f578065c3	YesAlready/UI/Tabs/Bothers.cs	403	translate	P1	Skip the confirmation when submitting Grand Company expert delivery items.	Grand Company=軍隊#Addon:337:0;Expert Delivery=籌備稀有品#Addon:4574:0	遞交軍隊的「籌備稀有品」道具時，略過確認。	
 30eb14f513	YesAlready/UI/Tabs/Bothers.cs	406	preserve	-	JournalResultComplete			
@@ -485,7 +485,7 @@ c51383987b	YesAlready/UI/Tabs/YesNo.cs	89	translate	P1	Auto GimmickYesNo		自動
 7726d1ad5e	YesAlready/UI/Tabs/YesNo.cs	97	preserve	-	LookingForGroup x SelectYesno			addon name label
 8cf1726831	YesAlready/UI/Tabs/YesNo.cs	103	translate	P1	Automatically confirm when joining a party finder group.	Party Finder=隊員招募#Addon:2201:0	加入隊員招募的小隊時自動確認。	
 938ba27ff4	YesAlready/UI/Tabs/YesNo.cs	106	translate	P1	Auto Collectables	Collectables=收藏品#Addon:1456:0	自動收藏品	
-8de4770dfa	YesAlready/UI/Tabs/YesNo.cs	112	translate	P1	Automatically accept collectables that are worth turning in and decline insufficient ones.	collectable=收藏品#Addon:1055:0;turn in=遞交#glossary	自動接受值得遞交的收藏品，並拒絕不足的收藏品。	
+8de4770dfa	YesAlready/UI/Tabs/YesNo.cs	112	translate	P1	Automatically accept collectables that are worth turning in and decline insufficient ones.	collectable=收藏品#Addon:1055:0;turn in=繳交#glossary	自動接受值得繳交的收藏品，並拒絕不足的收藏品。	
 1c0916ca72	YesAlready/UI/Tabs/YesNo.cs	128	preserve	-	{0}			
 8095f996da	YesAlready/UI/Tabs/YesNo.cs	135	translate	P1	Invalid Text and Zone Regex	zone=區域#glossary	文字與區域正規表示式無效	glossary: zone=區域
 892b75d0a9	YesAlready/UI/Tabs/YesNo.cs	137	translate	P1	Invalid Text Regex		文字正規表示式無效	
