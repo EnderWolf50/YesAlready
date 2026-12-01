@@ -24,6 +24,7 @@ Checked and left unchanged:
 - `Item.Singular`, which the collectable check matches against the dialog's item name, is filled for all 1482 collectable items in the Taiwan `Item` sheet.
 - `YesAlready/Features/ItemInspectionResult.cs` prints a "Received" chat line only when the description contains `※` (or a French phrase). Advancing and closing the window does not depend on it.
 - Traditional Chinese gap round (2026-12-01): the tab names (`YesNo`, `Ok`, `List`, `Talk`, `Numerics`, `Custom`, `Bothers`, and `Core` through `UI/Components/BaseTab.cs`) are translated where drawn, through `Loc.Label`, so the English IDs stay unchanged, and the Core tab's view-mode combo maps `ViewMode` members to literals (`UI/Tabs/CoreTab.cs`). The catalog has 218 entries.
+- Cross-vendor review fixes (2026-12-01): the Core tab's view-mode combo items keep an ID that does not depend on the translation with tw (`Loc.WithId`, ID = enum member); English IDs are unchanged.
 
 ## Build and package
 
@@ -61,6 +62,8 @@ Pending in the Taiwan client:
 - PartyFinderJoinConfirm: joining from the Party Finder clicks the `確定要加入…的小隊嗎？` confirmation.
 - The three signature hooks: the dialog watcher, difficulty selection and InclusionShop category memory.
 - Interface language: with Dalamud's language set to `tw`, the main window tabs, Bothers headers and descriptions, entry popups, help tooltips, the Zone and Conditions list windows, `/yesalready help`, the `Added a new ... entry.` and `Duty Confirm ...` messages and the DTR entry show Traditional Chinese; after switching Dalamud to English they show English again.
+
+Pending for the review fixes: with Dalamud's language `tw`, switch the Core tab's view mode through each value; in English, the same.
 
 ## Rebase policy
 

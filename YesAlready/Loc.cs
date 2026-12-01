@@ -67,5 +67,9 @@ internal static class Loc
     public static string F(string englishTemplate, params object?[] args) =>
         string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);
 
+    // For a combo item whose text comes from a function that already translates: unchanged in English,
+    // and with tw an ID that does not depend on the translation.
+    public static string WithId(string shown, string id) => active ? shown + "###" + id : shown;
+
     private static void OnLanguageChanged(string language) => active = language == "tw";
 }

@@ -98,7 +98,7 @@ public class CoreTab : BaseTab
         {
             foreach (ViewMode mode in Enum.GetValues(typeof(ViewMode)))
             {
-                if (ImGui.Selectable(ViewModeName(mode), CurrentViewMode == mode))
+                if (ImGui.Selectable(Loc.WithId(ViewModeName(mode), mode.ToString()), CurrentViewMode == mode))
                 {
                     CurrentViewMode = mode;
                 }
