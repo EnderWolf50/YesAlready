@@ -116,6 +116,7 @@ f42a627331	YesAlready/Features/SelectYesNo.cs	126	parser	-	Valeur de collection	
 91aa73eef8	YesAlready/Features/SelectYesNo.cs	127	parser	-	收為收藏品			collectable dialog pattern
 a38c2affd5	YesAlready/Features/Talk.cs	19	log	-	{0}: Forced hotkey pressed			
 4b933a5cfd	YesAlready/IPC/BlockListHandler.cs	7	preserve	-	YesAlready.StopRequests			
+0c81d870de	YesAlready/UI/Components/BaseTab.cs	15	internal-id	-				
 bcc006896d	YesAlready/UI/Components/BaseTab.cs	17	internal-id	-	{0}Options			
 995ea77cf6	YesAlready/UI/Components/NodeType.cs	28	translate	P1	Yes/No Dialog		是/否對話框	
 460342bdc7	YesAlready/UI/Components/NodeType.cs	29	translate	P1	OK Dialog		確定對話框	
@@ -135,19 +136,20 @@ c2f690f001	YesAlready/UI/MainWindow.cs	21	preserve	-	{0} {1}
 9bbfa482ba	YesAlready/UI/MainWindow.cs	51	translate	P1	Force unlock		強制解除鎖定	
 b9b4663f1c	YesAlready/UI/MainWindow.cs	58	translate	P1	Enabled		啟用	
 87b01fc8fa	YesAlready/UI/MainWindow.cs	64	internal-id	-	Tabs			
-98afe3de0b	YesAlready/UI/MainWindow.cs	68	preserve	-	YesNo			
+98afe3de0b	YesAlready/UI/MainWindow.cs	68	translate	P1	YesNo		是／否	wrapped at use: YesAlready/UI/MainWindow.cs:86 (ID kept as ###<English>)
 4d9528963b	YesAlready/UI/MainWindow.cs	68	preserve	-	Add some text here!			default text stored in configuration
-fe25872df9	YesAlready/UI/MainWindow.cs	69	preserve	-	Ok			tab name, also part of the ImGui ID
+fe25872df9	YesAlready/UI/MainWindow.cs	69	translate	P1	Ok		確定	wrapped at use: YesAlready/UI/MainWindow.cs:86 (ID kept as ###<English>)
 61db0239d7	YesAlready/UI/MainWindow.cs	69	preserve	-	Add some text here!			default text stored in configuration
-30e2109388	YesAlready/UI/MainWindow.cs	70	preserve	-	List			tab name, also part of the ImGui ID
+30e2109388	YesAlready/UI/MainWindow.cs	70	translate	P1	List		清單	wrapped at use: YesAlready/UI/MainWindow.cs:86 (ID kept as ###<English>)
 264746fb52	YesAlready/UI/MainWindow.cs	70	preserve	-	Add some text here!			default text stored in configuration
-9144ea8718	YesAlready/UI/MainWindow.cs	71	preserve	-	Talk			tab name, also part of the ImGui ID
+9144ea8718	YesAlready/UI/MainWindow.cs	71	translate	P1	Talk		對話	wrapped at use: YesAlready/UI/MainWindow.cs:86 (ID kept as ###<English>)
 15c807708b	YesAlready/UI/MainWindow.cs	71	preserve	-	Your text goes here			default text stored in configuration
-ea692081f9	YesAlready/UI/MainWindow.cs	72	preserve	-	Numerics			tab name, also part of the ImGui ID
+ea692081f9	YesAlready/UI/MainWindow.cs	72	translate	P1	Numerics		數值	wrapped at use: YesAlready/UI/MainWindow.cs:86 (ID kept as ###<English>)
 9b8c412b3e	YesAlready/UI/MainWindow.cs	72	preserve	-	Add some text here!			default text stored in configuration
-53bc6b0ebb	YesAlready/UI/MainWindow.cs	74	preserve	-	Custom			tab name, also part of the ImGui ID
+53bc6b0ebb	YesAlready/UI/MainWindow.cs	74	translate	P1	Custom		自訂	wrapped at use: YesAlready/UI/MainWindow.cs:86 (ID kept as ###<English>)
 af13ee9cc2	YesAlready/UI/MainWindow.cs	74	preserve	-	Add some text here!			default text stored in configuration
 f4cd591cd6	YesAlready/UI/MainWindow.cs	76	translate	P1	Log		記錄	
+5584218990	YesAlready/UI/MainWindow.cs	86	internal-id	-				
 06c0be074b	YesAlready/UI/MainWindow.cs	88	internal-id	-	{0}Options			
 3fe2d06f67	YesAlready/UI/MainWindow.cs	96	translate	P1	Settings		設定	
 a886fecb06	YesAlready/UI/MainWindow.cs	98	internal-id	-	Server info bar			
@@ -190,7 +192,8 @@ c69030d454	YesAlready/UI/MainWindow.cs	471	log	-	"Could not find parent of node 
 28e762c72d	YesAlready/UI/Tabs/Bothers.cs	14	preserve	-	Control	Control=加工精度#Addon:275:0		key name
 1f67547404	YesAlready/UI/Tabs/Bothers.cs	15	preserve	-	Alt			key name
 9d33f36d42	YesAlready/UI/Tabs/Bothers.cs	16	preserve	-	Shift			key name
-fa214f547e	YesAlready/UI/Tabs/Bothers.cs	29	preserve	-	Bothers			tab name, also part of the ImGui ID
+fa214f547e	YesAlready/UI/Tabs/Bothers.cs	29	translate	P1	Bothers		雜項	tab ID kept as ###Bothers
+7e7aa1b80e	YesAlready/UI/Tabs/Bothers.cs	29	internal-id	-				
 397bba1e18	YesAlready/UI/Tabs/Bothers.cs	31	internal-id	-	BothersOptions			
 037c4999fd	YesAlready/UI/Tabs/Bothers.cs	35	translate	P1	Hotkey Settings		快捷鍵設定	
 cc834dc7c8	YesAlready/UI/Tabs/Bothers.cs	47	translate	P1	Disable Hotkey		停用快捷鍵	
@@ -283,57 +286,60 @@ a3c25ff54b	YesAlready/UI/Tabs/Bothers.cs	477	translate	P1	Rate limiter (pause af
 0d94045d8a	YesAlready/UI/Tabs/Bothers.cs	486	translate	P1	Hide Cosmic Exploration announcements.	Cosmic Exploration=宇宙探索#Addon:3849:0	隱藏宇宙探索的公告。	
 1fd3c9f5e6	YesAlready/UI/Tabs/Bothers.cs	489	preserve	-	WKSRewardHide			
 2bd2f94aca	YesAlready/UI/Tabs/Bothers.cs	494	translate	P1	Automatically close the Cosmic Exploration rewards window.	Cosmic Exploration=宇宙探索#Addon:3849:0	自動關閉宇宙探索的報酬視窗。	
-219d8f7dc3	YesAlready/UI/Tabs/CoreTab.cs	23	preserve	-				
-be70a0eb30	YesAlready/UI/Tabs/CoreTab.cs	28	preserve	-	Core	Core=核心#Addon:11366:0		tab name, also part of the ImGui ID
-2bff03d10b	YesAlready/UI/Tabs/CoreTab.cs	45	translate	P1	Add New		新增	
-436c368f2c	YesAlready/UI/Tabs/CoreTab.cs	47	internal-id	-	AddNewEntry			
-80b62173cf	YesAlready/UI/Tabs/CoreTab.cs	53	translate	P1	Add Last Seen		新增上次看到的	
-4d50333073	YesAlready/UI/Tabs/CoreTab.cs	55	internal-id	-	AddLastSeen			
-d8beb77d42	YesAlready/UI/Tabs/CoreTab.cs	61	translate	P1	Add Folder	folder=資料夾#glossary	新增資料夾	
-8d39ada4dc	YesAlready/UI/Tabs/CoreTab.cs	69	internal-id	-				
-0f2ff18f1e	YesAlready/UI/Tabs/CoreTab.cs	76	translate	P1	Show Enabled		顯示已啟用	
-b0809ed292	YesAlready/UI/Tabs/CoreTab.cs	78	translate	P1	Show Disabled		顯示已停用	
-3acd33c446	YesAlready/UI/Tabs/CoreTab.cs	80	translate	P1	Show Invalid		顯示無效	
-7b155931be	YesAlready/UI/Tabs/CoreTab.cs	89	internal-id	-				
-d8419c8fe9	YesAlready/UI/Tabs/CoreTab.cs	104	internal-id	-	AddNewEntry			
-6bcb79ed1b	YesAlready/UI/Tabs/CoreTab.cs	106	translate	P1	Yes/No Dialog		是/否對話框	
-bb4d1682e2	YesAlready/UI/Tabs/CoreTab.cs	108	preserve	-	Your text goes here			default text stored in configuration
-e7ba1eafb0	YesAlready/UI/Tabs/CoreTab.cs	112	translate	P1	OK Dialog		確定對話框	
-a4f3dcfe5e	YesAlready/UI/Tabs/CoreTab.cs	114	preserve	-	Your text goes here			default text stored in configuration
-908a354734	YesAlready/UI/Tabs/CoreTab.cs	118	translate	P1	List Selection		清單選擇	
-c1b014be53	YesAlready/UI/Tabs/CoreTab.cs	120	preserve	-	Your text goes here			default text stored in configuration
-3c70d3abd5	YesAlready/UI/Tabs/CoreTab.cs	124	translate	P1	Talk Dialog		Talk 對話框	
-5c409291b0	YesAlready/UI/Tabs/CoreTab.cs	126	preserve	-	Your text goes here			default text stored in configuration
-d6f036e954	YesAlready/UI/Tabs/CoreTab.cs	130	translate	P1	Numeric Input		數值輸入	
-4804232906	YesAlready/UI/Tabs/CoreTab.cs	132	preserve	-	Your text goes here			default text stored in configuration
-e69077cce0	YesAlready/UI/Tabs/CoreTab.cs	142	internal-id	-	AddLastSeen			
-113530af8f	YesAlready/UI/Tabs/CoreTab.cs	144	translate	P1	Select type and preview:		選擇類型並預覽：	
-72ef9c75ae	YesAlready/UI/Tabs/CoreTab.cs	146	translate	P1	Yes/No Dialogs		是/否對話框	
-336293d1f3	YesAlready/UI/Tabs/CoreTab.cs	160	translate	P1	OK Dialogs		確定對話框	
-fab783c4a1	YesAlready/UI/Tabs/CoreTab.cs	174	translate	P1	List Dialogs		清單對話框	
-f2c9099170	YesAlready/UI/Tabs/CoreTab.cs	188	translate	P1	Talk Dialogs		Talk 對話框	
-0dcafe8de9	YesAlready/UI/Tabs/CoreTab.cs	202	translate	P1	Numeric Dialogs		數值對話框	
-3c227f6605	YesAlready/UI/Tabs/CoreTab.cs	238	translate	P1	Yes/No Dialogs		是/否對話框	
-adccf6f90e	YesAlready/UI/Tabs/CoreTab.cs	240	preserve	-	Add some text here!			default text stored in configuration
-b51ff4d3d0	YesAlready/UI/Tabs/CoreTab.cs	243	translate	P1	OK Dialogs		確定對話框	
-2980d2dd9b	YesAlready/UI/Tabs/CoreTab.cs	245	preserve	-	Add some text here!			default text stored in configuration
-df76c4f6ad	YesAlready/UI/Tabs/CoreTab.cs	248	translate	P1	List Dialogs		清單對話框	
-08963b1788	YesAlready/UI/Tabs/CoreTab.cs	250	preserve	-	Add some text here!			default text stored in configuration
-4a2ce8f180	YesAlready/UI/Tabs/CoreTab.cs	253	translate	P1	Talk Dialogs		Talk 對話框	
-15adf00724	YesAlready/UI/Tabs/CoreTab.cs	255	preserve	-	Your text goes here			default text stored in configuration
-6913046ae1	YesAlready/UI/Tabs/CoreTab.cs	258	translate	P1	Numeric Dialogs		數值對話框	
-b05bea4207	YesAlready/UI/Tabs/CoreTab.cs	260	preserve	-	Add some text here!			default text stored in configuration
-9c814a2b9f	YesAlready/UI/Tabs/CoreTab.cs	278	preserve	-	Add some text here!			default text stored in configuration
-b2fc41c9b2	YesAlready/UI/Tabs/CoreTab.cs	321	translate	P1	Core features for YesAlready:	!Core=核心#Addon:11366:0	YesAlready 的核心功能：	
-e95e8edac6	YesAlready/UI/Tabs/CoreTab.cs	323	translate	P1	View Modes:		檢視模式：	
-f24e8cdd70	YesAlready/UI/Tabs/CoreTab.cs	324	translate	P1	  - By Type: Groups entries by their dialog type		  - 依類型：依對話框類型將項目分組	
-21b2393f56	YesAlready/UI/Tabs/CoreTab.cs	325	translate	P1	  - Alphabetical: Simple alphabetical list	!Alphabetical=按好友名字排序#Addon:1675:0	  - 依字母順序：簡單的字母順序清單	
-af86bc6449	YesAlready/UI/Tabs/CoreTab.cs	326	translate	P1	  - Folders: Current folder structure	folder=資料夾#glossary	  - 資料夾：目前的資料夾結構	
-98c09875cc	YesAlready/UI/Tabs/CoreTab.cs	328	translate	P1	Features:		功能：	
-56252a9880	YesAlready/UI/Tabs/CoreTab.cs	329	translate	P1	  - Add new entry: Create a new entry of any type		  - 新增項目：建立任何類型的新項目	
-7fea01ce03	YesAlready/UI/Tabs/CoreTab.cs	330	translate	P1	  - Add last seen: Add from recently seen dialogs		  - 新增上次看到的：從最近看到的對話新增	
-3aedfd3f9d	YesAlready/UI/Tabs/CoreTab.cs	331	translate	P1	  - Search: Filter entries by name or text	!By Name=按名字排列#Addon:1173:0	  - 搜尋：依名稱或文字篩選項目	
-3e2b613c44	YesAlready/UI/Tabs/CoreTab.cs	332	translate	P1	  - Show/Hide: Toggle visibility of enabled/disabled/invalid entries		  - 顯示/隱藏：切換已啟用/已停用/無效項目的顯示	
+e952014b8f	YesAlready/UI/Tabs/CoreTab.cs	25	translate	P1	ByType		依類型	
+c405bc618d	YesAlready/UI/Tabs/CoreTab.cs	26	translate	P1	Alphabetical	!Alphabetical=按好友名字排序#Addon:1675:0	依字母順序	
+fe7a3e224c	YesAlready/UI/Tabs/CoreTab.cs	27	translate	P1	Folders		依資料夾	
+219d8f7dc3	YesAlready/UI/Tabs/CoreTab.cs	31	preserve	-				
+be70a0eb30	YesAlready/UI/Tabs/CoreTab.cs	36	translate	P1	Core	Core=核心#Addon:11366:0	核心	wrapped at use: YesAlready/UI/Components/BaseTab.cs:15 (ID kept as ###Core)
+2bff03d10b	YesAlready/UI/Tabs/CoreTab.cs	53	translate	P1	Add New		新增	
+436c368f2c	YesAlready/UI/Tabs/CoreTab.cs	55	internal-id	-	AddNewEntry			
+80b62173cf	YesAlready/UI/Tabs/CoreTab.cs	61	translate	P1	Add Last Seen		新增上次看到的	
+4d50333073	YesAlready/UI/Tabs/CoreTab.cs	63	internal-id	-	AddLastSeen			
+d8beb77d42	YesAlready/UI/Tabs/CoreTab.cs	69	translate	P1	Add Folder	folder=資料夾#glossary	新增資料夾	
+8d39ada4dc	YesAlready/UI/Tabs/CoreTab.cs	77	internal-id	-				
+0f2ff18f1e	YesAlready/UI/Tabs/CoreTab.cs	84	translate	P1	Show Enabled		顯示已啟用	
+b0809ed292	YesAlready/UI/Tabs/CoreTab.cs	86	translate	P1	Show Disabled		顯示已停用	
+3acd33c446	YesAlready/UI/Tabs/CoreTab.cs	88	translate	P1	Show Invalid		顯示無效	
+7b155931be	YesAlready/UI/Tabs/CoreTab.cs	97	internal-id	-				
+d8419c8fe9	YesAlready/UI/Tabs/CoreTab.cs	112	internal-id	-	AddNewEntry			
+6bcb79ed1b	YesAlready/UI/Tabs/CoreTab.cs	114	translate	P1	Yes/No Dialog		是/否對話框	
+bb4d1682e2	YesAlready/UI/Tabs/CoreTab.cs	116	preserve	-	Your text goes here			default text stored in configuration
+e7ba1eafb0	YesAlready/UI/Tabs/CoreTab.cs	120	translate	P1	OK Dialog		確定對話框	
+a4f3dcfe5e	YesAlready/UI/Tabs/CoreTab.cs	122	preserve	-	Your text goes here			default text stored in configuration
+908a354734	YesAlready/UI/Tabs/CoreTab.cs	126	translate	P1	List Selection		清單選擇	
+c1b014be53	YesAlready/UI/Tabs/CoreTab.cs	128	preserve	-	Your text goes here			default text stored in configuration
+3c70d3abd5	YesAlready/UI/Tabs/CoreTab.cs	132	translate	P1	Talk Dialog		Talk 對話框	
+5c409291b0	YesAlready/UI/Tabs/CoreTab.cs	134	preserve	-	Your text goes here			default text stored in configuration
+d6f036e954	YesAlready/UI/Tabs/CoreTab.cs	138	translate	P1	Numeric Input		數值輸入	
+4804232906	YesAlready/UI/Tabs/CoreTab.cs	140	preserve	-	Your text goes here			default text stored in configuration
+e69077cce0	YesAlready/UI/Tabs/CoreTab.cs	150	internal-id	-	AddLastSeen			
+113530af8f	YesAlready/UI/Tabs/CoreTab.cs	152	translate	P1	Select type and preview:		選擇類型並預覽：	
+72ef9c75ae	YesAlready/UI/Tabs/CoreTab.cs	154	translate	P1	Yes/No Dialogs		是/否對話框	
+336293d1f3	YesAlready/UI/Tabs/CoreTab.cs	168	translate	P1	OK Dialogs		確定對話框	
+fab783c4a1	YesAlready/UI/Tabs/CoreTab.cs	182	translate	P1	List Dialogs		清單對話框	
+f2c9099170	YesAlready/UI/Tabs/CoreTab.cs	196	translate	P1	Talk Dialogs		Talk 對話框	
+0dcafe8de9	YesAlready/UI/Tabs/CoreTab.cs	210	translate	P1	Numeric Dialogs		數值對話框	
+3c227f6605	YesAlready/UI/Tabs/CoreTab.cs	246	translate	P1	Yes/No Dialogs		是/否對話框	
+adccf6f90e	YesAlready/UI/Tabs/CoreTab.cs	248	preserve	-	Add some text here!			default text stored in configuration
+b51ff4d3d0	YesAlready/UI/Tabs/CoreTab.cs	251	translate	P1	OK Dialogs		確定對話框	
+2980d2dd9b	YesAlready/UI/Tabs/CoreTab.cs	253	preserve	-	Add some text here!			default text stored in configuration
+df76c4f6ad	YesAlready/UI/Tabs/CoreTab.cs	256	translate	P1	List Dialogs		清單對話框	
+08963b1788	YesAlready/UI/Tabs/CoreTab.cs	258	preserve	-	Add some text here!			default text stored in configuration
+4a2ce8f180	YesAlready/UI/Tabs/CoreTab.cs	261	translate	P1	Talk Dialogs		Talk 對話框	
+15adf00724	YesAlready/UI/Tabs/CoreTab.cs	263	preserve	-	Your text goes here			default text stored in configuration
+6913046ae1	YesAlready/UI/Tabs/CoreTab.cs	266	translate	P1	Numeric Dialogs		數值對話框	
+b05bea4207	YesAlready/UI/Tabs/CoreTab.cs	268	preserve	-	Add some text here!			default text stored in configuration
+9c814a2b9f	YesAlready/UI/Tabs/CoreTab.cs	286	preserve	-	Add some text here!			default text stored in configuration
+b2fc41c9b2	YesAlready/UI/Tabs/CoreTab.cs	329	translate	P1	Core features for YesAlready:	!Core=核心#Addon:11366:0	YesAlready 的核心功能：	
+e95e8edac6	YesAlready/UI/Tabs/CoreTab.cs	331	translate	P1	View Modes:		檢視模式：	
+f24e8cdd70	YesAlready/UI/Tabs/CoreTab.cs	332	translate	P1	  - By Type: Groups entries by their dialog type		  - 依類型：依對話框類型將項目分組	
+21b2393f56	YesAlready/UI/Tabs/CoreTab.cs	333	translate	P1	  - Alphabetical: Simple alphabetical list	!Alphabetical=按好友名字排序#Addon:1675:0	  - 依字母順序：簡單的字母順序清單	
+af86bc6449	YesAlready/UI/Tabs/CoreTab.cs	334	translate	P1	  - Folders: Current folder structure	folder=資料夾#glossary	  - 資料夾：目前的資料夾結構	
+98c09875cc	YesAlready/UI/Tabs/CoreTab.cs	336	translate	P1	Features:		功能：	
+56252a9880	YesAlready/UI/Tabs/CoreTab.cs	337	translate	P1	  - Add new entry: Create a new entry of any type		  - 新增項目：建立任何類型的新項目	
+7fea01ce03	YesAlready/UI/Tabs/CoreTab.cs	338	translate	P1	  - Add last seen: Add from recently seen dialogs		  - 新增上次看到的：從最近看到的對話新增	
+3aedfd3f9d	YesAlready/UI/Tabs/CoreTab.cs	339	translate	P1	  - Search: Filter entries by name or text	!By Name=按名字排列#Addon:1173:0	  - 搜尋：依名稱或文字篩選項目	
+3e2b613c44	YesAlready/UI/Tabs/CoreTab.cs	340	translate	P1	  - Show/Hide: Toggle visibility of enabled/disabled/invalid entries		  - 顯示/隱藏：切換已啟用/已停用/無效項目的顯示	
 175ec4c497	YesAlready/UI/Tabs/Custom.cs	18	translate	P1	Add new entry		新增項目	
 1ed7d3f4f4	YesAlready/UI/Tabs/Custom.cs	23	preserve	-	AddonName			
 8d6cdf6ba0	YesAlready/UI/Tabs/Custom.cs	24	preserve	-	-1			

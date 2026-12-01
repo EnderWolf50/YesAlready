@@ -12,7 +12,7 @@ public abstract class BaseTab
 
     public virtual void Draw()
     {
-        using var tab = ImRaii.TabItem(TabName);
+        using var tab = ImRaii.TabItem(Loc.T(TabName) + "###" + TabName);
         if (!tab) return;
         using var idScope = ImRaii.PushId($"{TabName}Options");
 

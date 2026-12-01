@@ -23,6 +23,7 @@ Checked and left unchanged:
 - Sheet text matches in `YesAlready/Features/PurifyResult.cs` (`Addon` 2171), `YesAlready/Features/RetainerItemTransferProgress.cs` (`Addon` 13528), `YesAlready/Features/RetainerTaskResult.cs` (`Addon` 2365) and the GimmickYesNo check read the client-language sheet, so they compare Taiwan text with Taiwan text.
 - `Item.Singular`, which the collectable check matches against the dialog's item name, is filled for all 1482 collectable items in the Taiwan `Item` sheet.
 - `YesAlready/Features/ItemInspectionResult.cs` prints a "Received" chat line only when the description contains `※` (or a French phrase). Advancing and closing the window does not depend on it.
+- Traditional Chinese gap round (2026-12-01): the tab names (`YesNo`, `Ok`, `List`, `Talk`, `Numerics`, `Custom`, `Bothers`, and `Core` through `UI/Components/BaseTab.cs`) are translated where drawn, each keeping its English as the ImGui ID (`###<English>`), and the Core tab's view-mode combo maps `ViewMode` members to literals (`UI/Tabs/CoreTab.cs`). The catalog has 218 entries.
 
 ## Build and package
 
@@ -49,6 +50,8 @@ Signature scan: the three patterns in `YesAlready/Watcher.cs`, `YesAlready/Featu
 ## Runtime verification
 
 Confirmed in game: none.
+
+Pending for the gap round: with Dalamud's language `tw`, check the main window's tab bar and the Core tab's view-mode combo show Chinese and that each tab keeps its contents and selection after switching Dalamud's language; with English, the tabs read YesNo, Ok, List, Talk, Numerics, Bothers, Custom.
 
 Pending in the Taiwan client:
 

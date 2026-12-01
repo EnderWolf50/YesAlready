@@ -20,6 +20,14 @@ public class CoreTab : BaseTab
 
     public ViewMode CurrentViewMode { get; private set; } = ViewMode.ByType;
 
+    private static string ViewModeName(ViewMode mode) => mode switch
+    {
+        ViewMode.ByType => Loc.T("ByType"),
+        ViewMode.Alphabetical => Loc.T("Alphabetical"),
+        ViewMode.Folders => Loc.T("Folders"),
+        _ => mode.ToString(),
+    };
+
     private string searchFilter = "";
     private bool showDisabled = true;
     private bool showEnabled = true;
@@ -86,11 +94,11 @@ public class CoreTab : BaseTab
     {
         ImGui.SameLine();
         ImGui.SetNextItemWidth(150);
-        if (ImGui.BeginCombo("##ViewMode", CurrentViewMode.ToString()))
+        if (ImGui.BeginCombo("##ViewMode", ViewModeName(CurrentViewMode)))
         {
             foreach (ViewMode mode in Enum.GetValues(typeof(ViewMode)))
             {
-                if (ImGui.Selectable(mode.ToString(), CurrentViewMode == mode))
+                if (ImGui.Selectable(ViewModeName(mode), CurrentViewMode == mode))
                 {
                     CurrentViewMode = mode;
                 }
