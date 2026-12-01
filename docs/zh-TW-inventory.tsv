@@ -116,7 +116,6 @@ f42a627331	YesAlready/Features/SelectYesNo.cs	126	parser	-	Valeur de collection	
 91aa73eef8	YesAlready/Features/SelectYesNo.cs	127	parser	-	收為收藏品			collectable dialog pattern
 a38c2affd5	YesAlready/Features/Talk.cs	19	log	-	{0}: Forced hotkey pressed			
 4b933a5cfd	YesAlready/IPC/BlockListHandler.cs	7	preserve	-	YesAlready.StopRequests			
-0c81d870de	YesAlready/UI/Components/BaseTab.cs	15	internal-id	-				
 bcc006896d	YesAlready/UI/Components/BaseTab.cs	17	internal-id	-	{0}Options			
 995ea77cf6	YesAlready/UI/Components/NodeType.cs	28	translate	P1	Yes/No Dialog		是/否對話框	
 460342bdc7	YesAlready/UI/Components/NodeType.cs	29	translate	P1	OK Dialog		確定對話框	
@@ -149,7 +148,6 @@ ea692081f9	YesAlready/UI/MainWindow.cs	72	translate	P1	Numerics		數值	wrapped 
 53bc6b0ebb	YesAlready/UI/MainWindow.cs	74	translate	P1	Custom		自訂	wrapped at use: YesAlready/UI/MainWindow.cs:86 (ID kept as ###<English>)
 af13ee9cc2	YesAlready/UI/MainWindow.cs	74	preserve	-	Add some text here!			default text stored in configuration
 f4cd591cd6	YesAlready/UI/MainWindow.cs	76	translate	P1	Log		記錄	
-5584218990	YesAlready/UI/MainWindow.cs	86	internal-id	-				
 06c0be074b	YesAlready/UI/MainWindow.cs	88	internal-id	-	{0}Options			
 3fe2d06f67	YesAlready/UI/MainWindow.cs	96	translate	P1	Settings		設定	
 a886fecb06	YesAlready/UI/MainWindow.cs	98	internal-id	-	Server info bar			
@@ -193,7 +191,6 @@ c69030d454	YesAlready/UI/MainWindow.cs	471	log	-	"Could not find parent of node 
 1f67547404	YesAlready/UI/Tabs/Bothers.cs	15	preserve	-	Alt			key name
 9d33f36d42	YesAlready/UI/Tabs/Bothers.cs	16	preserve	-	Shift			key name
 fa214f547e	YesAlready/UI/Tabs/Bothers.cs	29	translate	P1	Bothers		雜項	tab ID kept as ###Bothers
-7e7aa1b80e	YesAlready/UI/Tabs/Bothers.cs	29	internal-id	-				
 397bba1e18	YesAlready/UI/Tabs/Bothers.cs	31	internal-id	-	BothersOptions			
 037c4999fd	YesAlready/UI/Tabs/Bothers.cs	35	translate	P1	Hotkey Settings		快捷鍵設定	
 cc834dc7c8	YesAlready/UI/Tabs/Bothers.cs	47	translate	P1	Disable Hotkey		停用快捷鍵	

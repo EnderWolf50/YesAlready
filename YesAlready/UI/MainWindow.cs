@@ -83,7 +83,7 @@ internal class MainWindow : Window
 
     private void DisplayGenericOptions(string tabName, Action displayButtons, Action displayNodes)
     {
-        using var tab = ImRaii.TabItem(Loc.T(tabName) + "###" + tabName);
+        using var tab = ImRaii.TabItem(Loc.Label(tabName));
         if (!tab) return;
         using var idScope = ImRaii.PushId($"{tabName}Options");
         displayButtons();

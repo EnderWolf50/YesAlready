@@ -26,7 +26,7 @@ public static class Bothers
 
     public static void Draw()
     {
-        using var tab = ImRaii.TabItem(Loc.T("Bothers") + "###Bothers");
+        using var tab = ImRaii.TabItem(Loc.Label("Bothers"));
         if (!tab) return;
         using var idScope = ImRaii.PushId($"BothersOptions");
 
